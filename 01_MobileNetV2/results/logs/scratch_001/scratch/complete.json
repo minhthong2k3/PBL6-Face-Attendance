@@ -1,0 +1,14 @@
+{
+  "status": "TRAINING_COMPLETE_EXPORT_PENDING",
+  "epochs": 50,
+  "best_epoch": 47,
+  "best_key": [
+    0.82515625,
+    -0.10531250000000003,
+    0.9450466666666667
+  ],
+  "best_sha256": "9102e88bdf21d1743894414cc34bef90c958048a30832385fa85a71e27178fbc",
+  "test_evaluated": false,
+  "pi4_measured": false,
+  "attendance_allowed": false
+}

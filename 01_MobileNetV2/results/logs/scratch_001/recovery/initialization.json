@@ -1,0 +1,7 @@
+{
+  "pretrained_loaded": false,
+  "stage": "recovery",
+  "initialized_from": "selected scratch teacher then structural pruning",
+  "initial_model_digest": "cb1da1bf3acf47e1a588fbaeeb739c443bb09e6b488b4b3469d76f6df5265be3",
+  "classes": 9478
+}

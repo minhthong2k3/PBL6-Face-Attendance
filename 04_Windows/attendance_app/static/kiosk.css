@@ -1,0 +1,77 @@
+/* Approved camera-first layout. Scoped to kiosk; other areas keep their styles. */
+body.kiosk-screen {margin:0;background:#edf4f4;}
+body.kiosk-screen #kiosk-panel {max-width:none;margin:0;padding:12px;}
+#kiosk-panel .kiosk-grid {display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:12px;align-items:stretch;}
+#kiosk-panel .card {padding:14px;border-radius:15px;min-height:0;margin:0;}
+#kiosk-panel .card-title {margin:0;gap:8px;}
+#kiosk-panel h2 {font-size:19px;letter-spacing:-.35px;margin:0;}
+#kiosk-panel button {touch-action:manipulation;}
+#kiosk-panel .kiosk-icon {width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;pointer-events:none;}
+#kiosk-panel .kiosk-icon-play {fill:currentColor;stroke:none;}
+#kiosk-panel .kiosk-camera-card {display:flex;flex-direction:column;gap:10px;}
+#kiosk-panel #kiosk-camera-badge {font-size:11px;white-space:nowrap;}
+#kiosk-panel .kiosk-preview-wrap {flex:1;min-height:0;max-height:none;aspect-ratio:auto;background:radial-gradient(ellipse at 25% 15%,#f8fcfb,#e7f0f0);}
+#kiosk-panel .kiosk-preview-wrap img {position:absolute;inset:0;object-fit:contain;}
+#kiosk-panel #kiosk-preview-empty {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-size:17px;line-height:1.4;}
+#kiosk-panel #kiosk-preview-empty .kiosk-icon {width:64px;height:64px;stroke-width:1.35;color:#7c959e;}
+#kiosk-panel .kiosk-camera-toolbar {display:grid;grid-template-columns:100px 1fr 1fr;gap:8px;align-items:end;}
+#kiosk-panel .kiosk-camera-toolbar label {display:flex;flex-direction:column;gap:3px;font-size:10px;font-weight:400;color:var(--muted);margin:0;}
+#kiosk-panel .kiosk-camera-toolbar input {height:33px;padding:0 10px;border-radius:7px;}
+#kiosk-panel .kiosk-camera-toolbar button {height:44px;padding:6px;font-size:13px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;}
+#kiosk-panel .kiosk-camera-toolbar .kiosk-icon {width:18px;height:18px;}
+#kiosk-panel .kiosk-side {display:grid;grid-template-rows:188px minmax(0,1fr);gap:12px;min-height:0;min-width:0;}
+#kiosk-panel .kiosk-controls {display:grid;grid-template-rows:72px minmax(30px,1fr) 28px;gap:7px;}
+#kiosk-panel #kiosk-start {width:100%;height:100%;padding:8px;font-size:23px;display:flex;gap:12px;align-items:center;justify-content:center;}
+#kiosk-panel #kiosk-start .kiosk-icon {width:25px;height:25px;}
+#kiosk-panel .kiosk-progress {margin:0;padding:0;min-height:0;border:0;display:flex;flex-direction:column;justify-content:center;gap:4px;}
+#kiosk-panel .kiosk-progress .card-title {min-height:18px;font-size:14px;line-height:18px;}
+#kiosk-panel #kiosk-phase {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+#kiosk-panel #kiosk-remaining {font-size:14px;font-weight:650;}
+#kiosk-panel .kiosk-progress progress {height:6px;min-height:6px;margin:0;}
+#kiosk-panel #kiosk-session-reason {width:100%;background:transparent;color:var(--muted);padding:0;text-align:left;font-size:10px;font-weight:400;line-height:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:0;border-radius:0;}
+#kiosk-panel #kiosk-cancel {justify-self:end;padding:4px 9px;height:28px;border-radius:6px;background:#fff;font-size:11px;white-space:nowrap;flex-shrink:0;}
+#kiosk-panel #kiosk-summary {display:flex;flex-direction:column;gap:8px;}
+#kiosk-panel #kiosk-summary>.card-title {flex-wrap:nowrap;min-height:22px;}
+#kiosk-panel #kiosk-summary h2 {font-size:17px;white-space:nowrap;}
+#kiosk-panel #kiosk-results {flex:1;min-height:0;overflow-y:auto;}
+#kiosk-panel #kiosk-results>.empty {height:100%;margin:0;display:grid;place-items:center;padding:12px;}
+#kiosk-panel .kiosk-result-grid {display:grid;grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(min-content,1fr));gap:6px;height:100%;}
+#kiosk-panel .kiosk-result-card {min-width:0;min-height:0;border:1px solid var(--line);border-left:3px solid #d2a258;border-radius:8px;padding:4px 7px;display:grid;grid-template-columns:minmax(0,1fr) 44px;grid-template-rows:auto auto;column-gap:5px;align-content:center;background:#fffdf8;}
+#kiosk-panel .kiosk-result-card.good {border-left-color:#55a78f;background:#fbfdfc;}
+#kiosk-panel .kiosk-result-card.bad {border-left-color:#d48b7e;background:#fffcfb;}
+#kiosk-panel .kiosk-result-heading {display:flex;align-items:center;gap:5px;min-width:0;line-height:16px;}
+#kiosk-panel .kiosk-result-heading strong {font-size:12px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+#kiosk-panel .kiosk-track {font-size:9px;color:var(--muted);white-space:nowrap;}
+#kiosk-panel .kiosk-result-heading .badge {font-size:10px;padding:0;background:transparent;line-height:16px;white-space:nowrap;flex-shrink:0;}
+#kiosk-panel .kiosk-result-reason {font-size:11px;line-height:16px;margin:0;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+#kiosk-panel .kiosk-result-reason.pad-advice {white-space:normal;overflow-wrap:anywhere;}
+#kiosk-panel .kiosk-detail-button {grid-column:2;grid-row:1/3;align-self:stretch;min-height:34px;background:transparent;color:var(--teal);padding:0;font-size:22px;line-height:1;border-radius:5px;}
+#kiosk-panel #kiosk-result-pages {display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;}
+#kiosk-panel #kiosk-result-pages button {padding:3px 9px;min-height:28px;}
+#kiosk-panel #kiosk-error:not([hidden]) {position:fixed;top:12px;left:12px;right:12px;z-index:30;margin:0;box-shadow:0 4px 20px #123a4330;}
+#kiosk-panel #kiosk-result-detail {max-height:calc(100dvh - 32px);overflow:auto;}
+#kiosk-detail-body {overflow-wrap:anywhere;line-height:1.6;}
+@media(min-width:900px) and (min-height:560px) {
+  body.kiosk-screen {height:100dvh;overflow:hidden;}
+  body.kiosk-screen #kiosk-panel {height:100dvh;}
+  #kiosk-panel .kiosk-grid {height:100%;}
+}
+@media(min-width:1200px) and (min-height:700px) {
+  #kiosk-panel .kiosk-side {grid-template-rows:206px minmax(0,1fr);}
+  #kiosk-panel .kiosk-controls {grid-template-rows:82px minmax(32px,1fr) 28px;}
+  #kiosk-panel #kiosk-start {font-size:28px;}
+  #kiosk-panel .kiosk-result-heading strong {font-size:15px;}
+  #kiosk-panel .kiosk-result-reason {font-size:13px;line-height:20px;}
+  #kiosk-panel .kiosk-result-heading .badge {font-size:12px;}
+}
+@media(max-width:899px), (max-height:559px) {
+  body.kiosk-screen #kiosk-panel {min-height:100dvh;}
+  #kiosk-panel .kiosk-grid {grid-template-columns:1fr;}
+  #kiosk-panel .kiosk-preview-wrap {min-height:260px;aspect-ratio:4/3;}
+  #kiosk-panel .kiosk-side {grid-template-rows:188px 320px;}
+}
+@media(max-width:420px) {
+  #kiosk-panel .kiosk-camera-toolbar {grid-template-columns:70px 1fr 1fr;gap:5px;}
+  #kiosk-panel .kiosk-camera-toolbar button {font-size:11px;gap:4px;}
+  #kiosk-panel .kiosk-result-heading .badge {font-size:9px;}
+}

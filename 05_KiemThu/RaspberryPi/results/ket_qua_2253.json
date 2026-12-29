@@ -1,0 +1,260 @@
+{
+  "date": "2026-11-27T22:58:12.101265+07:00",
+  "directory": "current_speed_20261127_225342_7wPl",
+  "device": {
+    "busy": false,
+    "ready": true,
+    "camera_enabled": false,
+    "gallery_count": 5,
+    "gallery_version": 10,
+    "preview_mode": "baseline_coupled",
+    "preview_poll_ms": 500,
+    "pad_threshold": 0.7,
+    "hardware": "Raspberry Pi 4 Model B Rev 1.2",
+    "python": "3.13.5",
+    "opencv": "4.10.0",
+    "hashes": {
+      "minifasnetv2_baseline.onnx": "bb9cf5ad6c60ac160bf12a1f8f12d9a40c9acc753ccd98fbaf5f32913963a340",
+      "mobilenetv2_pruned_distilled.onnx": "815fcac019b90111c1cf701519d390201504bb7c50d29d71f654fc9649e282bc",
+      "yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "attendance_app/kiosk.py": "0e4b8280b83eda58114b5181997a2de87987934d2576457d6c741953d4c1663e",
+      "attendance_app/early_session.py": "ae5d3ad13f2d8c7951d7e41ad358bdfd0539c46d5f5746fe42b1af07845914ac",
+      "attendance_app/models.py": "fe4ca17a8b7805e909b7fbc9ea2aa50a0ecb54c863c709d4140c35e97d0a9599",
+      "attendance_app/device.py": "be54114fa9cb04bd8d199c70ede362373e457b42229ae0e18f0fbe8e9c8c85d3"
+    }
+  },
+  "method": {
+    "live": "Deployed application classes in isolated process with read-only SQLite backup and temporary all-day schedule. Actual C930e, current models, 4 OpenCV threads, early tracks enabled, current gallery, local preview reader every 500 ms. No duplicate production browser attendance traffic. Up to 50 ms between scheduled status polls. Milliseconds per stage from perf timers only; no production code patched.",
+    "camera_fps": "Successful camera reads with host capture time inside the four start to terminal-observed windows, divided by the sum of their durations.",
+    "ai_fps": "Distinct AI frames actually completed within the same windows divided by total observed live-session time.",
+    "commit": "Monotonic time from local start_session call until production recorder method returns a successful write to the temporary DB.",
+    "resources": "System CPU on a 0-100% scale across all four cores, every 1 s, RAM=MemTotal-MemAvailable. Only complete resource intervals. Live series additionally reported across all 4 sessions including the brief inter-session gaps.",
+    "replay": "Prior benchmark JPEG (exactly one face) with current gallery and current threshold. First timed 120s, then an additional 40 iterations with isolated stage timers. Images and embeddings never exported."
+  },
+  "cases": [
+    {
+      "direction": "IN",
+      "committed": [
+        "COMMITTED"
+      ],
+      "seconds_until_store_commit": 1.948994784000206,
+      "seconds_until_observed": 1.9602198640000097,
+      "ai_completed": 9,
+      "camera_reads": 57
+    },
+    {
+      "direction": "OUT",
+      "committed": [
+        "COMMITTED"
+      ],
+      "seconds_until_store_commit": 1.762730220999856,
+      "seconds_until_observed": 1.7736472520000461,
+      "ai_completed": 9,
+      "camera_reads": 51
+    },
+    {
+      "direction": "IN",
+      "committed": [
+        "COMMITTED"
+      ],
+      "seconds_until_store_commit": 2.081211954000082,
+      "seconds_until_observed": 2.095459776000098,
+      "ai_completed": 10,
+      "camera_reads": 60
+    },
+    {
+      "direction": "OUT",
+      "committed": [
+        "COMMITTED"
+      ],
+      "seconds_until_store_commit": 1.9284581779998007,
+      "seconds_until_observed": 1.941174300000057,
+      "ai_completed": 10,
+      "camera_reads": 55
+    }
+  ],
+  "live": {
+    "observation_seconds": 7.770501192000211,
+    "ai_completed": 38,
+    "one_face_frames": 38,
+    "camera_frames": 223,
+    "ai_fps": 4.890289449941953,
+    "camera_fps": 28.69827756150146,
+    "store_commit_seconds": {
+      "n": 4,
+      "mean": 1.9303487842499862,
+      "median": 1.9387264810000033,
+      "p95_nearest_rank": 2.081211954000082,
+      "min": 1.762730220999856,
+      "max": 2.081211954000082
+    },
+    "opencv_threads": 4,
+    "per_stage_ms": {
+      "yunet": {
+        "n": 38,
+        "mean": 113.43883049993278,
+        "median": 110.05828399993334,
+        "p95_nearest_rank": 143.73854799987384,
+        "min": 100.48158100016735,
+        "max": 148.2874109997283
+      },
+      "encoder": {
+        "n": 38,
+        "mean": 56.67680665790517,
+        "median": 54.02829400009068,
+        "p95_nearest_rank": 81.79728699997213,
+        "min": 47.148050000032526,
+        "max": 98.84223900007783
+      },
+      "match": {
+        "n": 38,
+        "mean": 0.42770589476803206,
+        "median": 0.19354400023985363,
+        "p95_nearest_rank": 0.5005539997000596,
+        "min": 0.18839499989553588,
+        "max": 8.525213999746484
+      },
+      "pad": {
+        "n": 38,
+        "mean": 10.020662947382382,
+        "median": 9.713065999903847,
+        "p95_nearest_rank": 19.39568500029054,
+        "min": 6.978266999794869,
+        "max": 20.184032000088337
+      }
+    },
+    "successful": 4
+  },
+  "preview_http": {
+    "requests": 40,
+    "ok": 40,
+    "different_images": 40,
+    "seconds": 20.000157360999765,
+    "distinct_fps": 1.999984264023835,
+    "method": "Local HTTP reader requests the latest JPEG every 500 ms in a separate preview-only run. Display paint not measured. No image saved."
+  },
+  "resources": {
+    "idle_settled": {
+      "n": 24,
+      "cpu_mean": 3.767557733097946,
+      "ram_GiB_mean": 0.7247573534647623,
+      "max_temp": 45.277,
+      "swap_max_bytes": 0,
+      "throttle_masks": [
+        0
+      ]
+    },
+    "preview_only": {
+      "n": 29,
+      "cpu_mean": 24.480050599348566,
+      "ram_GiB_mean": 0.7954327813510237,
+      "max_temp": 48.199,
+      "swap_max_bytes": 0,
+      "throttle_masks": [
+        0
+      ]
+    },
+    "live_in_session_only": {
+      "n": 2,
+      "cpu_mean": 86.14910683147983,
+      "ram_GiB_mean": 0.8249683380126953,
+      "max_temp": 52.095,
+      "swap_max_bytes": 0,
+      "throttle_masks": [
+        0
+      ]
+    },
+    "live_whole_sequence_includes_short_gaps": {
+      "n": 7,
+      "cpu_mean": 73.9499592204894,
+      "ram_GiB_mean": 0.8224705287388393,
+      "max_temp": 53.069,
+      "swap_max_bytes": 0,
+      "throttle_masks": [
+        0
+      ]
+    },
+    "replay": {
+      "n": 120,
+      "cpu_mean": 88.39103359970626,
+      "ram_GiB_mean": 0.8130039850870768,
+      "max_temp": 59.4,
+      "swap_max_bytes": 0,
+      "throttle_masks": [
+        0
+      ]
+    }
+  },
+  "replay": {
+    "method": "single historical benchmark JPEG, deployment gallery and PAD threshold read at benchmark start; database read-only, no camera or attendance writes",
+    "seconds": 120.04357058000005,
+    "frames": 790,
+    "faces": 790,
+    "fps": 6.580943870488459,
+    "cpu_percent_process_one_core_100": 332.37449636263545,
+    "input_pixels": [
+      640,
+      480
+    ],
+    "threads_opencv": 4,
+    "profile_samples": 40,
+    "pipeline": {
+      "n": 790,
+      "mean_ms": 151.94399192658503,
+      "median_ms": 145.22456700001385,
+      "p95_ms": 176.34405199987668
+    },
+    "detect": {
+      "n": 790,
+      "mean_ms": 96.17281216961901,
+      "median_ms": 92.78065450007489,
+      "p95_ms": 113.41556799970931
+    },
+    "analyze": {
+      "n": 790,
+      "mean_ms": 55.77117975696603,
+      "median_ms": 51.11533949980185,
+      "p95_ms": 75.33307699986835
+    },
+    "profile_pipeline": {
+      "n": 40,
+      "mean_ms": 154.29561922501307,
+      "median_ms": 145.62893700008317,
+      "p95_ms": 190.0817850000749
+    },
+    "stage_profile": {
+      "yunet": {
+        "n": 40,
+        "mean_ms": 98.52558152498432,
+        "median_ms": 93.40460600014922,
+        "p95_ms": 119.33775899979082
+      },
+      "recognition": {
+        "n": 40,
+        "mean_ms": 46.439043024986404,
+        "median_ms": 42.247819000067466,
+        "p95_ms": 63.00764600018738
+      },
+      "pad": {
+        "n": 40,
+        "mean_ms": 7.275444125025388,
+        "median_ms": 6.920889999946667,
+        "p95_ms": 9.435304999897198
+      },
+      "gallery_match": {
+        "n": 40,
+        "mean_ms": 0.19864944999881118,
+        "median_ms": 0.1912079999328853,
+        "p95_ms": 0.23439400001734612
+      }
+    }
+  },
+  "final": {
+    "attendance_counts_equal": true,
+    "camera_enabled": false,
+    "busy": false,
+    "ready": true,
+    "gallery_count": 5,
+    "preview_poll_ms": 500
+  }
+}

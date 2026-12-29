@@ -1,0 +1,3863 @@
+{
+  "schema": "pbl6-reviewed-source-v2",
+  "review_date": "2026-10-01",
+  "full_audit_completed": true,
+  "source_ref": "attentionlayer241/celeba-spoof-for-face-antispoofing",
+  "source_version": "2",
+  "dataset_version_authenticated": false,
+  "original_label_sha256": {
+    "train": "fe96b85f575b98d7c231cbf24eb249014b57e95a9f7c1ebd3624034c30d7a30a",
+    "test": "5024238665680fd6df3a1b4b1cf00b75cc60386e6c6978822df86cfe794bd14d"
+  },
+  "original_partition_counts": {
+    "train": 494405,
+    "test": 67170
+  },
+  "overlap_subjects": [
+    "5028",
+    "7332",
+    "9735"
+  ],
+  "overlap_train_images": 216,
+  "folder_mismatch_count": 2022,
+  "folder_policy": "Use original JSON binary/type labels, never infer labels from live/spoof directory name. Preview train exceptions before approval.",
+  "quarantine_paths": {
+    "Data/train/10039/live/018503.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/10082/spoof/448040.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/10085/spoof/284601.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1209/live/087484.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1209/live/259364.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1305/live/332329.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1311/live/013792.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/137/live/448322.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1438/live/096751.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1438/live/103114.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1438/live/466585.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1474/live/430780.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1489/live/189996.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1490/live/312570.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1500/live/328138.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/1951/live/030568.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2026/live/453698.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2174/live/175981.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2233/live/326920.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2234/live/080724.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2280/live/005349.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2526/live/023550.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2526/live/193129.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/2753/live/116115.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/304/live/227737.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3128/live/092790.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3291/live/481336.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3292/live/037771.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3304/live/459053.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3305/live/435974.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3329/spoof/004046.jpg": [
+      "BBOX_INVALID_QUARANTINE_NO_GUESSED_REPAIR"
+    ],
+    "Data/train/3498/live/427663.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3572/spoof/402555.jpg": [
+      "BBOX_INSIDE_FRACTION_LT_0_5_QUARANTINE"
+    ],
+    "Data/train/3882/live/393833.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3915/live/001541.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3915/live/210946.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3915/live/211877.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3915/live/479965.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/3915/live/481228.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/40/live/443724.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4040/live/240585.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4074/live/305645.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4151/live/102867.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4151/live/164344.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4253/live/044381.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4286/live/453149.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4292/live/354729.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4304/live/091942.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/45/live/159405.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4610/live/066218.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4610/live/083434.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4610/live/150189.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4610/live/217180.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4610/live/288236.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4679/live/243030.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/4957/live/415289.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5017/live/404789.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5017/live/441006.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5020/live/102796.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5020/live/115491.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5020/live/401075.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5125/live/248556.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5125/live/309878.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5125/live/481138.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5188/live/024841.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5188/live/337706.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5188/live/487429.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5222/live/175470.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5326/live/433902.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5452/live/155690.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5455/live/080045.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5508/live/428561.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5627/live/270347.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5668/live/218420.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/567/live/386905.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5854/live/240700.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5940/live/270336.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/5962/live/387325.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6140/live/118645.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6140/live/208221.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6140/live/363192.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6140/live/462228.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6145/live/043405.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6145/live/111409.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6145/live/143745.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6145/live/329455.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6235/live/339902.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6236/live/197515.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6295/live/132417.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/000131.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/011413.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/025457.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/028488.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/040015.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/074928.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/100794.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/101630.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/117488.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/120501.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/164940.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/182213.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/183132.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/184180.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/212839.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/214894.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/220091.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/226288.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/248065.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/310546.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/358056.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/371879.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/372388.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/419064.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/430640.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/431358.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/452666.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/461658.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6321/spoof/480509.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/017673.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/020710.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/042830.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/053621.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/069119.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/069353.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/129262.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/147598.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/171498.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/181643.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/199916.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/211477.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/216134.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/226522.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/229135.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/231329.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/241622.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/243894.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/251989.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/256983.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/275751.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/279804.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/295248.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/330005.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/334546.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/357058.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/357950.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/398247.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/398261.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/413304.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/415527.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/420824.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/421219.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/440188.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/450472.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/454229.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/455071.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/455320.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6322/spoof/471413.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/003846.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/010070.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/040976.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/048444.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/072146.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/082912.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/096230.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/106014.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/109251.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/138038.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/148267.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/156682.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/167568.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/171233.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/171668.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/173495.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/207331.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/225798.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/231178.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/252758.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/294259.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/301669.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/323035.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/328800.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/331724.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/359978.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/401016.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/402873.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/428576.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/432846.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/434308.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6326/spoof/475451.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/004720.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/018322.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/034631.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/049858.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/067881.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/090341.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/126613.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/129229.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/171331.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/173828.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/182227.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/184939.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/186284.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/215284.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/226565.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/291547.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/292501.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/323044.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/334708.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/418648.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/420836.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/441016.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/474094.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/488079.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6327/spoof/491249.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/045803.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/047488.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/047555.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/075473.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/089418.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/090796.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/098599.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/116643.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/118258.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/134710.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/150621.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/158137.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/167271.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/181433.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/221595.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/232827.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/237279.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/253905.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/263823.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/273342.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/276745.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/277539.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/279429.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/292173.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/295377.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/383328.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/386962.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/425370.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/425712.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/446401.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/462757.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/468999.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/469159.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6330/spoof/470212.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/012864.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/031875.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/032063.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/057265.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/058596.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/095594.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/101241.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/106089.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/110299.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/166274.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/181036.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/186431.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/228712.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/245971.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/342271.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/370965.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/373547.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/439981.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/452842.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/453424.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/457280.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6331/spoof/488050.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/004082.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/009764.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/050752.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/063016.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/070668.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/076047.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/076705.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/080553.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/087468.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/098543.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/122913.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/129096.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/164272.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/189768.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/219726.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/226602.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/227095.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/233882.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/237794.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/240954.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/247736.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/248467.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/268108.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/279898.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/324512.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/327415.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/353291.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/416039.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/454461.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6332/spoof/459056.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/002905.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/007071.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/017937.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/028993.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/056481.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/073455.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/118552.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/124240.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/137942.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/139486.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/152654.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/167323.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/193650.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/203825.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/226709.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/264342.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/269337.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/271829.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/275856.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/278596.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/294690.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/302273.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/339604.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/358166.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/366733.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/372242.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/373429.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/403161.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/407458.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/408999.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/462616.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6333/spoof/485945.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/028964.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/048933.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/062512.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/063234.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/091239.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/136288.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/167177.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/169742.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/176138.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/186252.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/207504.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/227277.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/238346.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/240250.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/249164.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/262504.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/272406.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/279888.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/297164.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/298579.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/300446.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/307205.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/314164.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/329027.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/336846.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/346686.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/354172.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/427190.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/437931.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/450199.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/455243.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/468363.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/469859.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/475279.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/482011.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6334/spoof/488151.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/002115.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/045913.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/049107.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/054487.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/087762.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/100161.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/124299.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/128672.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/129632.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/132035.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/141031.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/201296.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/259375.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/271234.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/274802.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/315213.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/330178.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/355133.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/388661.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/390191.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/396564.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/412913.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/428287.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/460505.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6335/spoof/477876.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/034528.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/042246.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/043117.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/091967.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/110042.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/114653.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/154917.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/157566.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/193361.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/222038.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/230510.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/252886.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/277747.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/291426.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/343313.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/362438.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/391618.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/444770.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/447875.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/448397.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6337/spoof/493688.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/037487.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/069608.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/069972.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/070124.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/073331.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/086784.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/143406.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/152959.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/185105.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/242793.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/274869.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/276776.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/300728.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/339184.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/373628.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/443244.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/462154.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6338/spoof/484400.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/000718.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/018755.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/047539.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/062282.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/065531.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/070748.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/092071.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/094788.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/110204.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/184755.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/187534.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/190260.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/190643.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/213003.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/227660.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/240703.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/276768.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/278271.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/278848.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/296143.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/303466.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/339536.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/365489.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/391872.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/414557.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/438824.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/440037.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/444647.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/445504.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/454184.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/455020.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/476044.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/481147.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/482284.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6339/spoof/488221.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/035834.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/043953.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/044990.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/051528.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/071343.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/071920.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/086292.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/093341.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/108703.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/140456.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/142503.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/145928.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/153510.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/171888.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/201487.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/211356.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/256963.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/258486.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/306530.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/317196.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/323319.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/328243.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/356467.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/371293.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/377653.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/379596.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/380163.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/381823.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/393719.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/395947.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/401843.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/403890.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/416503.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/423159.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/431626.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/435540.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/460448.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/466198.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6340/spoof/484610.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/001025.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/003730.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/023297.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/025836.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/034248.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/050953.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/076046.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/083449.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/097053.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/107593.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/127097.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/128471.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/135415.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/147484.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/156505.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/185108.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/188704.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/218010.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/220791.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/237219.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/243007.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/252370.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/286428.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/302302.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/331820.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/332432.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/349679.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/351649.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/354483.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/383158.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/389477.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/406222.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/446287.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/448765.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/462042.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/480958.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6341/spoof/490440.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/065082.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/072622.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/080861.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/083176.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/104213.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/106234.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/112746.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/113205.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/128611.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/131514.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/163018.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/186951.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/194344.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/199300.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/200528.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/231584.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/242381.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/245432.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/268592.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/272665.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/273871.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/277329.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/277701.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/291170.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/302784.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/311475.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/317201.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/340821.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/342486.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/346529.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/349156.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/349254.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/352958.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/363249.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6342/spoof/363517.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/000608.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/004368.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/028538.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/072615.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/073437.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/091590.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/168145.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/186256.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/218206.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/231771.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/263716.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/321647.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/344341.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/379677.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/390179.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/397332.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/402807.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/428288.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/438660.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/448351.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/482383.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6343/spoof/487663.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/075274.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/087353.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/111436.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/136322.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/138795.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/154512.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/191973.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/215619.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/239401.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/261166.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/304220.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/317449.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/335078.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/353068.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/355476.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/364476.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/391442.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/415736.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6344/spoof/493772.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/009008.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/017393.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/026163.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/035319.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/038092.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/056395.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/063012.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/071901.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/080850.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/134370.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/134464.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/169665.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/182654.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/193657.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/215172.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/216242.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/217271.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/240216.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/250910.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/257714.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/258061.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/272822.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/273306.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/293627.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/308951.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/313725.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/326034.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/337469.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/338484.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/357413.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/417548.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/433029.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/437677.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/471410.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/471806.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6345/spoof/472230.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/002191.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/033752.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/035941.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/038694.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/070082.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/084011.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/088328.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/110349.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/115029.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/122550.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/161256.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/181281.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/184783.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/203550.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/218368.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/264757.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/277987.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/287468.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/295659.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/312645.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/331003.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/332013.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/348459.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/351860.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/354332.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/355791.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/356882.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/370534.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/374805.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/393340.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/410147.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/417319.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/422072.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/459340.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/467791.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/468326.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/477523.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6346/spoof/492962.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/002789.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/018444.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/026711.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/034428.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/041281.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/052295.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/103393.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/107910.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/126647.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/132129.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/132522.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/134812.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/135620.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/147494.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/181103.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/182599.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/210726.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/255800.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/260766.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/276981.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/283007.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/301750.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/327363.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/354214.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/362342.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/394388.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/396852.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/410238.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/458532.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/474373.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/480259.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6347/spoof/487985.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/035851.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/046838.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/101462.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/114446.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/127182.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/141552.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/180545.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/193340.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/269265.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/278740.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/362637.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/366638.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/390347.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/424633.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/435433.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/457584.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/475976.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/481146.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/483052.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6348/spoof/487538.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/003772.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/009035.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/009139.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/013676.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/025684.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/033567.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/080489.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/087759.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/115226.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/118992.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/125227.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/127345.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/169336.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/175888.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/206970.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/209972.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/212355.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/230006.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/258309.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/258395.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/273386.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/274861.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/290870.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/319589.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/331168.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/342810.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/347091.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/347233.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/356608.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/369367.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/374390.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/407409.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/417170.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/448629.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/457233.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/458601.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/460554.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6349/spoof/494201.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/001358.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/005161.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/012056.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/013852.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/016998.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/018519.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/055387.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/058033.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/063677.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/080972.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/131456.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/139515.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/142349.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/149719.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/150574.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/154727.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/164760.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/171477.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/223254.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/239674.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/248208.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/249687.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/250906.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/279958.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/301209.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/307875.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/318734.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/327038.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/353622.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/360207.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/415306.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/429349.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/430760.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/443260.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/457160.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6350/spoof/464964.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/007076.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/011013.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/012465.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/015173.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/032081.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/038243.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/041465.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/069773.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/082414.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/114045.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/116576.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/117192.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/148268.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/211535.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/238784.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/250639.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/252593.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/268629.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/278511.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/293491.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/294751.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/305710.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/310391.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/317421.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/326899.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/357902.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/391425.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/401182.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/409489.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/414219.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/450550.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/459464.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/465478.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6351/spoof/487376.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/012338.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/024389.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/029723.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/031737.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/041220.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/043293.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/044371.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/065482.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/070517.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/078391.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/096651.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/138184.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/142485.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/176379.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/179340.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/200620.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/201635.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/201961.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/210237.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/217413.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/223524.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/279359.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/299376.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/313641.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/331080.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/339822.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/340633.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/345872.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/350886.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/351069.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/351156.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/374352.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/410895.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/419444.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/449940.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/470027.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6352/spoof/472466.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/007233.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/032671.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/054818.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/059337.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/084401.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/097206.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/118830.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/200828.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/218128.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/244539.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/247709.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/265161.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/267058.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/299389.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/304098.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/309877.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/325412.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/330201.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/357085.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/366157.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/368234.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/379572.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/396032.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/404677.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/411508.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/425959.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/440045.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/440228.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/470979.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/483814.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6353/spoof/489992.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/010752.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/016547.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/019692.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/062196.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/066498.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/073654.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/084598.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/094401.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/119851.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/125436.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/142359.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/153999.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/167537.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/199532.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/206225.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/209964.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/238241.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/241324.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/252022.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/257431.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/258582.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/263454.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/275106.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/292010.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/336128.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/336918.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/338749.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/347434.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/370932.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/395365.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/402904.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/436494.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/441042.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/461806.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/489224.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/493545.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6354/spoof/494082.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/007070.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/030814.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/050588.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/052587.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/060393.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/065710.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/068571.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/089787.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/093356.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/098274.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/140826.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/155302.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/191049.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/194724.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/197072.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/197172.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/207453.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/211626.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/215832.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/275590.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/280497.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/286536.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/341174.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/358511.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/380189.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/400520.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/458754.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/459693.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6355/spoof/478832.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/051332.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/070277.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/074021.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/076778.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/100893.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/108694.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/120811.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/130714.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/144594.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/155280.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/158510.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/204489.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/217232.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/246013.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/253369.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/259575.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/281284.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/281892.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/284041.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/286745.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/302961.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/303943.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/326069.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/332387.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/384103.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/385231.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/388247.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/395335.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/399581.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/402026.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/411329.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/453682.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/467342.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6357/spoof/474750.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/013986.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/022873.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/037029.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/041079.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/046956.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/072327.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/077563.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/078892.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/087573.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/089534.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/143107.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/149092.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/166943.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/183996.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/193893.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/215914.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/313713.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/315370.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/319172.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/328388.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/335865.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/369028.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/406052.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/410076.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/410925.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/417586.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/419467.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/425768.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/432827.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/436202.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/446677.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/456778.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/457933.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/460910.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/476014.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/478209.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/479396.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6358/spoof/479938.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/663/live/343104.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/053196.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/125507.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/186547.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/335615.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/384225.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/392144.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/397047.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6738/live/494331.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/025136.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/031045.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/047484.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/215249.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/335004.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/357106.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/369460.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6739/live/464624.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6808/live/479883.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/6895/live/283550.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7033/live/082376.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/71/live/002538.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/71/live/037631.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7110/live/088223.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7110/live/165244.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7110/live/332053.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7113/live/197929.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7113/live/251846.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7113/live/350265.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/003474.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/059663.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/253222.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/319916.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/322117.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/343811.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/355611.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7139/spoof/494324.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/044150.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/053542.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/076867.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/127014.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/143927.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/154704.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/156482.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/163806.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/164070.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/189206.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/191467.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/199460.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/201490.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/207423.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/238276.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/271921.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/294573.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/302588.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/362027.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7141/spoof/474628.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/001345.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/045722.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/058019.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/156213.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/156308.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/167390.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/197602.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/208629.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/226398.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/276915.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/408426.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/481153.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7142/spoof/493149.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/022248.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/063457.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/069623.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/129203.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/187442.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/245123.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/274796.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/318968.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/356307.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/359139.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7143/spoof/421553.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/004442.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/033656.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/067687.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/105831.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/134628.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/166514.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/183551.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/191459.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/214704.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/221491.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/297113.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/312512.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/364173.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/383550.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/401062.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/412386.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/428101.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/429819.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/447156.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7144/spoof/458287.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/010730.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/020588.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/057248.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/086755.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/189798.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/311133.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/337632.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/388465.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/460254.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/470785.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7145/spoof/479276.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/012650.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/068449.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/125870.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/148323.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/173320.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/176900.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/199171.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/241388.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/312242.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/384155.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/429033.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/438180.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7146/spoof/478331.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/010879.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/063767.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/089193.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/090258.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/100263.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/167434.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/198402.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/275354.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/298469.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/339818.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/393036.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/417228.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/428360.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/475568.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7147/spoof/486361.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/133013.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/144038.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/147891.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/193539.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/235161.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/240808.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/243667.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/306602.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/426119.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/462928.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7148/spoof/485535.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/015713.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/119268.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/126051.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/194726.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/195529.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/239654.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/260289.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7149/spoof/437130.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7222/live/338500.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/013985.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/028642.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/057879.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/090057.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/161865.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/192475.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/207302.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/276752.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7312/live/444634.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7314/live/168792.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7314/live/174303.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7314/live/291185.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7314/live/430848.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7317/live/141666.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7317/live/265452.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7317/live/383711.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7317/live/474493.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7320/live/034450.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7447/live/381166.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7450/live/075331.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7516/live/407405.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7770/live/068372.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7897/live/324748.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/7898/live/089996.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8020/live/048189.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/805/live/278252.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8240/live/030442.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8240/live/292594.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8240/live/492175.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/834/live/183988.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8807/live/034917.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8808/live/246781.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8886/live/122314.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8886/live/234933.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8886/live/328558.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8886/live/377848.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8886/live/477871.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8887/live/125737.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8887/live/266402.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8887/live/403555.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8887/live/466609.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/8887/live/471649.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/9007/live/444834.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/9024/live/033350.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/9024/live/272881.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/9026/live/382496.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ],
+    "Data/train/9027/live/229711.jpg": [
+      "EXACT_DUPLICATE_CROSS_SUBJECT_QUARANTINE"
+    ]
+  },
+  "expected_quarantined_images": 1481,
+  "expected_retained_images": 560094,
+  "cross_subject_duplicate_groups": 380,
+  "cross_subject_duplicate_images": 1263,
+  "severe_bbox_examples": [
+    {
+      "path": "Data/train/3572/spoof/402555.jpg",
+      "bbox_inside_fraction": 0.05019833372836105
+    }
+  ],
+  "inventory": {
+    "completed": true,
+    "physical_images_scanned": 561575,
+    "physical_bbox_files_scanned": 561575,
+    "image_bytes_scanned": 78117442125,
+    "image_gib_scanned": 72.75253732223064,
+    "physical_images_by_partition": {
+      "test": 67170,
+      "train": 494405
+    },
+    "annotated_images_not_in_inventory": 0,
+    "images_without_valid_annotation": 0,
+    "missing_bbox_files": 0,
+    "bbox_files_not_referenced_by_valid_annotation": 0,
+    "published_reference_images": 625537,
+    "equals_published_image_count": false
+  },
+  "audit_file_sha256": {
+    "audit_report.json": "5aa102a732d82865408fb804f1ff2e316d273d932590396cfbd4e344cce088b7",
+    "issues.jsonl": "32eef22f8e9a809e42b5293d7b86cc2e5647a6cf4a8993d700f4163d19ce7ef3",
+    "duplicate_groups.jsonl": "652f1e17cb151019cfe680a833e0bd007f8073a26df05b3be2d492a9df603761",
+    "directory_counts.json": "ef2c2ee138a8de433e098ae396525e4ed3a17ed2e391abfb1fe14ba6a7d4a975"
+  },
+  "test_policy": "Preserve all original test rows; never inspect test previews to select preprocessing.",
+  "within_subject_duplicates": "Retained in one split; global output check must prohibit cross-split source or crop hashes.",
+  "status": "REVIEWED_POLICY_REQUIRES_USER_PILOT_APPROVAL",
+  "limitations": [
+    "No visual label certification.",
+    "Exact duplicates only; near-duplicates not checked.",
+    "0.5 bbox fraction is an annotation sanity rule, NOT a PAD threshold.",
+    "No training or crop export has been performed by this script."
+  ]
+}

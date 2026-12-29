@@ -1,0 +1,7 @@
+{
+  "pretrained_loaded": false,
+  "stage": "scratch",
+  "initialized_from": "random weights",
+  "initial_model_digest": "0aee01907d4012f44622ea5c3663218152395b1367639a6f36a573c856a26072",
+  "classes": 9478
+}

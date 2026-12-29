@@ -1,0 +1,22 @@
+{
+  "status": "TRAINING_COMPLETE",
+  "variant": "baseline",
+  "phase": "full",
+  "seed": 42,
+  "epochs_completed": 50,
+  "best_epoch": 44,
+  "best_key": [
+    0.0005600149337315662,
+    -0.9999618498498875,
+    0.00816449953734309
+  ],
+  "elapsed_seconds": 21350.824609099887,
+  "best_checkpoint_sha256": "e2f430460d4e857e2c0e1c994f09249feb3d7f7a86ad3f55051850016e5af762",
+  "dataset_id": "864deeb684badd940fec10d091e65de2ab30a6b21a460ea46256f704afecf120",
+  "full_train_samples_per_epoch": 396635,
+  "full_val_samples": 48044,
+  "batch_limited": false,
+  "test_read": false,
+  "precision": "fp32",
+  "gpu_peak_bytes": 1327590400
+}

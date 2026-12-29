@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETE",
+  "split": "test",
+  "images": 67170,
+  "threshold_lock_sha256": "5c2856d26a1ef477832fce203eaffd65f79cfda94eb0558e086a043956b3f163",
+  "dataset_sources": {
+    "minifasnetv2_train/dataset/metadata/derived_recipe.json": "30c834932f739bac4a5a120da86de00f9ca1df50fa8aa5f4de196e9ce4d451c4",
+    "minifasnetv2_train/dataset/manifests/test.csv": "03bd5eb3b3c5ed331333d8f028eb3061ee7f07f66fadecc13246994cef81f45f"
+  },
+  "finished_utc": "2026-12-25T04:08:47.989516+00:00"
+}

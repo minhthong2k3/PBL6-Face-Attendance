@@ -1,0 +1,13 @@
+{
+  "status": "LOCAL_DATASET_VERIFIED",
+  "verified_images": 461432,
+  "classes": 9478,
+  "dataset": "dataset",
+  "protocol_sha256": "ac9a00b432daa5478236ca4b6327deff30b130896862be47c1b479f6343a3b92",
+  "source_protocol_sha256": "1b8a04cb831a2d3df114e5f35ee504729e0de144209bec4e96431b32f1423069",
+  "encoded_sha256_checked": true,
+  "decoded_rgb112_checked": true,
+  "exact_pixel_cross_role_overlap": 0,
+  "test_images_loaded": false,
+  "preprocessing": "RGB112, float32 CHW, (pixel/255-0.5)/0.5; deterministic horizontal flip only fit"
+}

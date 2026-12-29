@@ -1,0 +1,70 @@
+{
+  "threshold": 0.019967146217823032,
+  "far": 0.009987631416202845,
+  "frr": 0.0003144060869018424,
+  "tar": 0.9996855939130982,
+  "balanced_accuracy": 0.9948489812484477,
+  "accuracy": 0.9932010861679414,
+  "auc": 0.9999694751938264,
+  "eer_descriptive": 0.0021335807050092766,
+  "acer": 0.005151018751552344,
+  "confusion_matrix": [
+    [
+      32017,
+      323
+    ],
+    [
+      5,
+      15898
+    ]
+  ],
+  "positives": 15903,
+  "negatives": 32340,
+  "target": 0.01,
+  "source": "calibration_only",
+  "target_not_a_population_guarantee": true,
+  "apcer": 0.009987631416202845,
+  "bpcer": 0.0003144060869018424,
+  "apcer_by_attack": {
+    "3DMask": {
+      "images": 4022,
+      "apcer": 0.004972650422675286
+    },
+    "Photo": {
+      "images": 2960,
+      "apcer": 0.016216216216216217
+    },
+    "Poster": {
+      "images": 2982,
+      "apcer": 0.018108651911468814
+    },
+    "PC": {
+      "images": 3216,
+      "apcer": 0.021766169154228857
+    },
+    "A4": {
+      "images": 3055,
+      "apcer": 0.01669394435351882
+    },
+    "FaceMask": {
+      "images": 3360,
+      "apcer": 0.0026785714285714286
+    },
+    "UpperBodyMask": {
+      "images": 2709,
+      "apcer": 0.005537098560354375
+    },
+    "RegionMask": {
+      "images": 3401,
+      "apcer": 0.001470155836518671
+    },
+    "Pad": {
+      "images": 3663,
+      "apcer": 0.008463008463008462
+    },
+    "Phone": {
+      "images": 2972,
+      "apcer": 0.006729475100942127
+    }
+  }
+}

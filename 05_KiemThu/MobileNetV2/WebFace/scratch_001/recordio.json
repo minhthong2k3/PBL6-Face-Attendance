@@ -1,0 +1,66 @@
+{
+  "original_images": 490623,
+  "original_identities": 10572,
+  "conflicting_groups": 65,
+  "conflicting_identities": [
+    72,
+    869,
+    923,
+    1366,
+    2166,
+    2245,
+    4129,
+    5368,
+    5446,
+    5851,
+    6302,
+    6303,
+    6447,
+    6897,
+    6995,
+    7126,
+    7212,
+    7430,
+    7475,
+    8027,
+    8120,
+    8327,
+    8335,
+    8485,
+    8643,
+    8811,
+    8986,
+    9254,
+    9342,
+    9413,
+    9422,
+    9423,
+    9719,
+    9764,
+    9799,
+    9880,
+    9923,
+    10257,
+    10477,
+    10478
+  ],
+  "quarantined_images": 2458,
+  "duplicate_same_label": 2431,
+  "kept_images": 485734,
+  "kept_identities": 10532,
+  "manifests": {
+    "train": {
+      "images": 437282,
+      "sha256": "7d90439da5d88caeca6b7dc7e2e9b646540d630b2f6556a32bf241616a755c71"
+    },
+    "validation": {
+      "images": 24150,
+      "sha256": "9dbf2f33b65405a49ceae6585e559e6b28eb198f7d36dc7d80b369007d3e3bbd"
+    },
+    "test": {
+      "images": 24302,
+      "sha256": "39372c0168858140a5fb3234959eef5baf5a38f96fccd7f69e60dd04e6e4372c"
+    }
+  },
+  "source_protocol_sha256": "1b8a04cb831a2d3df114e5f35ee504729e0de144209bec4e96431b32f1423069"
+}

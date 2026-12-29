@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETE",
+  "split": "calibration",
+  "images": 9142,
+  "threshold_lock_sha256": "4bb003068ab3f1f5b31eab2c10c6ddfd9b808523ca72d1589a4bd7fe08c5ef8b",
+  "dataset_sources": {
+    "mobilenetv2_train/source_protocol.json": "1b8a04cb831a2d3df114e5f35ee504729e0de144209bec4e96431b32f1423069",
+    "mobilenetv2_train/dataset/manifests/validation.jsonl": "9dbf2f33b65405a49ceae6585e559e6b28eb198f7d36dc7d80b369007d3e3bbd"
+  },
+  "finished_utc": "2026-12-27T04:59:00.095322+00:00"
+}

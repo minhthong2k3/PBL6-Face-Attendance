@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "experiment": "minifasnetv2_scratch_v1",
+  "dataset": "dataset",
+  "dataset_id": "864deeb684badd940fec10d091e65de2ab30a6b21a460ea46256f704afecf120",
+  "seed": 42,
+  "batch_size": 128,
+  "workers": 4,
+  "max_epochs": 50,
+  "minimum_epochs": 20,
+  "patience": 8,
+  "learning_rate": 0.0125,
+  "warmup_epochs": 3,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "classification_loss_weight": 0.5,
+  "fourier_loss_weight": 0.5,
+  "target_apcer": 0.01,
+  "checkpoint_every_steps": 500,
+  "precision": "fp32",
+  "input_contract": {
+    "size": [
+      80,
+      80
+    ],
+    "color": "BGR",
+    "range": [
+      0,
+      255
+    ],
+    "layout": "NCHW",
+    "labels": {
+      "0": "SPOOF",
+      "1": "REAL"
+    }
+  },
+  "test_policy": "Train/val only. Calibration selects threshold later. Public test has already been observed in prior research.",
+  "pi4_status": "PENDING_MEASUREMENT"
+}

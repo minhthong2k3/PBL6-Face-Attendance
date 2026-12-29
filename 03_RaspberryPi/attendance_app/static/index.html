@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123a43">
+  <title>PBL6 · Chấm công nội bộ</title>
+  <link rel="stylesheet" href="/static/app.css?v=20261122-auth-type">
+  <link rel="stylesheet" href="/static/admin_extra.css?v=20261125-employee-copy">
+  <link rel="stylesheet" href="/static/admin_alerts.css?v=20261026-alerts1">
+  <link rel="stylesheet" href="/static/kiosk.css?v=20261224-pad-alerts">
+  <script src="/static/enrollment.js?v=20261125-employee-copy" defer></script>
+  <script src="/static/kiosk.js?v=20261224-pad-alerts" defer></script>
+  <script src="/static/admin_extra.js?v=20261125-kiosk-copy" defer></script>
+  <script src="/static/admin_alerts.js?v=20261224-pad-alerts" defer></script>
+  <script src="/static/app.js?v=20261223-schedule-recovery" defer></script>
+</head>
+<body>
+  <div id="app"><main class="loading">Đang kết nối hệ thống nội bộ…</main></div>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <dialog id="reason-dialog">
+    <form id="reason-form">
+      <span class="eyebrow">XÁC NHẬN THAO TÁC</span>
+      <h2 id="reason-title"></h2>
+      <p id="reason-description" class="muted"></p>
+      <label>Lý do <textarea name="reason" required minlength="3" maxlength="500" rows="3"></textarea></label>
+      <div class="actions"><button type="button" class="secondary" id="reason-cancel">Hủy</button><button type="submit" class="danger">Xác nhận</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

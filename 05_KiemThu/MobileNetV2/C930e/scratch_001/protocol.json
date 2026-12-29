@@ -1,0 +1,35 @@
+{
+  "scope": "Single-frame 1:N, 4 enrolled. REAL and unknown photographs only. No PAD or voting.",
+  "mixed": "All original REAL (NV002-4 phone), original unknown photos. Historical comparison.",
+  "alignment": "Frozen reviewed YuNet detections, 5-point alignment to 112x112 BGR, RGB input [-1,1]",
+  "rule": "max cosine >= model-specific threshold. A negative operating point <= 1% empirically. No B tuning.",
+  "enrollment": {
+    "NV001": 89,
+    "NV002": 59,
+    "NV003": 22,
+    "NV004": 19
+  },
+  "gallery_sha256": "c6db490970b3086cb55be6787b103bf91f3ccf3a0ba979398cfe644d49fe544a",
+  "onnx_sha256": "815fcac019b90111c1cf701519d390201504bb7c50d29d71f654fc9649e282bc",
+  "threshold": 0.4950935542583466,
+  "threshold_locked_at": "2026-12-27T11:58:28.053505+07:00",
+  "opencv": "4.13.0",
+  "numpy": "2.5.2",
+  "manifests": {
+    "A_calibration.jsonl": "251971e05feead4d65d05e0a66e28fe29fcbcd9b807f4f030f5221d25bbf5930",
+    "B_test.jsonl": "78bdf7ec81fa3a1ed122a8061f5c4e0aa4fef04755e848cd5b3dca494526a540",
+    "enrollment.jsonl": "4bdb4a846280f2abbffac0d4fa560e7b4dd9e9dbeff10a48e844235d4434c944"
+  },
+  "historical_source_sha256": {
+    "A_calibration__SO_scratch_optimized.json": "1d0878615eaf33f31089983d0823304331911becfeb0c609254a98f4ae755644",
+    "B_test__SO_scratch_optimized.json": "d90e45a074b6ad2f316d6cce8a1f061894f488e62850d18376aab3efde5e64a4",
+    "COMPLETE.json": "1fd310f33ff6ff312a790d2c96eb1dc8d16a61205ed130526500b49f7c93a632",
+    "protocol.json": "59f4999015a2fd107583bcadb88589c6daf7146b5fdb55c13e1a76dcda6a3515",
+    "results.json": "a1c4c7e4e454ccf2f2acaa06316c29f378abb71cb3fa7de13e40a6259185ffd6",
+    "THRESHOLDS_LOCKED.json": "f7bc2abc91d2a32c36801ae963af208974f4cb00811359ebaccdf3db00a081d2"
+  },
+  "selected_scores_sha256": {
+    "A_calibration__SO_scratch_optimized.json": "d8b6bd2bd899ca6f266828319984299ff068e5e9347decec49091116c1c069f7",
+    "B_test__SO_scratch_optimized.json": "76449b28b8c9fddf43e97b753a1a3aaa4484bdf0a17e849fc2623c7abc3a5622"
+  }
+}

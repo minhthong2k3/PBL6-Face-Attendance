@@ -1,0 +1,201 @@
+{
+  "status": "TRAINED_EXPORT_PARITY_ONLY",
+  "parity_pass": true,
+  "model_contract": {
+    "architecture_version": "plain_v2_binary_ft_v1",
+    "variant": "baseline",
+    "seed": 42,
+    "initialization": "random_scratch_no_pretrained",
+    "input_name": "images",
+    "input_shape": [
+      1,
+      3,
+      80,
+      80
+    ],
+    "input_dtype": "float32",
+    "input_color": "BGR",
+    "input_range": [
+      0,
+      255
+    ],
+    "normalization": "none",
+    "swap_rb": false,
+    "output_name": "logits",
+    "output_shape": [
+      1,
+      2
+    ],
+    "labels": {
+      "0": "SPOOF",
+      "1": "REAL"
+    },
+    "real_score": "softmax(logits,axis=1)[:,1]",
+    "threshold": null,
+    "threshold_status": "REQUIRES_SEPARATE_CALIBRATION",
+    "crop_scale": 2.7,
+    "resize_interpolation": "INTER_LINEAR",
+    "crop_recipe": "minivision_edge_shift_inclusive_v1",
+    "fourier_auxiliary": {
+      "feature": "after_conv_4",
+      "output_shape": [
+        1,
+        10,
+        10
+      ],
+      "in_training_only": true,
+      "exported": false
+    },
+    "parameters_training": 656771,
+    "parameters_auxiliary": 222339,
+    "parameters_inference": 434432,
+    "upstream_minivision_commit": "b6d5f04ad78778917853b25c778acef6d5626d15"
+  },
+  "onnx_path": "minifasnetv2_baseline.onnx",
+  "onnx_sha256": "bb9cf5ad6c60ac160bf12a1f8f12d9a40c9acc753ccd98fbaf5f32913963a340",
+  "onnx_bytes": 1743033,
+  "opset": 13,
+  "batch_fixed": 1,
+  "training_auxiliary_exported": false,
+  "parity_samples": 16,
+  "real_crop_inputs": [],
+  "parity_maxima": {
+    "opencv_logits_max_abs": 2.86102294921875e-06,
+    "opencv_probability_max_abs": 4.4398191467731607e-07,
+    "ort_logits_max_abs": 2.6226043701171875e-06,
+    "ort_probability_max_abs": 4.735807249689472e-07
+  },
+  "parity_rows": [
+    {
+      "sample": 0,
+      "opencv_logits_max_abs": 2.86102294921875e-06,
+      "opencv_probability_max_abs": 4.795973897013528e-08,
+      "ort_logits_max_abs": 0.0,
+      "ort_probability_max_abs": 0.0
+    },
+    {
+      "sample": 1,
+      "opencv_logits_max_abs": 1.1920928955078125e-06,
+      "opencv_probability_max_abs": 4.4398191467731607e-07,
+      "ort_logits_max_abs": 1.3113021850585938e-06,
+      "ort_probability_max_abs": 4.735807249689472e-07
+    },
+    {
+      "sample": 2,
+      "opencv_logits_max_abs": 1.7881393432617188e-06,
+      "opencv_probability_max_abs": 1.216243774582182e-07,
+      "ort_logits_max_abs": 3.5762786865234375e-07,
+      "ort_probability_max_abs": 2.6062398239545814e-08
+    },
+    {
+      "sample": 3,
+      "opencv_logits_max_abs": 2.384185791015625e-07,
+      "opencv_probability_max_abs": 0.0,
+      "ort_logits_max_abs": 1.1920928955078125e-06,
+      "ort_probability_max_abs": 2.3707440566234084e-08
+    },
+    {
+      "sample": 4,
+      "opencv_logits_max_abs": 5.960464477539062e-07,
+      "opencv_probability_max_abs": 6.9939881663927395e-09,
+      "ort_logits_max_abs": 8.344650268554688e-07,
+      "ort_probability_max_abs": 1.6319309303208795e-08
+    },
+    {
+      "sample": 5,
+      "opencv_logits_max_abs": 3.5762786865234375e-07,
+      "opencv_probability_max_abs": 3.3301217519654536e-08,
+      "ort_logits_max_abs": 5.960464477539062e-07,
+      "ort_probability_max_abs": 5.827716309525499e-08
+    },
+    {
+      "sample": 6,
+      "opencv_logits_max_abs": 2.384185791015625e-06,
+      "opencv_probability_max_abs": 1.6968821558993596e-07,
+      "ort_logits_max_abs": 2.0265579223632812e-06,
+      "ort_probability_max_abs": 1.3923141006788597e-07
+    },
+    {
+      "sample": 7,
+      "opencv_logits_max_abs": 1.0728836059570312e-06,
+      "opencv_probability_max_abs": 9.771047082551831e-08,
+      "ort_logits_max_abs": 1.3113021850585938e-06,
+      "ort_probability_max_abs": 1.3679461589866104e-07
+    },
+    {
+      "sample": 8,
+      "opencv_logits_max_abs": 9.5367431640625e-07,
+      "opencv_probability_max_abs": 1.4869197003872237e-08,
+      "ort_logits_max_abs": 4.76837158203125e-07,
+      "ort_probability_max_abs": 7.434595900718266e-09
+    },
+    {
+      "sample": 9,
+      "opencv_logits_max_abs": 1.1920928955078125e-06,
+      "opencv_probability_max_abs": 6.683274023089325e-08,
+      "ort_logits_max_abs": 7.152557373046875e-07,
+      "ort_probability_max_abs": 3.86926564122092e-08
+    },
+    {
+      "sample": 10,
+      "opencv_logits_max_abs": 5.960464477539062e-07,
+      "opencv_probability_max_abs": 9.510277401703071e-08,
+      "ort_logits_max_abs": 1.1920928955078125e-07,
+      "ort_probability_max_abs": 1.0566979069537297e-08
+    },
+    {
+      "sample": 11,
+      "opencv_logits_max_abs": 1.430511474609375e-06,
+      "opencv_probability_max_abs": 1.5779009343575012e-07,
+      "ort_logits_max_abs": 9.5367431640625e-07,
+      "ort_probability_max_abs": 7.889509179292986e-08
+    },
+    {
+      "sample": 12,
+      "opencv_logits_max_abs": 9.5367431640625e-07,
+      "opencv_probability_max_abs": 7.005711999408248e-08,
+      "ort_logits_max_abs": 2.6226043701171875e-06,
+      "ort_probability_max_abs": 1.926567829227399e-07
+    },
+    {
+      "sample": 13,
+      "opencv_logits_max_abs": 1.7285346984863281e-06,
+      "opencv_probability_max_abs": 3.8083819009493425e-07,
+      "ort_logits_max_abs": 1.9669532775878906e-06,
+      "ort_probability_max_abs": 4.3725873843936114e-07
+    },
+    {
+      "sample": 14,
+      "opencv_logits_max_abs": 1.6689300537109375e-06,
+      "opencv_probability_max_abs": 2.441670056141376e-07,
+      "ort_logits_max_abs": 1.6689300537109375e-06,
+      "ort_probability_max_abs": 2.645142305190973e-07
+    },
+    {
+      "sample": 15,
+      "opencv_logits_max_abs": 1.3113021850585938e-06,
+      "opencv_probability_max_abs": 7.237473564902785e-08,
+      "ort_logits_max_abs": 9.5367431640625e-07,
+      "ort_probability_max_abs": 5.332873775909519e-08
+    }
+  ],
+  "checkpoint_path": "D:\\PBL6_TRAIN_FINAL\\tailieu\\ket_qua\\minifasnetv2\\runs\\pad_002\\best.pt",
+  "checkpoint_sha256": "e2f430460d4e857e2c0e1c994f09249feb3d7f7a86ad3f55051850016e5af762",
+  "versions": {
+    "torch": "2.13.0+cu130",
+    "opencv": "4.13.0",
+    "onnx": "1.22.0",
+    "onnxruntime": "1.24.4"
+  },
+  "complexity": {
+    "conv_linear_macs_batch1": 40718092,
+    "conv_linear_flops_2_per_mac": 81436184,
+    "scope": "classifier executed Conv2d/Conv1d/Linear only; excludes FT, BN, PReLU, pooling, sigmoid, multiply, reshape"
+  },
+  "deployment_allowed": false,
+  "limitations": [
+    "Parity is numerical compatibility, not PAD accuracy.",
+    "Threshold requires independent calibration; C930e and Pi4 not validated here.",
+    "Synthetic-input parity alone is a preflight, not final trained-model validation."
+  ]
+}

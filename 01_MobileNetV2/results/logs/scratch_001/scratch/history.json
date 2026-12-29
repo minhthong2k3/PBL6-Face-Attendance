@@ -1,0 +1,4152 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 19.609646808257576,
+      "ce": 19.609646808257576,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.07184211984609046
+    },
+    "class_validation": {
+      "loss": 17.20103736321185,
+      "accuracy_zero_margin": 0.21423109791751,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 17.20103736321185,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.87088646875,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4751943416831062,
+          "true_accept": {
+            "events": 2305,
+            "total": 6400,
+            "rate": 0.36015625,
+            "wilson95_iid_reference": [
+              0.3484824667872995,
+              0.37199780876130234
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.6211765091187637,
+          "true_accept": {
+            "events": 1065,
+            "total": 6400,
+            "rate": 0.16640625,
+            "wilson95_iid_reference": [
+              0.15748217211620424,
+              0.17573055223716438
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.21375,
+      "tar_far_01": 0.36015625,
+      "development_threshold_far_01": 0.4751943416831062,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 14.836863616217054,
+      "ce": 14.836863616217054,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.4067712486959371
+    },
+    "class_validation": {
+      "loss": 13.1810039849179,
+      "accuracy_zero_margin": 0.5537264426753025,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 13.1810039849179,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9067863281249999,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3618181485190699,
+          "true_accept": {
+            "events": 3247,
+            "total": 6400,
+            "rate": 0.50734375,
+            "wilson95_iid_reference": [
+              0.49509456465072965,
+              0.5195841247897348
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.46813547986885506,
+          "true_accept": {
+            "events": 2135,
+            "total": 6400,
+            "rate": 0.33359375,
+            "wilson95_iid_reference": [
+              0.3221451532745986,
+              0.3452419902553019
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.17234375000000002,
+      "tar_far_01": 0.50734375,
+      "development_threshold_far_01": 0.3618181485190699,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 11.976591822641202,
+      "ce": 11.976591822641202,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.6498823030533745
+    },
+    "class_validation": {
+      "loss": 11.842089068491235,
+      "accuracy_zero_margin": 0.6696802051005263,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 11.842089068491235,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9177338802083334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.36206618225492465,
+          "true_accept": {
+            "events": 3660,
+            "total": 6400,
+            "rate": 0.571875,
+            "wilson95_iid_reference": [
+              0.5597128951442122,
+              0.5839508738475679
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4662442213466165,
+          "true_accept": {
+            "events": 2501,
+            "total": 6400,
+            "rate": 0.39078125,
+            "wilson95_iid_reference": [
+              0.3788962187975601,
+              0.4027973148431915
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.16006666666666666,
+      "tar_far_01": 0.571875,
+      "development_threshold_far_01": 0.36206618225492465,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "loss": 10.618499608813263,
+      "ce": 10.618499608813263,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.7399560051945674
+    },
+    "class_validation": {
+      "loss": 10.483860174922096,
+      "accuracy_zero_margin": 0.7436693203796159,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 10.483860174922096,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9286320416666666,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3260604836887843,
+          "true_accept": {
+            "events": 4141,
+            "total": 6400,
+            "rate": 0.64703125,
+            "wilson95_iid_reference": [
+              0.6352380648582687,
+              0.6586480364923073
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.441039572444249,
+          "true_accept": {
+            "events": 2836,
+            "total": 6400,
+            "rate": 0.443125,
+            "wilson95_iid_reference": [
+              0.4309924538999885,
+              0.45532578107173327
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.13903333333333334,
+      "tar_far_01": 0.64703125,
+      "development_threshold_far_01": 0.3260604836887843,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "loss": 9.724571784204285,
+      "ce": 9.724571784204285,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.7881816363851015
+    },
+    "class_validation": {
+      "loss": 9.964567144041585,
+      "accuracy_zero_margin": 0.7725003373363919,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 9.964567144041585,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9310060833333333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3261559360219188,
+          "true_accept": {
+            "events": 4279,
+            "total": 6400,
+            "rate": 0.66859375,
+            "wilson95_iid_reference": [
+              0.6569632343129042,
+              0.680021997735206
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4244438586875314,
+          "true_accept": {
+            "events": 3254,
+            "total": 6400,
+            "rate": 0.5084375,
+            "wilson95_iid_reference": [
+              0.496188081098036,
+              0.5206767961314337
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.13703125000000005,
+      "tar_far_01": 0.66859375,
+      "development_threshold_far_01": 0.3261559360219188,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "loss": 9.22054412925269,
+      "ce": 9.22054412925269,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8109813540088038
+    },
+    "class_validation": {
+      "loss": 9.987558274532262,
+      "accuracy_zero_margin": 0.7769081995232312,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 9.987558274532262,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9295956354166667,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.33790399627016326,
+          "true_accept": {
+            "events": 4246,
+            "total": 6400,
+            "rate": 0.6634375,
+            "wilson95_iid_reference": [
+              0.651765651505397,
+              0.6749132666802594
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.44669870835827447,
+          "true_accept": {
+            "events": 3068,
+            "total": 6400,
+            "rate": 0.479375,
+            "wilson95_iid_reference": [
+              0.4671516889792277,
+              0.49162305557095703
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.13921874999999995,
+      "tar_far_01": 0.6634375,
+      "development_threshold_far_01": 0.33790399627016326,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "loss": 8.893184873905193,
+      "ce": 8.893184873905193,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8250929408334919
+    },
+    "class_validation": {
+      "loss": 9.56071800843095,
+      "accuracy_zero_margin": 0.7958889938379886,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 9.56071800843095,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9315770937499999,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3240058751200778,
+          "true_accept": {
+            "events": 4327,
+            "total": 6400,
+            "rate": 0.67609375,
+            "wilson95_iid_reference": [
+              0.6645261442056687,
+              0.6874500898241924
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4360488517512773,
+          "true_accept": {
+            "events": 3142,
+            "total": 6400,
+            "rate": 0.4909375,
+            "wilson95_iid_reference": [
+              0.47869884654977324,
+              0.5031870260556109
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.1365,
+      "tar_far_01": 0.67609375,
+      "development_threshold_far_01": 0.3240058751200778,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 8,
+    "train": {
+      "loss": 8.646652188293539,
+      "ce": 8.646652188293539,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8346845794111056
+    },
+    "class_validation": {
+      "loss": 9.351107773947897,
+      "accuracy_zero_margin": 0.800161921468088,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 9.351107773947897,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9370224895833333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3104737444778093,
+          "true_accept": {
+            "events": 4563,
+            "total": 6400,
+            "rate": 0.71296875,
+            "wilson95_iid_reference": [
+              0.7017605695107451,
+              0.7239214242627251
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.40442632148559254,
+          "true_accept": {
+            "events": 3610,
+            "total": 6400,
+            "rate": 0.5640625,
+            "wilson95_iid_reference": [
+              0.5518788419633366,
+              0.5761692999641196
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12453124999999998,
+      "tar_far_01": 0.71296875,
+      "development_threshold_far_01": 0.3104737444778093,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 9,
+    "train": {
+      "loss": 8.433900415546821,
+      "ce": 8.433900415546821,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8429245703519344
+    },
+    "class_validation": {
+      "loss": 9.313183748582134,
+      "accuracy_zero_margin": 0.8087077767282868,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 9.313183748582134,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9338367708333334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.31077644097650103,
+          "true_accept": {
+            "events": 4483,
+            "total": 6400,
+            "rate": 0.70046875,
+            "wilson95_iid_reference": [
+              0.6891291320777725,
+              0.7115678583927793
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.40901353990151246,
+          "true_accept": {
+            "events": 3444,
+            "total": 6400,
+            "rate": 0.538125,
+            "wilson95_iid_reference": [
+              0.5258916600823894,
+              0.5503125999915112
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12843749999999998,
+      "tar_far_01": 0.70046875,
+      "development_threshold_far_01": 0.31077644097650103,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 10,
+    "train": {
+      "loss": 8.24175813363073,
+      "ce": 8.24175813363073,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8500779426043672
+    },
+    "class_validation": {
+      "loss": 8.614321343089031,
+      "accuracy_zero_margin": 0.8295776548374039,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 8.614321343089031,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9388403020833334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2922522787094707,
+          "true_accept": {
+            "events": 4670,
+            "total": 6400,
+            "rate": 0.7296875,
+            "wilson95_iid_reference": [
+              0.7186713394672459,
+              0.7404280962238774
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.39829249075562967,
+          "true_accept": {
+            "events": 3624,
+            "total": 6400,
+            "rate": 0.56625,
+            "wilson95_iid_reference": [
+              0.5540720672666588,
+              0.5783484502388081
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12036666666666666,
+      "tar_far_01": 0.7296875,
+      "development_threshold_far_01": 0.2922522787094707,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 11,
+    "train": {
+      "loss": 8.073776474291387,
+      "ce": 8.073776474291387,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8552532351601859
+    },
+    "class_validation": {
+      "loss": 9.316293812771802,
+      "accuracy_zero_margin": 0.8084828858003869,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 9.316293812771802,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.929872625,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.33007543172917236,
+          "true_accept": {
+            "events": 4411,
+            "total": 6400,
+            "rate": 0.68921875,
+            "wilson95_iid_reference": [
+              0.6777693563312152,
+              0.7004411311667101
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4304844411668108,
+          "true_accept": {
+            "events": 3353,
+            "total": 6400,
+            "rate": 0.52390625,
+            "wilson95_iid_reference": [
+              0.5116598062898878,
+              0.5361240125269433
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.13312500000000005,
+      "tar_far_01": 0.68921875,
+      "development_threshold_far_01": 0.33007543172917236,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 12,
+    "train": {
+      "loss": 7.927757653590147,
+      "ce": 7.927757653590147,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8597249963257351
+    },
+    "class_validation": {
+      "loss": 8.920138159567317,
+      "accuracy_zero_margin": 0.8249449017226645,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 8.920138159567317,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9351253645833333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3089457896047507,
+          "true_accept": {
+            "events": 4451,
+            "total": 6400,
+            "rate": 0.69546875,
+            "wilson95_iid_reference": [
+              0.6840793630887473,
+              0.706623626060637
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.40165073358668896,
+          "true_accept": {
+            "events": 3556,
+            "total": 6400,
+            "rate": 0.555625,
+            "wilson95_iid_reference": [
+              0.5434215046327295,
+              0.5677617600652569
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12671875,
+      "tar_far_01": 0.69546875,
+      "development_threshold_far_01": 0.3089457896047507,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 13,
+    "train": {
+      "loss": 7.783307355744237,
+      "ce": 7.783307355744237,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8644184180663006
+    },
+    "class_validation": {
+      "loss": 8.340009521956558,
+      "accuracy_zero_margin": 0.8413619394593622,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 8.340009521956558,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9363117083333332,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2856958708779091,
+          "true_accept": {
+            "events": 4776,
+            "total": 6400,
+            "rate": 0.74625,
+            "wilson95_iid_reference": [
+              0.7354433254927475,
+              0.7567612395747423
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.39160804061205856,
+          "true_accept": {
+            "events": 3806,
+            "total": 6400,
+            "rate": 0.5946875,
+            "wilson95_iid_reference": [
+              0.5826060608058853,
+              0.6066553392137207
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12293333333333334,
+      "tar_far_01": 0.74625,
+      "development_threshold_far_01": 0.2856958708779091,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 14,
+    "train": {
+      "loss": 7.6541079710602515,
+      "ce": 7.6541079710602515,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8680709988459194
+    },
+    "class_validation": {
+      "loss": 9.280272193901485,
+      "accuracy_zero_margin": 0.8134754643997661,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 9.280272193901485,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9323078229166667,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.32010532743500864,
+          "true_accept": {
+            "events": 4445,
+            "total": 6400,
+            "rate": 0.69453125,
+            "wilson95_iid_reference": [
+              0.6831327067761404,
+              0.7056964071255254
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4179070770878425,
+          "true_accept": {
+            "events": 3505,
+            "total": 6400,
+            "rate": 0.54765625,
+            "wilson95_iid_reference": [
+              0.5354372803858913,
+              0.5598180447064844
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12968749999999996,
+      "tar_far_01": 0.69453125,
+      "development_threshold_far_01": 0.32010532743500864,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 15,
+    "train": {
+      "loss": 7.527748052337039,
+      "ce": 7.527748052337039,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8719717430953936
+    },
+    "class_validation": {
+      "loss": 8.539143243310198,
+      "accuracy_zero_margin": 0.8404623757477623,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 8.539143243310198,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9338029479166666,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.30065599980652524,
+          "true_accept": {
+            "events": 4612,
+            "total": 6400,
+            "rate": 0.720625,
+            "wilson95_iid_reference": [
+              0.7095024001611864,
+              0.731482908135321
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4101040146935145,
+          "true_accept": {
+            "events": 3554,
+            "total": 6400,
+            "rate": 0.5553125,
+            "wilson95_iid_reference": [
+              0.5431083382385714,
+              0.5674503013768418
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12749999999999995,
+      "tar_far_01": 0.720625,
+      "development_threshold_far_01": 0.30065599980652524,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 16,
+    "train": {
+      "loss": 7.412120428735794,
+      "ce": 7.412120428735794,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.874769003177938
+    },
+    "class_validation": {
+      "loss": 8.885670808239547,
+      "accuracy_zero_margin": 0.8293977420950839,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 8.885670808239547,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9344228385416667,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3047265151564677,
+          "true_accept": {
+            "events": 4584,
+            "total": 6400,
+            "rate": 0.71625,
+            "wilson95_iid_reference": [
+              0.7050780170590449,
+              0.7271625400814412
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4265620158546826,
+          "true_accept": {
+            "events": 3367,
+            "total": 6400,
+            "rate": 0.52609375,
+            "wilson95_iid_reference": [
+              0.5138486746636206,
+              0.5383075197312213
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12873333333333334,
+      "tar_far_01": 0.71625,
+      "development_threshold_far_01": 0.3047265151564677,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 17,
+    "train": {
+      "loss": 7.294246748809665,
+      "ce": 7.294246748809665,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8774939826381946
+    },
+    "class_validation": {
+      "loss": 7.792408340036137,
+      "accuracy_zero_margin": 0.8579588899383799,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 7.792408340036137,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9388338645833334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2734535902828768,
+          "true_accept": {
+            "events": 4834,
+            "total": 6400,
+            "rate": 0.7553125,
+            "wilson95_iid_reference": [
+              0.7446289922360576,
+              0.7656897002260481
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3748912831687617,
+          "true_accept": {
+            "events": 3917,
+            "total": 6400,
+            "rate": 0.61203125,
+            "wilson95_iid_reference": [
+              0.6000291164410495,
+              0.6238989756613554
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11859375000000005,
+      "tar_far_01": 0.7553125,
+      "development_threshold_far_01": 0.2734535902828768,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 18,
+    "train": {
+      "loss": 7.178525168737941,
+      "ce": 7.178525168737941,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8807152890381618
+    },
+    "class_validation": {
+      "loss": 7.784040042093257,
+      "accuracy_zero_margin": 0.8572392389691,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 7.784040042093257,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.94176690625,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2675472181015181,
+          "true_accept": {
+            "events": 4907,
+            "total": 6400,
+            "rate": 0.76671875,
+            "wilson95_iid_reference": [
+              0.7561992832863759,
+              0.7769182246896428
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3561702200389533,
+          "true_accept": {
+            "events": 4138,
+            "total": 6400,
+            "rate": 0.6465625,
+            "wilson95_iid_reference": [
+              0.6347660722009588,
+              0.6581830915257579
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11276666666666667,
+      "tar_far_01": 0.76671875,
+      "development_threshold_far_01": 0.2675472181015181,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 19,
+    "train": {
+      "loss": 7.073855830821919,
+      "ce": 7.073855830821919,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8835270052451638
+    },
+    "class_validation": {
+      "loss": 7.576768741891628,
+      "accuracy_zero_margin": 0.8626366212386992,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 7.576768741891628,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9396085,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2694380739631626,
+          "true_accept": {
+            "events": 4893,
+            "total": 6400,
+            "rate": 0.76453125,
+            "wilson95_iid_reference": [
+              0.7539795239526857,
+              0.7747656084453222
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3685689477174937,
+          "true_accept": {
+            "events": 4002,
+            "total": 6400,
+            "rate": 0.6253125,
+            "wilson95_iid_reference": [
+              0.6133818340197007,
+              0.6370928240920551
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11828125,
+      "tar_far_01": 0.76453125,
+      "development_threshold_far_01": 0.2694380739631626,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 20,
+    "train": {
+      "loss": 6.960774912560197,
+      "ce": 6.960774912560197,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8865266510701146
+    },
+    "class_validation": {
+      "loss": 7.713418855136509,
+      "accuracy_zero_margin": 0.8595781046192597,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 7.713418855136509,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.941590859375,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2680020942065774,
+          "true_accept": {
+            "events": 4894,
+            "total": 6400,
+            "rate": 0.7646875,
+            "wilson95_iid_reference": [
+              0.7541380654376698,
+              0.7749193795016244
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.365191567804909,
+          "true_accept": {
+            "events": 4057,
+            "total": 6400,
+            "rate": 0.63390625,
+            "wilson95_iid_reference": [
+              0.6220268874640976,
+              0.6456249604184144
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11593750000000003,
+      "tar_far_01": 0.7646875,
+      "development_threshold_far_01": 0.2680020942065774,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 21,
+    "train": {
+      "loss": 6.852166149165535,
+      "ce": 6.852166149165535,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8888059000262619
+    },
+    "class_validation": {
+      "loss": 7.912849222777831,
+      "accuracy_zero_margin": 0.8531012458957405,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 7.912849222777831,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9383214843750001,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.28340478328710245,
+          "true_accept": {
+            "events": 4812,
+            "total": 6400,
+            "rate": 0.751875,
+            "wilson95_iid_reference": [
+              0.741144041936977,
+              0.762303774616826
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.38640493885105237,
+          "true_accept": {
+            "events": 3817,
+            "total": 6400,
+            "rate": 0.59640625,
+            "wilson95_iid_reference": [
+              0.5843319700881967,
+              0.6083648678855605
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11859375000000005,
+      "tar_far_01": 0.751875,
+      "development_threshold_far_01": 0.28340478328710245,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 22,
+    "train": {
+      "loss": 6.742037626243608,
+      "ce": 6.742037626243608,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8914826924049931
+    },
+    "class_validation": {
+      "loss": 7.751186834968537,
+      "accuracy_zero_margin": 0.8560248279584401,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 7.751186834968537,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9429068697916667,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2765056358842977,
+          "true_accept": {
+            "events": 4898,
+            "total": 6400,
+            "rate": 0.7653125,
+            "wilson95_iid_reference": [
+              0.7547722509570942,
+              0.775534444147346
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3809955388162008,
+          "true_accept": {
+            "events": 3969,
+            "total": 6400,
+            "rate": 0.62015625,
+            "wilson95_iid_reference": [
+              0.6081967182834158,
+              0.6319716259658861
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11250000000000004,
+      "tar_far_01": 0.7653125,
+      "development_threshold_far_01": 0.2765056358842977,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 23,
+    "train": {
+      "loss": 6.62989946044468,
+      "ce": 6.62989946044468,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8939305961464791
+    },
+    "class_validation": {
+      "loss": 8.289682951339401,
+      "accuracy_zero_margin": 0.8462195835020015,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 8.289682951339401,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9371563645833334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2986974895410572,
+          "true_accept": {
+            "events": 4716,
+            "total": 6400,
+            "rate": 0.736875,
+            "wilson95_iid_reference": [
+              0.7259473272609933,
+              0.7475184853293078
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4086908162393755,
+          "true_accept": {
+            "events": 3688,
+            "total": 6400,
+            "rate": 0.57625,
+            "wilson95_iid_reference": [
+              0.5641013102849831,
+              0.5883072098628185
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12343333333333334,
+      "tar_far_01": 0.736875,
+      "development_threshold_far_01": 0.2986974895410572,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 24,
+    "train": {
+      "loss": 6.513805754033664,
+      "ce": 6.513805754033664,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8965447453192273
+    },
+    "class_validation": {
+      "loss": 7.478674706780883,
+      "accuracy_zero_margin": 0.8608824720010795,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 7.478674706780883,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.94240721875,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.26455782257723176,
+          "true_accept": {
+            "events": 4918,
+            "total": 6400,
+            "rate": 0.7684375,
+            "wilson95_iid_reference": [
+              0.7579436511898751,
+              0.7786092947402948
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3639369560297104,
+          "true_accept": {
+            "events": 4029,
+            "total": 6400,
+            "rate": 0.62953125,
+            "wilson95_iid_reference": [
+              0.6176252679207734,
+              0.6412818288057172
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11613333333333334,
+      "tar_far_01": 0.7684375,
+      "development_threshold_far_01": 0.26455782257723176,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 25,
+    "train": {
+      "loss": 6.395916554312543,
+      "ce": 6.395916554312543,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.8992745434876364
+    },
+    "class_validation": {
+      "loss": 8.066824458728824,
+      "accuracy_zero_margin": 0.8501776638330409,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 8.066824458728824,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9393636458333333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2915953865141561,
+          "true_accept": {
+            "events": 4776,
+            "total": 6400,
+            "rate": 0.74625,
+            "wilson95_iid_reference": [
+              0.7354433254927475,
+              0.7567612395747423
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.4017280990077372,
+          "true_accept": {
+            "events": 3755,
+            "total": 6400,
+            "rate": 0.58671875,
+            "wilson95_iid_reference": [
+              0.5746061089356144,
+              0.598727351478381
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.12015624999999996,
+      "tar_far_01": 0.74625,
+      "development_threshold_far_01": 0.2915953865141561,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 26,
+    "train": {
+      "loss": 6.277427961152346,
+      "ce": 6.277427961152346,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.901809183975868
+    },
+    "class_validation": {
+      "loss": 6.952185114047812,
+      "accuracy_zero_margin": 0.878244051634957,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.952185114047812,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.942475296875,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.254185371057829,
+          "true_accept": {
+            "events": 4960,
+            "total": 6400,
+            "rate": 0.775,
+            "wilson95_iid_reference": [
+              0.7646061959698317,
+              0.7850638766943702
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3574065154469795,
+          "true_accept": {
+            "events": 4103,
+            "total": 6400,
+            "rate": 0.64109375,
+            "wilson95_iid_reference": [
+              0.6292603977089974,
+              0.6527578270726926
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.114,
+      "tar_far_01": 0.775,
+      "development_threshold_far_01": 0.254185371057829,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 27,
+    "train": {
+      "loss": 6.157296394231015,
+      "ce": 6.157296394231015,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9040787955157102
+    },
+    "class_validation": {
+      "loss": 6.712129413682118,
+      "accuracy_zero_margin": 0.8829217829352763,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.712129413682118,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9460736875,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.25059064012873233,
+          "true_accept": {
+            "events": 5042,
+            "total": 6400,
+            "rate": 0.7878125,
+            "wilson95_iid_reference": [
+              0.7776245571396795,
+              0.7976551439100138
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.352007504716809,
+          "true_accept": {
+            "events": 4234,
+            "total": 6400,
+            "rate": 0.6615625,
+            "wilson95_iid_reference": [
+              0.6498760045911482,
+              0.6730551630990704
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10859375000000004,
+      "tar_far_01": 0.7878125,
+      "development_threshold_far_01": 0.25059064012873233,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 28,
+    "train": {
+      "loss": 6.027242975869919,
+      "ce": 6.027242975869919,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9070567571539746
+    },
+    "class_validation": {
+      "loss": 6.718233763863296,
+      "accuracy_zero_margin": 0.8840912157603562,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.718233763863296,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9428279427083333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.25200414036816565,
+          "true_accept": {
+            "events": 5009,
+            "total": 6400,
+            "rate": 0.78265625,
+            "wilson95_iid_reference": [
+              0.7723837463898923,
+              0.7925896407973473
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3416146196526291,
+          "true_accept": {
+            "events": 4298,
+            "total": 6400,
+            "rate": 0.6715625,
+            "wilson95_iid_reference": [
+              0.6599564883606495,
+              0.6829626819719037
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.1121875,
+      "tar_far_01": 0.78265625,
+      "development_threshold_far_01": 0.25200414036816565,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 29,
+    "train": {
+      "loss": 5.902207719098053,
+      "ce": 5.902207719098053,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9094492457517064
+    },
+    "class_validation": {
+      "loss": 6.608963865781932,
+      "accuracy_zero_margin": 0.8831016956775963,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.608963865781932,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9422760156249999,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.25055564329270197,
+          "true_accept": {
+            "events": 5043,
+            "total": 6400,
+            "rate": 0.78796875,
+            "wilson95_iid_reference": [
+              0.7777834064160574,
+              0.7978086071749222
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.34955305930957653,
+          "true_accept": {
+            "events": 4237,
+            "total": 6400,
+            "rate": 0.66203125,
+            "wilson95_iid_reference": [
+              0.6503483972520078,
+              0.6735197080620702
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.1122,
+      "tar_far_01": 0.78796875,
+      "development_threshold_far_01": 0.25055564329270197,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 30,
+    "train": {
+      "loss": 5.765998079711457,
+      "ce": 5.765998079711457,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9121742252119629
+    },
+    "class_validation": {
+      "loss": 6.551866601290171,
+      "accuracy_zero_margin": 0.886070255925876,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.551866601290171,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9443216822916666,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2479922081902859,
+          "true_accept": {
+            "events": 5078,
+            "total": 6400,
+            "rate": 0.7934375,
+            "wilson95_iid_reference": [
+              0.7833445215280788,
+              0.8031784310079275
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3572038614225466,
+          "true_accept": {
+            "events": 4177,
+            "total": 6400,
+            "rate": 0.65265625,
+            "wilson95_iid_reference": [
+              0.6409029408281122,
+              0.6642264120087773
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10765625000000001,
+      "tar_far_01": 0.7934375,
+      "development_threshold_far_01": 0.2479922081902859,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 31,
+    "train": {
+      "loss": 5.627624666462288,
+      "ce": 5.627624666462288,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9149931694811938
+    },
+    "class_validation": {
+      "loss": 6.327637814104984,
+      "accuracy_zero_margin": 0.8889488598029955,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.327637814104984,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9426024531250001,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2370074402765561,
+          "true_accept": {
+            "events": 5095,
+            "total": 6400,
+            "rate": 0.79609375,
+            "wilson95_iid_reference": [
+              0.7860466244585751,
+              0.8057856412793014
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3366564218253695,
+          "true_accept": {
+            "events": 4301,
+            "total": 6400,
+            "rate": 0.67203125,
+            "wilson95_iid_reference": [
+              0.6604291549173389,
+              0.6834269530390737
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11,
+      "tar_far_01": 0.79609375,
+      "development_threshold_far_01": 0.2370074402765561,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 32,
+    "train": {
+      "loss": 5.481145023035578,
+      "ce": 5.481145023035578,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9177229676496028
+    },
+    "class_validation": {
+      "loss": 6.4115609466823145,
+      "accuracy_zero_margin": 0.8893536634732155,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.4115609466823145,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9445342291666667,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2434156644454693,
+          "true_accept": {
+            "events": 5043,
+            "total": 6400,
+            "rate": 0.78796875,
+            "wilson95_iid_reference": [
+              0.7777834064160574,
+              0.7978086071749222
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.34507315639132574,
+          "true_accept": {
+            "events": 4239,
+            "total": 6400,
+            "rate": 0.66234375,
+            "wilson95_iid_reference": [
+              0.6506633327490897,
+              0.6738293976475612
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10946666666666667,
+      "tar_far_01": 0.78796875,
+      "development_threshold_far_01": 0.2434156644454693,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 33,
+    "train": {
+      "loss": 5.333930880354839,
+      "ce": 5.333930880354839,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9206214206033504
+    },
+    "class_validation": {
+      "loss": 6.307117407767926,
+      "accuracy_zero_margin": 0.8899833580713354,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 6.307117407767926,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.943592875,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.24364679901597472,
+          "true_accept": {
+            "events": 5045,
+            "total": 6400,
+            "rate": 0.78828125,
+            "wilson95_iid_reference": [
+              0.7781011115306936,
+              0.7981155271428589
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3385880745466624,
+          "true_accept": {
+            "events": 4322,
+            "total": 6400,
+            "rate": 0.6753125,
+            "wilson95_iid_reference": [
+              0.6637381854185777,
+              0.686676485904851
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.11124999999999996,
+      "tar_far_01": 0.78828125,
+      "development_threshold_far_01": 0.24364679901597472,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 34,
+    "train": {
+      "loss": 5.17585685630323,
+      "ce": 5.17585685630323,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9235367390356319
+    },
+    "class_validation": {
+      "loss": 5.973871560080227,
+      "accuracy_zero_margin": 0.8952008275986146,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.973871560080227,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9448713333333334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.23349395412636456,
+          "true_accept": {
+            "events": 5167,
+            "total": 6400,
+            "rate": 0.80734375,
+            "wilson95_iid_reference": [
+              0.7974982595304663,
+              0.8168205091800367
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.33469343160477055,
+          "true_accept": {
+            "events": 4380,
+            "total": 6400,
+            "rate": 0.684375,
+            "wilson95_iid_reference": [
+              0.6728807615336694,
+              0.695648037184375
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10646666666666667,
+      "tar_far_01": 0.80734375,
+      "development_threshold_far_01": 0.23349395412636456,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 35,
+    "train": {
+      "loss": 5.0139877554135,
+      "ce": 5.0139877554135,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9261749817491429
+    },
+    "class_validation": {
+      "loss": 5.7559328557497755,
+      "accuracy_zero_margin": 0.8982593442180542,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.7559328557497755,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9454608124999999,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.22865617562920207,
+          "true_accept": {
+            "events": 5189,
+            "total": 6400,
+            "rate": 0.81078125,
+            "wilson95_iid_reference": [
+              0.8009998499080516,
+              0.8201897947107538
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3285777802655067,
+          "true_accept": {
+            "events": 4436,
+            "total": 6400,
+            "rate": 0.693125,
+            "wilson95_iid_reference": [
+              0.6817128254427797,
+              0.7043054755873076
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10526666666666666,
+      "tar_far_01": 0.81078125,
+      "development_threshold_far_01": 0.22865617562920207,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 36,
+    "train": {
+      "loss": 4.849561095030074,
+      "ce": 4.849561095030074,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9292179959474665
+    },
+    "class_validation": {
+      "loss": 5.72365271831199,
+      "accuracy_zero_margin": 0.8988440606305942,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.72365271831199,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9443326770833333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.22731109212287473,
+          "true_accept": {
+            "events": 5163,
+            "total": 6400,
+            "rate": 0.80671875,
+            "wilson95_iid_reference": [
+              0.7968617340215277,
+              0.8162077845238295
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3214218041799158,
+          "true_accept": {
+            "events": 4449,
+            "total": 6400,
+            "rate": 0.69515625,
+            "wilson95_iid_reference": [
+              0.6837638048614245,
+              0.706314559205387
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10687500000000005,
+      "tar_far_01": 0.80671875,
+      "development_threshold_far_01": 0.22731109212287473,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 37,
+    "train": {
+      "loss": 4.678598548347013,
+      "ce": 4.678598548347013,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9324826707208065
+    },
+    "class_validation": {
+      "loss": 5.817241102664817,
+      "accuracy_zero_margin": 0.8966851077227544,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.817241102664817,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9446002239583333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.23335657248610348,
+          "true_accept": {
+            "events": 5105,
+            "total": 6400,
+            "rate": 0.79765625,
+            "wilson95_iid_reference": [
+              0.7876364043976963,
+              0.8073189867530449
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3264861454958884,
+          "true_accept": {
+            "events": 4409,
+            "total": 6400,
+            "rate": 0.68890625,
+            "wilson95_iid_reference": [
+              0.6774539196169967,
+              0.7001319427983558
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10933333333333334,
+      "tar_far_01": 0.79765625,
+      "development_threshold_far_01": 0.23335657248610348,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 38,
+    "train": {
+      "loss": 4.505561986617311,
+      "ce": 4.505561986617311,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9350775450609446
+    },
+    "class_validation": {
+      "loss": 5.441677100540564,
+      "accuracy_zero_margin": 0.9019025772500338,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.441677100540564,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9459983229166666,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.22769218849192768,
+          "true_accept": {
+            "events": 5206,
+            "total": 6400,
+            "rate": 0.8134375,
+            "wilson95_iid_reference": [
+              0.8037064467686933,
+              0.8227925110519824
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.32660817832417893,
+          "true_accept": {
+            "events": 4467,
+            "total": 6400,
+            "rate": 0.69796875,
+            "wilson95_iid_reference": [
+              0.686604050041459,
+              0.7090959397685093
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10609374999999999,
+      "tar_far_01": 0.8134375,
+      "development_threshold_far_01": 0.22769218849192768,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 39,
+    "train": {
+      "loss": 4.3260888633272065,
+      "ce": 4.3260888633272065,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9381856118193274
+    },
+    "class_validation": {
+      "loss": 5.248164574873569,
+      "accuracy_zero_margin": 0.9059955921378131,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.248164574873569,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9462074895833333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2163826249969358,
+          "true_accept": {
+            "events": 5235,
+            "total": 6400,
+            "rate": 0.81796875,
+            "wilson95_iid_reference": [
+              0.808325273894146,
+              0.8272307476238374
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3183415616921352,
+          "true_accept": {
+            "events": 4512,
+            "total": 6400,
+            "rate": 0.705,
+            "wilson95_iid_reference": [
+              0.6937068594325024,
+              0.716047194735357
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10781249999999998,
+      "tar_far_01": 0.81796875,
+      "development_threshold_far_01": 0.2163826249969358,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 40,
+    "train": {
+      "loss": 4.1452017321655,
+      "ce": 4.1452017321655,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9411515266872105
+    },
+    "class_validation": {
+      "loss": 5.1906358613094135,
+      "accuracy_zero_margin": 0.907254981334053,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.1906358613094135,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9450640677083334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.21619150455843691,
+          "true_accept": {
+            "events": 5240,
+            "total": 6400,
+            "rate": 0.81875,
+            "wilson95_iid_reference": [
+              0.8091218425499854,
+              0.8279957416744305
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3108738401111479,
+          "true_accept": {
+            "events": 4576,
+            "total": 6400,
+            "rate": 0.715,
+            "wilson95_iid_reference": [
+              0.7038141431481422,
+              0.725927913662052
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10468750000000004,
+      "tar_far_01": 0.81875,
+      "development_threshold_far_01": 0.21619150455843691,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 41,
+    "train": {
+      "loss": 3.9653404387187323,
+      "ce": 3.9653404387187323,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9439030090423058
+    },
+    "class_validation": {
+      "loss": 5.092438062589693,
+      "accuracy_zero_margin": 0.9082445014168129,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.092438062589693,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9450528802083333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.21767844063582223,
+          "true_accept": {
+            "events": 5230,
+            "total": 6400,
+            "rate": 0.8171875,
+            "wilson95_iid_reference": [
+              0.8075287702063727,
+              0.8264656886051782
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.30678711404962755,
+          "true_accept": {
+            "events": 4618,
+            "total": 6400,
+            "rate": 0.7215625,
+            "wilson95_iid_reference": [
+              0.7104506502851957,
+              0.7324085332590307
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10624999999999996,
+      "tar_far_01": 0.8171875,
+      "development_threshold_far_01": 0.21767844063582223,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 42,
+    "train": {
+      "loss": 3.7892716432253692,
+      "ce": 3.7892716432253692,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9467171346033841
+    },
+    "class_validation": {
+      "loss": 5.006631885769289,
+      "accuracy_zero_margin": 0.9082894796023928,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 5.006631885769289,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9457889687500001,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.21213298046534743,
+          "true_accept": {
+            "events": 5252,
+            "total": 6400,
+            "rate": 0.820625,
+            "wilson95_iid_reference": [
+              0.8110338743555955,
+              0.8298314603642581
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3077344206016314,
+          "true_accept": {
+            "events": 4572,
+            "total": 6400,
+            "rate": 0.714375,
+            "wilson95_iid_reference": [
+              0.7031822451896669,
+              0.7253105614553813
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10718749999999999,
+      "tar_far_01": 0.820625,
+      "development_threshold_far_01": 0.21213298046534743,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 43,
+    "train": {
+      "loss": 3.622286198661346,
+      "ce": 3.622286198661346,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9489024187505571
+    },
+    "class_validation": {
+      "loss": 4.903755954942663,
+      "accuracy_zero_margin": 0.9096388251697927,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.903755954942663,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9453642083333332,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2104433512405983,
+          "true_accept": {
+            "events": 5260,
+            "total": 6400,
+            "rate": 0.821875,
+            "wilson95_iid_reference": [
+              0.8123087734398575,
+              0.8310550616102879
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.307660551024912,
+          "true_accept": {
+            "events": 4561,
+            "total": 6400,
+            "rate": 0.71265625,
+            "wilson95_iid_reference": [
+              0.7014446593505378,
+              0.7236127093403592
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10750000000000004,
+      "tar_far_01": 0.821875,
+      "development_threshold_far_01": 0.2104433512405983,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 44,
+    "train": {
+      "loss": 3.4630176305941482,
+      "ce": 3.4630176305941482,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9516008953159747
+    },
+    "class_validation": {
+      "loss": 4.867165260725013,
+      "accuracy_zero_margin": 0.9091440651284127,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.867165260725013,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9449008177083332,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.20915063813717155,
+          "true_accept": {
+            "events": 5237,
+            "total": 6400,
+            "rate": 0.81828125,
+            "wilson95_iid_reference": [
+              0.8086438935421029,
+              0.8275367530584535
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.3036670837739664,
+          "true_accept": {
+            "events": 4594,
+            "total": 6400,
+            "rate": 0.7178125,
+            "wilson95_iid_reference": [
+              0.7066580062205281,
+              0.7287056763328226
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10906249999999995,
+      "tar_far_01": 0.81828125,
+      "development_threshold_far_01": 0.20915063813717155,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 45,
+    "train": {
+      "loss": 3.320623237693115,
+      "ce": 3.320623237693115,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9536488462808006
+    },
+    "class_validation": {
+      "loss": 4.783310947461965,
+      "accuracy_zero_margin": 0.9107183016237125,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.783310947461965,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9452754895833333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.20497769924446985,
+          "true_accept": {
+            "events": 5272,
+            "total": 6400,
+            "rate": 0.82375,
+            "wilson95_iid_reference": [
+              0.8142214423692726,
+              0.8328901431763105
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.29705869869950235,
+          "true_accept": {
+            "events": 4655,
+            "total": 6400,
+            "rate": 0.72734375,
+            "wilson95_iid_reference": [
+              0.7162995193054147,
+              0.7381152282664112
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.1061,
+      "tar_far_01": 0.82375,
+      "development_threshold_far_01": 0.20497769924446985,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 46,
+    "train": {
+      "loss": 3.1981110951758076,
+      "ce": 3.1981110951758076,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9554799553787625
+    },
+    "class_validation": {
+      "loss": 4.757623777748553,
+      "accuracy_zero_margin": 0.9115728871497324,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.757623777748553,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9440245052083333,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2074431929738685,
+          "true_accept": {
+            "events": 5256,
+            "total": 6400,
+            "rate": 0.82125,
+            "wilson95_iid_reference": [
+              0.8116713026612853,
+              0.8304432822237143
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.29691513401846,
+          "true_accept": {
+            "events": 4635,
+            "total": 6400,
+            "rate": 0.72421875,
+            "wilson95_iid_reference": [
+              0.7131376838509319,
+              0.7350308128951645
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10624999999999996,
+      "tar_far_01": 0.82125,
+      "development_threshold_far_01": 0.2074431929738685,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 47,
+    "train": {
+      "loss": 3.0966879907892415,
+      "ce": 3.0966879907892415,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9567569130391833
+    },
+    "class_validation": {
+      "loss": 4.739342427986148,
+      "accuracy_zero_margin": 0.9112130616650924,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.739342427986148,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9450466666666667,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.20285153208057694,
+          "true_accept": {
+            "events": 5281,
+            "total": 6400,
+            "rate": 0.82515625,
+            "wilson95_iid_reference": [
+              0.8156561988468874,
+              0.8342661995702741
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.29854876453140894,
+          "true_accept": {
+            "events": 4641,
+            "total": 6400,
+            "rate": 0.72515625,
+            "wilson95_iid_reference": [
+              0.714086163881888,
+              0.7359562081119272
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10531250000000003,
+      "tar_far_01": 0.82515625,
+      "development_threshold_far_01": 0.20285153208057694,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 48,
+    "train": {
+      "loss": 3.0210282673942865,
+      "ce": 3.0210282673942865,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9579158123498671
+    },
+    "class_validation": {
+      "loss": 4.725642971453523,
+      "accuracy_zero_margin": 0.9111231052939325,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.725642971453523,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9447927916666666,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.20411953369344124,
+          "true_accept": {
+            "events": 5274,
+            "total": 6400,
+            "rate": 0.8240625,
+            "wilson95_iid_reference": [
+              0.814540258177432,
+              0.8331959524507241
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.29741563695498113,
+          "true_accept": {
+            "events": 4645,
+            "total": 6400,
+            "rate": 0.72578125,
+            "wilson95_iid_reference": [
+              0.7147185174646385,
+              0.7365731046943228
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10593333333333334,
+      "tar_far_01": 0.8240625,
+      "development_threshold_far_01": 0.20411953369344124,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 49,
+    "train": {
+      "loss": 2.9687986560971797,
+      "ce": 2.9687986560971797,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9586651214675858
+    },
+    "class_validation": {
+      "loss": 4.715640077190736,
+      "accuracy_zero_margin": 0.9117078217064724,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.715640077190736,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9446506979166667,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.20291544599130687,
+          "true_accept": {
+            "events": 5276,
+            "total": 6400,
+            "rate": 0.824375,
+            "wilson95_iid_reference": [
+              0.8148590848035858,
+              0.8335017509071433
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2989575007104299,
+          "true_accept": {
+            "events": 4611,
+            "total": 6400,
+            "rate": 0.72046875,
+            "wilson95_iid_reference": [
+              0.7093443642661086,
+              0.7313286314891123
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10593750000000002,
+      "tar_far_01": 0.824375,
+      "development_threshold_far_01": 0.20291544599130687,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  },
+  {
+    "epoch": 50,
+    "train": {
+      "loss": 2.9417822063084813,
+      "ce": 2.9417822063084813,
+      "kd": 0.0,
+      "accuracy_zero_margin": 0.9589349691241276
+    },
+    "class_validation": {
+      "loss": 4.71246086837459,
+      "accuracy_zero_margin": 0.9108982143660325,
+      "images": 22233,
+      "role": "image holdout of training identities, not unseen identity performance"
+    },
+    "holdout_kd": 0.0,
+    "holdout_total_loss": 4.71246086837459,
+    "verification": {
+      "positive_pairs": 6400,
+      "negative_pairs": 30000,
+      "auc": 0.9449384739583334,
+      "tar_at_far": [
+        {
+          "target_far": 0.01,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.2036106637571355,
+          "true_accept": {
+            "events": 5270,
+            "total": 6400,
+            "rate": 0.8234375,
+            "wilson95_iid_reference": [
+              0.8139026373565126,
+              0.8325843231064978
+            ]
+          },
+          "false_accept": {
+            "events": 300,
+            "total": 30000,
+            "rate": 0.01,
+            "wilson95_iid_reference": [
+              0.008935147710421129,
+              0.011190323877923552
+            ]
+          }
+        },
+        {
+          "target_far": 0.001,
+          "impostor_pairs": 30000,
+          "status": "DEVELOPMENT_ESTIMATE",
+          "support_rule": "at least 20 expected false accepts at target FAR; not independence proof",
+          "threshold": 0.29303314453638735,
+          "true_accept": {
+            "events": 4667,
+            "total": 6400,
+            "rate": 0.72921875,
+            "wilson95_iid_reference": [
+              0.7181969448437282,
+              0.7399655532235356
+            ]
+          },
+          "false_accept": {
+            "events": 30,
+            "total": 30000,
+            "rate": 0.001,
+            "wilson95_iid_reference": [
+              0.0007005894631828397,
+              0.001427186705355928
+            ]
+          }
+        }
+      ],
+      "threshold_fit_and_metrics_share_development_data": true,
+      "eer": 0.10453124999999996,
+      "tar_far_01": 0.8234375,
+      "development_threshold_far_01": 0.2036106637571355,
+      "statistical_scope": "Correlated pairs; no iid population guarantee",
+      "role": "selection",
+      "images": 15008,
+      "threshold_not_camera_threshold": true
+    },
+    "images": 415049
+  }
+]

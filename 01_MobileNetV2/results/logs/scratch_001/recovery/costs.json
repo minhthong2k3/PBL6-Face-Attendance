@@ -1,0 +1,12 @@
+{
+  "dense": {
+    "parameters": 2295424,
+    "macs_per_face_112": 313158592,
+    "counter": "torch-pruning 1.6.1 count_ops_and_params; not measured latency"
+  },
+  "pruned": {
+    "parameters": 1936112,
+    "macs_per_face_112": 262017488,
+    "counter": "torch-pruning 1.6.1 count_ops_and_params; not measured latency"
+  }
+}

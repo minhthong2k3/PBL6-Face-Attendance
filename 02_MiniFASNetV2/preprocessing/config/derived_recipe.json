@@ -1,0 +1,77 @@
+{
+  "tool_version": "pbl6-pad-curation-2.1",
+  "source_plan_id": "6b596d4bc4bb8cfa3508bf19392fefdefce6f30ace57457b8ea88b0b9df61a75",
+  "policy_sha256": "74f4aab516abd353f1f5314a1822993321f36e905f135b5dd316e99a2f00613d",
+  "source_inventory_sha256": "0b9e8fa884896a9aa2cb3cc0040647f73e8cb614ab2e2b6d3dbcbe744bc64e6f",
+  "quarantine_count": 2,
+  "splits": {
+    "train": {
+      "images": 396635,
+      "spoof": 266367,
+      "real": 130268,
+      "subjects": 6551
+    },
+    "val": {
+      "images": 48044,
+      "spoof": 31973,
+      "real": 16071,
+      "subjects": 819
+    },
+    "calibration": {
+      "images": 48243,
+      "spoof": 32340,
+      "real": 15903,
+      "subjects": 819
+    },
+    "test": {
+      "images": 67170,
+      "spoof": 47247,
+      "real": 19923,
+      "subjects": 1004
+    }
+  },
+  "test_source_manifest_content_sha256": "a54b74696876134171daee0417b68b486bd8b0447a5442d4443a8bcdf746ed40",
+  "source_preprocessing_recipe": {
+    "augmentation": "none",
+    "bbox_policy": "int(raw224) then int(value*source_dimension/224), official client convention",
+    "crop_policy": "minivision_edge_shift_inclusive_v1",
+    "decode": "BGR_uint8_IGNORE_EXIF_ORIENTATION",
+    "images_per_shard": 25000,
+    "labels": {
+      "project": {
+        "0": "SPOOF",
+        "1": "REAL"
+      },
+      "source": {
+        "0": "REAL",
+        "1": "SPOOF"
+      }
+    },
+    "normalization": "none",
+    "numpy_version": "2.0.2",
+    "opencv_version": "4.13.0",
+    "part_count": 2,
+    "png_compression": 3,
+    "resize": "opencv_INTER_LINEAR",
+    "review_policy": "quarantine_train_overlap_subjects_cross_subject_exact_duplicates_and_two_bad_bbox_records; preserve_test; JSON_labels",
+    "review_policy_sha256": "6667a7b7b1fbac164d0d230c49b92a64b9819b5f1cc3d2361ba5c17c7f865937",
+    "scale": 2.7,
+    "seed": 20260930,
+    "size": 80,
+    "source_ref": "attentionlayer241/celeba-spoof-for-face-antispoofing",
+    "source_version_declared_by_user": "2",
+    "tool_version": "pbl6-pad-export-2.0-reviewed"
+  },
+  "manifest_sha256": {
+    "train": "63e6ff7f6f5af33aeec6201dfc13b3211103edb025a6d96becc468dfb2d572de",
+    "val": "f0ae81eff684304cf5a570591c9fd10a2b273113c275cc89c624427d5defa043",
+    "calibration": "9232ba6d1fb0fedbebdf26597aa2511f79d5581e29f6dd2d940828abb1c7baef",
+    "test": "03bd5eb3b3c5ed331333d8f028eb3061ee7f07f66fadecc13246994cef81f45f"
+  },
+  "quarantine_manifest_sha256": "3b77183000dac2f4024a12526ef7bc142c507d532c6c8ad21b9daad16f20055f",
+  "labels": {
+    "0": "SPOOF",
+    "1": "REAL"
+  },
+  "derived_dataset_id": "864deeb684badd940fec10d091e65de2ab30a6b21a460ea46256f704afecf120"
+}

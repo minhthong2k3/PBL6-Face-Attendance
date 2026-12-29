@@ -1,0 +1,25 @@
+{
+  "model": "minifasnetv2",
+  "run": "pad_002",
+  "models": [
+    "B0_scratch"
+  ],
+  "training": {
+    "tailieu/ket_qua/minifasnetv2/models/pad_002/minifasnetv2_baseline.onnx": "bb9cf5ad6c60ac160bf12a1f8f12d9a40c9acc753ccd98fbaf5f32913963a340",
+    "tailieu/ket_qua/minifasnetv2/models/pad_002/model_manifest.json": "852a43e1c1b9242922e978272095b0862568dd57e206795fc112b401738ada81",
+    "tailieu/ket_qua/minifasnetv2/runs/pad_002/summary.json": "e924abf541cfc86918889a26f2ded9afaa97efa128a4c95ee617361f2ab1dc8c",
+    "tailieu/ket_qua/minifasnetv2/runs/pad_002/best.pt": "e2f430460d4e857e2c0e1c994f09249feb3d7f7a86ad3f55051850016e5af762"
+  },
+  "calibration": {
+    "minifasnetv2_train/dataset/metadata/derived_recipe.json": "30c834932f739bac4a5a120da86de00f9ca1df50fa8aa5f4de196e9ce4d451c4",
+    "minifasnetv2_train/dataset/manifests/calibration.csv": "9232ba6d1fb0fedbebdf26597aa2511f79d5581e29f6dd2d940828abb1c7baef"
+  },
+  "code": {
+    "tailieu/cong_cu/danh_gia_onnx/evaluate.py": "032ad8875539b13eb004c42c96b6682c322878ce0df4f715d92dac17e2cfc489",
+    "tailieu/cong_cu/danh_gia_onnx/metrics.py": "532cb9f5f51420d2572b74cafc02271b1ccd2b520327a028cfc5d65220fd1bee"
+  },
+  "target": 0.01,
+  "numpy": "2.5.2",
+  "opencv": "4.13.0",
+  "public_test_previously_observed": true
+}

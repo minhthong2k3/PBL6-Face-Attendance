@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "source_plan_id": "6b596d4bc4bb8cfa3508bf19392fefdefce6f30ace57457b8ea88b0b9df61a75",
+  "expected_source_images": 560094,
+  "policy": "Quarantine exactly the reviewed cross-split identical processed-image pair; preserve archives, split assignments and test.",
+  "quarantine": [
+    {
+      "project_split": "calibration",
+      "processed_path": "calibration/1_real/3882/052962-1677c945f505ccd6.png",
+      "source_path": "Data/train/3882/live/052962.jpg",
+      "subject_id": "3882",
+      "project_binary_label": "1",
+      "processed_sha256": "5c12436aad55ae645048fc06f8793a6be2b6a955159526c80f7ee7f32bf09e3f",
+      "processed_pixels_sha256": "1aa79fecadb06bc18c6233841ec82c5688022203da66a5c718068f9cb3a53941",
+      "reason": "CROSS_SPLIT_IDENTICAL_PROCESSED_PIXELS"
+    },
+    {
+      "project_split": "train",
+      "processed_path": "train/1_real/8504/330190-a05cb786318865c7.png",
+      "source_path": "Data/train/8504/live/330190.jpg",
+      "subject_id": "8504",
+      "project_binary_label": "1",
+      "processed_sha256": "5c12436aad55ae645048fc06f8793a6be2b6a955159526c80f7ee7f32bf09e3f",
+      "processed_pixels_sha256": "1aa79fecadb06bc18c6233841ec82c5688022203da66a5c718068f9cb3a53941",
+      "reason": "CROSS_SPLIT_IDENTICAL_PROCESSED_PIXELS"
+    }
+  ]
+}

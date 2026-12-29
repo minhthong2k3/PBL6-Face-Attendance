@@ -1,0 +1,31 @@
+{
+  "model": "mobilenetv2",
+  "run": "scratch_001",
+  "models": [
+    "S_scratch",
+    "SO_scratch_optimized"
+  ],
+  "training": {
+    "tailieu/ket_qua/mobilenetv2/exports/scratch_001/EXPORT_COMPLETE.json": "2abf345d0428d34a2be1bce2e7c19dc2aecc9465b5eeb7f53155efc71930d1a6",
+    "tailieu/ket_qua/mobilenetv2/exports/scratch_001/mobilenetv2_scratch.onnx": "ca04cd573cbbdacf76c7ca14879afecc5b0a8f02870550f2b383c07cb78703c6",
+    "tailieu/ket_qua/mobilenetv2/exports/scratch_001/mobilenetv2_scratch.json": "16284f9cb53ecf967a33d61f2017e2e475b1e5113679635bf30c6a9b88401daf",
+    "tailieu/ket_qua/mobilenetv2/runs/scratch_001/scratch/complete.json": "7e6b8400822c5007a9c63a13f6e27c6f1a8e4339b3d32e3617b1285b4a7dc46d",
+    "tailieu/ket_qua/mobilenetv2/runs/scratch_001/scratch/best.pt": "9102e88bdf21d1743894414cc34bef90c958048a30832385fa85a71e27178fbc",
+    "tailieu/ket_qua/mobilenetv2/exports/scratch_001/optimized_mobilenetv2_face.onnx": "815fcac019b90111c1cf701519d390201504bb7c50d29d71f654fc9649e282bc",
+    "tailieu/ket_qua/mobilenetv2/exports/scratch_001/optimized_mobilenetv2_face.json": "ad05bd1fd1407e21dc6ad81b758ef66ceb2b2eaf4ecb827950aae7645eed4265",
+    "tailieu/ket_qua/mobilenetv2/runs/scratch_001/recovery/complete.json": "7f2dd1521021dd9b9629c80e690a08f4c65a844fa5d01f2c0634ef56490cb0dd",
+    "tailieu/ket_qua/mobilenetv2/runs/scratch_001/recovery/best.pt": "04e98dea30efd95ceeac3d87c2e570732a1cbd38e0ddc96c72aa9d7ac65eb067"
+  },
+  "calibration": {
+    "mobilenetv2_train/source_protocol.json": "1b8a04cb831a2d3df114e5f35ee504729e0de144209bec4e96431b32f1423069",
+    "mobilenetv2_train/dataset/manifests/validation.jsonl": "9dbf2f33b65405a49ceae6585e559e6b28eb198f7d36dc7d80b369007d3e3bbd"
+  },
+  "code": {
+    "tailieu/cong_cu/danh_gia_onnx/evaluate.py": "032ad8875539b13eb004c42c96b6682c322878ce0df4f715d92dac17e2cfc489",
+    "tailieu/cong_cu/danh_gia_onnx/metrics.py": "532cb9f5f51420d2572b74cafc02271b1ccd2b520327a028cfc5d65220fd1bee"
+  },
+  "target": 0.01,
+  "numpy": "2.5.2",
+  "opencv": "4.13.0",
+  "public_test_previously_observed": true
+}

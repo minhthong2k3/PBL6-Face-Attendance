@@ -1,0 +1,29 @@
+# Dữ liệu huấn luyện và báo cáo lưu riêng
+/01_MobileNetV2/dataset/
+/01_MobileNetV2/raw_recordio/
+/02_MiniFASNetV2/dataset/
+/06_BaoCao/
+
+# Dữ liệu của máy cài đặt
+runtime/
+tls/
+config/pi.json
+*.sqlite3
+*.sqlite3-*
+*.key
+*.pem
+.env
+.env.*
+TAI_KHOAN_KHOI_TAO.txt
+
+# Môi trường phát triển và kết quả chạy thử mới
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.pytest_cache/
+.vscode/
+Thumbs.db
+.DS_Store
+lan_moi/
+lan_chay/

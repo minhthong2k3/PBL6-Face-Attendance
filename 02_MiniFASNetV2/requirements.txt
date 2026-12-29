@@ -1,0 +1,7 @@
+# Python 3.12. PyTorch CUDA 13.0 dùng cho huấn luyện.
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.13.0+cu130
+numpy==2.5.2
+opencv-python==4.13.0.92
+onnx==1.22.0
+onnxruntime==1.24.4

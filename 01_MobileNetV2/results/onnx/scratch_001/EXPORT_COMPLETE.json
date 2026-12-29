@@ -1,0 +1,69 @@
+{
+  "status": "OPENCV_CPU_PARITY_VERIFIED_TEST_PENDING",
+  "models": {
+    "scratch": {
+      "status": "OPENCV_CPU_PARITY_PASS",
+      "sample_kind": "synthetic numeric parity only; not quality evaluation",
+      "model_sha256": "ca04cd573cbbdacf76c7ca14879afecc5b0a8f02870550f2b383c07cb78703c6",
+      "bytes": 9088193,
+      "input": [
+        1,
+        3,
+        112,
+        112
+      ],
+      "output": [
+        1,
+        512
+      ],
+      "opset": 13,
+      "precision": "FP32",
+      "normalization": "(RGB/255-0.5)/0.5",
+      "L2_normalization": "outside ONNX",
+      "maximum_absolute_error": 1.210719347000122e-07,
+      "minimum_cosine": 0.9999998211860657,
+      "opencv": "4.13.0",
+      "Pi4_measured": false,
+      "attendance_allowed": false,
+      "warning": "Parity is numerical compatibility, not recognition quality",
+      "selected_checkpoint_sha256": "9102e88bdf21d1743894414cc34bef90c958048a30832385fa85a71e27178fbc",
+      "stage": "scratch",
+      "quality_gate_pass": null,
+      "training_complete": true,
+      "test_evaluated": false
+    },
+    "recovery": {
+      "status": "OPENCV_CPU_PARITY_PASS",
+      "sample_kind": "synthetic numeric parity only; not quality evaluation",
+      "model_sha256": "815fcac019b90111c1cf701519d390201504bb7c50d29d71f654fc9649e282bc",
+      "bytes": 7672687,
+      "input": [
+        1,
+        3,
+        112,
+        112
+      ],
+      "output": [
+        1,
+        512
+      ],
+      "opset": 13,
+      "precision": "FP32",
+      "normalization": "(RGB/255-0.5)/0.5",
+      "L2_normalization": "outside ONNX",
+      "maximum_absolute_error": 8.102506399154663e-08,
+      "minimum_cosine": 0.9999999403953552,
+      "opencv": "4.13.0",
+      "Pi4_measured": false,
+      "attendance_allowed": false,
+      "warning": "Parity is numerical compatibility, not recognition quality",
+      "selected_checkpoint_sha256": "04e98dea30efd95ceeac3d87c2e570732a1cbd38e0ddc96c72aa9d7ac65eb067",
+      "stage": "recovery",
+      "quality_gate_pass": true,
+      "training_complete": true,
+      "test_evaluated": false
+    }
+  },
+  "pi4_measured": false,
+  "attendance_allowed": false
+}

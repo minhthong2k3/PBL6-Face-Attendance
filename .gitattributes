@@ -1,0 +1,8 @@
+# Preserve the original line endings and model file hashes across platforms.
+* -text
+*.avi binary
+*.jpg binary
+*.png binary
+*.onnx binary
+*.pt binary
+*.npz binary

@@ -1,0 +1,78 @@
+{
+  "config": {
+    "schema_version": 1,
+    "experiment": "minifasnetv2_scratch_v1",
+    "dataset": "dataset",
+    "dataset_id": "864deeb684badd940fec10d091e65de2ab30a6b21a460ea46256f704afecf120",
+    "seed": 42,
+    "batch_size": 128,
+    "workers": 4,
+    "max_epochs": 50,
+    "minimum_epochs": 20,
+    "patience": 8,
+    "learning_rate": 0.0125,
+    "warmup_epochs": 3,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "classification_loss_weight": 0.5,
+    "fourier_loss_weight": 0.5,
+    "target_apcer": 0.01,
+    "checkpoint_every_steps": 500,
+    "precision": "fp32",
+    "input_contract": {
+      "size": [
+        80,
+        80
+      ],
+      "color": "BGR",
+      "range": [
+        0,
+        255
+      ],
+      "layout": "NCHW",
+      "labels": {
+        "0": "SPOOF",
+        "1": "REAL"
+      }
+    },
+    "test_policy": "Train/val only. Calibration selects threshold later. Public test has already been observed in prior research.",
+    "pi4_status": "PENDING_MEASUREMENT"
+  },
+  "config_sha256": "7579f464eb2860885f9080be35aabb86b6719b78ba9535648b8748c3ec17b603",
+  "variant": "baseline",
+  "phase": "full",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "D:\\PBL6_TRAIN_FINAL\\tailieu\\.venv\\Scripts\\python.exe",
+    "torch": "2.13.0+cu130",
+    "opencv": "4.13.0",
+    "numpy": "2.5.2",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "deterministic": true,
+    "precision": "fp32"
+  },
+  "source_hashes": {
+    "backbone.py": "6aba4364adff2f7a6f3aa6e300c56837f7997a59d28679374c7411d04f81e212",
+    "data.py": "9027a6e94e91c412b7e661cbebb949c06530a6d15bda7f4b483e43a6ff7c4cff",
+    "export_onnx.py": "ed0228ef7f435f481d629c86d05642a71d8709598f8715da4c9d2d699a83e1d9",
+    "metrics.py": "71d9a4765d1a92cd43fced3e85fcdfb834d96dd153f2bbde1a3f0ccf91acd882",
+    "model.py": "6f85b73cecc8bab02e24347ae3a2fefdd8cac9c1f3797ceefed6edd738287c68",
+    "preprocess.py": "30ca7bc165a3238388db37ea03840283788aad17e12d80b45e62d4918efe7589",
+    "run.py": "90bdfa59ed9b97677489bac24e9a4c7a37161d42897dee89861e1737530038b4",
+    "train.py": "2ded341fc3bffa0c5d82fd263cf6b93c7565c56bf88d8df09001890151612130"
+  },
+  "class_counts": [
+    266367,
+    130268
+  ],
+  "class_weights": [
+    0.744527280330658,
+    1.5223808288574219
+  ],
+  "test_read": false,
+  "manifest_hashes": {
+    "train": "63e6ff7f6f5af33aeec6201dfc13b3211103edb025a6d96becc468dfb2d572de",
+    "val": "f0ae81eff684304cf5a570591c9fd10a2b273113c275cc89c624427d5defa043"
+  }
+}

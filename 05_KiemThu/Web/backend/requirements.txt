@@ -1,0 +1,2 @@
+-r ../../../04_Windows/requirements-windows.txt
+httpx==0.29.0

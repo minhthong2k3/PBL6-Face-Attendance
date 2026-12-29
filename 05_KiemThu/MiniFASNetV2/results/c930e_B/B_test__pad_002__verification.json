@@ -1,0 +1,40 @@
+{
+  "split": "B_test",
+  "model": "pad_002",
+  "scored": 435,
+  "total": 480,
+  "all_runtime_crops_pixel_identical_to_reviewed_crops": true,
+  "elapsed_including_io_seconds": 6.997983600012958,
+  "coverage_by_kind": {
+    "phone_photo": {
+      "total": 80,
+      "scored": 80
+    },
+    "phone_replay": {
+      "total": 80,
+      "scored": 78
+    },
+    "print_a4": {
+      "total": 80,
+      "scored": 79
+    },
+    "real": {
+      "total": 80,
+      "scored": 80
+    },
+    "screen_photo": {
+      "total": 80,
+      "scored": 61
+    },
+    "screen_replay": {
+      "total": 80,
+      "scored": 57
+    }
+  },
+  "unscored_reasons": {
+    "no_detection": 45
+  },
+  "geometry64_exclusions": {
+    "FACE_CLIPPED": 4
+  }
+}

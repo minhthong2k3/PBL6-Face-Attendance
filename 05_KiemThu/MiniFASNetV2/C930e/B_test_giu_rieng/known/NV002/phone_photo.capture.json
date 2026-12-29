@@ -1,0 +1,30 @@
+{
+  "status": "CAPTURE_COMPLETE",
+  "error": null,
+  "hardware": {
+    "model": null,
+    "machine": "AMD64",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "is_pi4_arm64": false,
+    "python": "3.12.14",
+    "opencv": "4.13.0",
+    "numpy": "2.5.2",
+    "opencv_build_sha256": "8a55f551e40cf84d0fa7e2509bb9544da66782a8cbc017d7ce27a9de0ef9c1ac"
+  },
+  "camera_label": "Logitech C930e (operator supplied)",
+  "expected_faces_operator_label": 1,
+  "capture": {
+    "width": 640.0,
+    "height": 480.0,
+    "reported_fps": 30.00003000003,
+    "backend_name": "DSHOW"
+  },
+  "frames": 601,
+  "elapsed_seconds": 20.00071989999924,
+  "capture_write_fps": 30.048918389183722,
+  "avi_container_fps": 30,
+  "timing_note": "AVI has nominal 30 fps, not per-frame hardware timestamps",
+  "video_sha256": "8c7cd8ddced892d33ec6aabe7b2ae3b2f90730280d7c1f333882a1fe517c4960",
+  "private_data": true,
+  "recorded_at_unix": 1791952843.6484985
+}

@@ -1,0 +1,26 @@
+{
+  "threshold": 0.20350232720375064,
+  "far": 0.01,
+  "frr": 0.15603864734299516,
+  "tar": 0.8439613526570049,
+  "balanced_accuracy": 0.9169806763285024,
+  "accuracy": 0.972290568248389,
+  "auc": 0.9516443236714975,
+  "eer_descriptive": 0.0953,
+  "acer": 0.08301932367149759,
+  "confusion_matrix": [
+    [
+      29700,
+      300
+    ],
+    [
+      646,
+      3494
+    ]
+  ],
+  "positives": 4140,
+  "negatives": 30000,
+  "target": 0.01,
+  "source": "calibration_only",
+  "target_not_a_population_guarantee": true
+}

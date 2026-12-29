@@ -1,0 +1,24 @@
+{
+  "model": {
+    "name": "pad_002",
+    "path": "D:\\PBL6_TRAIN_FINAL\\tailieu\\ket_qua\\minifasnetv2\\models\\pad_002\\minifasnetv2_baseline.onnx",
+    "sha256": "bb9cf5ad6c60ac160bf12a1f8f12d9a40c9acc753ccd98fbaf5f32913963a340",
+    "adapter": "pad2"
+  },
+  "best_epoch": 44,
+  "split": "B_test",
+  "fixed_real_threshold": 0.7,
+  "rule": "softmax(logits)[1] >= threshold",
+  "scoring_unit": "reviewed detected target frame",
+  "source_videos": 24,
+  "manifest_sha256": "653246be7506f4e368a5ba8ba1d38d402a8c0db08a1f4ed4da2b333839d82f03",
+  "annotations_sha256": "9edfec180dd25406f9bba1176044e5001974b6c872c34f94f1cbfb3be3195ef0",
+  "protocol": "3d484f3bbe0cbe102d944b49315f56042c2992aebde57186b5f244495a6f76f5",
+  "fixed_before_inference": true,
+  "previously_observed": true,
+  "hardware": "Windows CPU",
+  "opencv": "4.13.0",
+  "numpy": "2.5.2",
+  "input": "80x80 BGR float32 [0,255] edge-shift 2.7",
+  "frame_selection": "frozen reviewed YuNet candidates, no redetection"
+}

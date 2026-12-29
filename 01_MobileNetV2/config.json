@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "seed": 20261011,
+  "dataset": "dataset",
+  "epochs": 50,
+  "batch_size": 64,
+  "workers": 2,
+  "cpu_threads": 2,
+  "peak_lr": 0.0125,
+  "minimum_lr": 1e-05,
+  "lr_warmup_epochs": 3,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "margin": 0.4,
+  "scale": 30.0,
+  "gradient_clip": 5.0,
+  "checkpoint_batches": 500,
+  "log_batches": 100,
+  "recovery": {
+    "epochs": 10,
+    "pruning_fraction": 0.2,
+    "round_to": 8,
+    "backbone_lr": 2e-05,
+    "head_lr": 0.002,
+    "final_lr_fraction": 0.2,
+    "distill_weight": 5.0,
+    "quality_gate_max_tar_drop": 0.02
+  }
+}

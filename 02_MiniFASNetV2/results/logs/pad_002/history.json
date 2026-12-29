@@ -1,0 +1,3652 @@
+[
+  {
+    "epoch": 1,
+    "lr": 0.004166666666666667,
+    "train": {
+      "weighted_ce_sum": 74255.31970357895,
+      "weight_sum": 396635.01751708984,
+      "ft_sum": 6624.122722774744,
+      "correct": 367744,
+      "samples": 396635,
+      "seconds": 404.1396671021357,
+      "ce": 0.18721322229290938,
+      "fourier_mse": 0.016700802306338938,
+      "loss": 0.10195701229962416,
+      "classification_accuracy_secondary": 0.9271597312390485
+    },
+    "val": {
+      "weighted_ce_sum": 5733.571604728699,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 230.26643325388432,
+      "correct": 46109,
+      "samples": 48044,
+      "seconds": 55.61605169996619,
+      "ce": 0.11877891572765735,
+      "fourier_mse": 0.004792823937513203,
+      "loss": 0.06178586983258528,
+      "classification_accuracy_secondary": 0.9597244192823245
+    },
+    "validation_operating_point": {
+      "threshold": 0.8509249687194824,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.12824341982452866,
+      "acer": 0.06911029403011376,
+      "accuracy_secondary": 0.9504620764299392,
+      "balanced_accuracy_secondary": 0.9308897059698862,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 2061,
+        "real_correct_accepted": 14010
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          2061,
+          14010
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9912863494393817,
+      "eer": 0.04287225437122766,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 1,
+    "elapsed_seconds": 460.8600856999401
+  },
+  {
+    "epoch": 2,
+    "lr": 0.008333333333333333,
+    "train": {
+      "weighted_ce_sum": 48072.91750121117,
+      "weight_sum": 396635.0178222656,
+      "ft_sum": 1860.4812518954277,
+      "correct": 378981,
+      "samples": 396635,
+      "seconds": 383.83596970140934,
+      "ce": 0.12120189933091816,
+      "fourier_mse": 0.004690663335044632,
+      "loss": 0.0629462813329814,
+      "classification_accuracy_secondary": 0.955490564372786
+    },
+    "val": {
+      "weighted_ce_sum": 4530.65880548954,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 208.4725225865841,
+      "correct": 46361,
+      "samples": 48044,
+      "seconds": 46.22085569985211,
+      "ce": 0.09385890288771842,
+      "fourier_mse": 0.0043391999539294,
+      "loss": 0.04909905142082391,
+      "classification_accuracy_secondary": 0.9649696111897428
+    },
+    "validation_operating_point": {
+      "threshold": 0.8764849901199341,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.08400224005973493,
+      "acer": 0.0469897041477169,
+      "accuracy_secondary": 0.9652610107401549,
+      "balanced_accuracy_secondary": 0.9530102958522831,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 1350,
+        "real_correct_accepted": 14721
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          1350,
+          14721
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9945393012062906,
+      "eer": 0.0338497915499969,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 2,
+    "elapsed_seconds": 892.0699678999372
+  },
+  {
+    "epoch": 3,
+    "lr": 0.012500000000000002,
+    "train": {
+      "weighted_ce_sum": 39402.80897593498,
+      "weight_sum": 396635.017539978,
+      "ft_sum": 1448.4156074523926,
+      "correct": 382400,
+      "samples": 396635,
+      "seconds": 381.6394325164147,
+      "ce": 0.09934273887444509,
+      "fourier_mse": 0.003651759444961722,
+      "loss": 0.051497249159703405,
+      "classification_accuracy_secondary": 0.9641105802564071
+    },
+    "val": {
+      "weighted_ce_sum": 4049.4583747535944,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 149.94415635615587,
+      "correct": 46731,
+      "samples": 48044,
+      "seconds": 45.8988630999811,
+      "ce": 0.0838901662343978,
+      "fourier_mse": 0.003120975696364913,
+      "loss": 0.04350557096538135,
+      "classification_accuracy_secondary": 0.9726708850220631
+    },
+    "validation_operating_point": {
+      "threshold": 0.7115970253944397,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.06633065770642772,
+      "acer": 0.0381539129710633,
+      "accuracy_secondary": 0.9711722587628008,
+      "balanced_accuracy_secondary": 0.9618460870289367,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 1066,
+        "real_correct_accepted": 15005
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          1066,
+          15005
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9957739829494108,
+      "eer": 0.0297125699809214,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 3,
+    "elapsed_seconds": 1320.7992996999528
+  },
+  {
+    "epoch": 4,
+    "lr": 0.0125,
+    "train": {
+      "weighted_ce_sum": 31413.797077178955,
+      "weight_sum": 396635.01752471924,
+      "ft_sum": 1144.5027610361576,
+      "correct": 385338,
+      "samples": 396635,
+      "seconds": 384.0098361154087,
+      "ce": 0.07920076566416925,
+      "fourier_mse": 0.0028855314357940113,
+      "loss": 0.04104314854998163,
+      "classification_accuracy_secondary": 0.9715178942856783
+    },
+    "val": {
+      "weighted_ce_sum": 3131.9951705932617,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 134.42729617655277,
+      "correct": 46866,
+      "samples": 48044,
+      "seconds": 45.916731799952686,
+      "ce": 0.06488363904281089,
+      "fourier_mse": 0.0027980038334974766,
+      "loss": 0.03384082143815418,
+      "classification_accuracy_secondary": 0.97548080925818
+    },
+    "validation_operating_point": {
+      "threshold": 0.8408505320549011,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.05052579179889242,
+      "acer": 0.030251480017295645,
+      "accuracy_secondary": 0.9764590791774207,
+      "balanced_accuracy_secondary": 0.9697485199827044,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 812,
+        "real_correct_accepted": 15259
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          812,
+          15259
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.997371818001275,
+      "eer": 0.02327173169062291,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 4,
+    "elapsed_seconds": 1751.8762966999784
+  },
+  {
+    "epoch": 5,
+    "lr": 0.012485575509366463,
+    "train": {
+      "weighted_ce_sum": 25808.417003452778,
+      "weight_sum": 396635.0171890259,
+      "ft_sum": 1053.145115762949,
+      "correct": 387425,
+      "samples": 396635,
+      "seconds": 381.0835249014199,
+      "ce": 0.06506842786186263,
+      "fourier_mse": 0.002655199656517829,
+      "loss": 0.03386181375919023,
+      "classification_accuracy_secondary": 0.9767796588803308
+    },
+    "val": {
+      "weighted_ce_sum": 3226.8247909992933,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 122.43373569846153,
+      "correct": 47091,
+      "samples": 48044,
+      "seconds": 45.85362179996446,
+      "ce": 0.06684816661257283,
+      "fourier_mse": 0.0025483668241291636,
+      "loss": 0.034698266718350995,
+      "classification_accuracy_secondary": 0.9801640163183748
+    },
+    "validation_operating_point": {
+      "threshold": 0.4452209174633026,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.00994589184624527,
+      "bpcer": 0.03664986621865472,
+      "acer": 0.023297879032449995,
+      "accuracy_secondary": 0.9811214719840147,
+      "balanced_accuracy_secondary": 0.97670212096755,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 318,
+        "spoof_correct_rejected": 31655,
+        "real_false_rejected": 589,
+        "real_correct_accepted": 15482
+      },
+      "confusion_matrix": [
+        [
+          31655,
+          318
+        ],
+        [
+          589,
+          15482
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9979265900382864,
+      "eer": 0.020611140649923372,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 5,
+    "elapsed_seconds": 2180.05458180001
+  },
+  {
+    "epoch": 6,
+    "lr": 0.012442369291099797,
+    "train": {
+      "weighted_ce_sum": 22416.977592527866,
+      "weight_sum": 396635.0175552368,
+      "ft_sum": 989.2218828201294,
+      "correct": 388724,
+      "samples": 396635,
+      "seconds": 383.79259560327046,
+      "ce": 0.05651789832047796,
+      "fourier_mse": 0.0024940357830754455,
+      "loss": 0.029505967051776702,
+      "classification_accuracy_secondary": 0.9800547102499779
+    },
+    "val": {
+      "weighted_ce_sum": 2939.5510766655207,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 116.15316826850176,
+      "correct": 47220,
+      "samples": 48044,
+      "seconds": 45.80062899994664,
+      "ce": 0.06089689179506109,
+      "fourier_mse": 0.0024176415008846422,
+      "loss": 0.031657266647972866,
+      "classification_accuracy_secondary": 0.9828490550328866
+    },
+    "validation_operating_point": {
+      "threshold": 0.2973898649215698,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.024391761558085992,
+      "acer": 0.017184464896892432,
+      "accuracy_secondary": 0.9852010656897844,
+      "balanced_accuracy_secondary": 0.9828155351031076,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 392,
+        "real_correct_accepted": 15679
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          392,
+          15679
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9985547567909636,
+      "eer": 0.016451380852594375,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 6,
+    "elapsed_seconds": 2610.841191599844
+  },
+  {
+    "epoch": 7,
+    "lr": 0.012370582792534375,
+    "train": {
+      "weighted_ce_sum": 18838.669464588165,
+      "weight_sum": 396635.01794433594,
+      "ft_sum": 942.6717010736465,
+      "correct": 390017,
+      "samples": 396635,
+      "seconds": 383.21579279983416,
+      "ce": 0.04749623359587478,
+      "fourier_mse": 0.002376673014417907,
+      "loss": 0.024936453305146343,
+      "classification_accuracy_secondary": 0.9833146343615666
+    },
+    "val": {
+      "weighted_ce_sum": 2170.29318312183,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 110.81627571582794,
+      "correct": 47401,
+      "samples": 48044,
+      "seconds": 45.707982199965045,
+      "ce": 0.044960643883776,
+      "fourier_mse": 0.002306558065852717,
+      "loss": 0.02363360097481436,
+      "classification_accuracy_secondary": 0.9866164349346432
+    },
+    "validation_operating_point": {
+      "threshold": 0.40781858563423157,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009883339067338067,
+      "bpcer": 0.019164955509924708,
+      "acer": 0.014524147288631387,
+      "accuracy_secondary": 0.9870119057530597,
+      "balanced_accuracy_secondary": 0.9854758527113686,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 316,
+        "spoof_correct_rejected": 31657,
+        "real_false_rejected": 308,
+        "real_correct_accepted": 15763
+      },
+      "confusion_matrix": [
+        [
+          31657,
+          316
+        ],
+        [
+          308,
+          15763
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9988619615412975,
+      "eer": 0.013917993306852656,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 7,
+    "elapsed_seconds": 3040.9214976998046
+  },
+  {
+    "epoch": 8,
+    "lr": 0.012270550715464509,
+    "train": {
+      "weighted_ce_sum": 17189.074146270752,
+      "weight_sum": 396635.0176010132,
+      "ft_sum": 904.0378204584122,
+      "correct": 390645,
+      "samples": 396635,
+      "seconds": 385.71526130638085,
+      "ce": 0.043337258142854516,
+      "fourier_mse": 0.00227926890077379,
+      "loss": 0.022808263521814153,
+      "classification_accuracy_secondary": 0.9848979540383476
+    },
+    "val": {
+      "weighted_ce_sum": 1950.9063605815172,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 106.55944676697254,
+      "correct": 47408,
+      "samples": 48044,
+      "seconds": 45.65703959995881,
+      "ce": 0.040415740514158555,
+      "fourier_mse": 0.0022179553485757336,
+      "loss": 0.021316847931367143,
+      "classification_accuracy_secondary": 0.9867621347098493
+    },
+    "validation_operating_point": {
+      "threshold": 0.5139623880386353,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.019476074917553356,
+      "acer": 0.014726621576626114,
+      "accuracy_secondary": 0.9868453917242528,
+      "balanced_accuracy_secondary": 0.9852733784233739,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 313,
+        "real_correct_accepted": 15758
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          313,
+          15758
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9989668788329182,
+      "eer": 0.013949269696306258,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 7,
+    "elapsed_seconds": 3473.486464699963
+  },
+  {
+    "epoch": 9,
+    "lr": 0.012142739455610202,
+    "train": {
+      "weighted_ce_sum": 16131.620027720928,
+      "weight_sum": 396635.01706695557,
+      "ft_sum": 867.9901147186756,
+      "correct": 391000,
+      "samples": 396635,
+      "seconds": 393.70596169820055,
+      "ce": 0.040671194759886176,
+      "fourier_mse": 0.0021883850762506474,
+      "loss": 0.02142978991806841,
+      "classification_accuracy_secondary": 0.9857929834734706
+    },
+    "val": {
+      "weighted_ce_sum": 17684.42081102729,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 107.01194734871387,
+      "correct": 39408,
+      "samples": 48044,
+      "seconds": 45.618521800031886,
+      "ce": 0.36635739012538826,
+      "fourier_mse": 0.002227373810438637,
+      "loss": 0.18429238196791345,
+      "classification_accuracy_secondary": 0.8202481059029223
+    },
+    "validation_operating_point": {
+      "threshold": 0.9973599314689636,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.11492750917802252,
+      "acer": 0.0624523387068607,
+      "accuracy_secondary": 0.9549163267005245,
+      "balanced_accuracy_secondary": 0.9375476612931393,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 1847,
+        "real_correct_accepted": 14224
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          1847,
+          14224
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9923584848420043,
+      "eer": 0.042063343911393214,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 7,
+    "elapsed_seconds": 3913.9377154998947
+  },
+  {
+    "epoch": 10,
+    "lr": 0.011987744928064991,
+    "train": {
+      "weighted_ce_sum": 15356.060525089502,
+      "weight_sum": 396635.01721954346,
+      "ft_sum": 845.3923278152943,
+      "correct": 391201,
+      "samples": 396635,
+      "seconds": 390.28916249843314,
+      "ce": 0.038715846706468916,
+      "fourier_mse": 0.0021314113172445554,
+      "loss": 0.020423629011856737,
+      "classification_accuracy_secondary": 0.9862997466184276
+    },
+    "val": {
+      "weighted_ce_sum": 2270.348846152425,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 101.37026225030422,
+      "correct": 47405,
+      "samples": 48044,
+      "seconds": 46.14516459987499,
+      "ce": 0.04703343620006699,
+      "fourier_mse": 0.0021099463460641124,
+      "loss": 0.02457169127306555,
+      "classification_accuracy_secondary": 0.9866996919490467
+    },
+    "validation_operating_point": {
+      "threshold": 0.2473909556865692,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009883339067338067,
+      "bpcer": 0.01760935847178147,
+      "acer": 0.013746348769559769,
+      "accuracy_secondary": 0.9875322620930813,
+      "balanced_accuracy_secondary": 0.9862536512304403,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 316,
+        "spoof_correct_rejected": 31657,
+        "real_false_rejected": 283,
+        "real_correct_accepted": 15788
+      },
+      "confusion_matrix": [
+        [
+          31657,
+          316
+        ],
+        [
+          283,
+          15788
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9992178450502276,
+      "eer": 0.013792887749038252,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 10,
+    "elapsed_seconds": 4351.489895700011
+  },
+  {
+    "epoch": 11,
+    "lr": 0.011806289788864697,
+    "train": {
+      "weighted_ce_sum": 15278.725391328335,
+      "weight_sum": 396635.0181121826,
+      "ft_sum": 825.0284890979528,
+      "correct": 391331,
+      "samples": 396635,
+      "seconds": 383.45601589558646,
+      "ce": 0.03852086854067677,
+      "fourier_mse": 0.0020800698100216894,
+      "loss": 0.02030046917534923,
+      "classification_accuracy_secondary": 0.9866275038763599
+    },
+    "val": {
+      "weighted_ce_sum": 4564.764579966664,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 98.11901655048132,
+      "correct": 46882,
+      "samples": 48044,
+      "seconds": 45.78291660011746,
+      "ce": 0.09456545147413596,
+      "fourier_mse": 0.002042274093549274,
+      "loss": 0.04830386278384262,
+      "classification_accuracy_secondary": 0.9758138373157939
+    },
+    "validation_operating_point": {
+      "threshold": 0.055643241852521896,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.00994589184624527,
+      "bpcer": 0.01462261215854645,
+      "acer": 0.01228425200239586,
+      "accuracy_secondary": 0.9884897177587212,
+      "balanced_accuracy_secondary": 0.9877157479976041,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 318,
+        "spoof_correct_rejected": 31655,
+        "real_false_rejected": 235,
+        "real_correct_accepted": 15836
+      },
+      "confusion_matrix": [
+        [
+          31655,
+          318
+        ],
+        [
+          235,
+          15836
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9991140205152913,
+      "eer": 0.012320328542094416,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 11,
+    "elapsed_seconds": 4781.9356554998085
+  },
+  {
+    "epoch": 12,
+    "lr": 0.011599220065631398,
+    "train": {
+      "weighted_ce_sum": 14219.25867164135,
+      "weight_sum": 396635.018119812,
+      "ft_sum": 805.8166282624006,
+      "correct": 391615,
+      "samples": 396635,
+      "seconds": 382.41172480466776,
+      "ce": 0.03584973091646215,
+      "fourier_mse": 0.0020316326805813927,
+      "loss": 0.018940681798521774,
+      "classification_accuracy_secondary": 0.9873435274244583
+    },
+    "val": {
+      "weighted_ce_sum": 1882.7538179717958,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 95.16430634260178,
+      "correct": 47445,
+      "samples": 48044,
+      "seconds": 45.91010280000046,
+      "ce": 0.03900386573987487,
+      "fourier_mse": 0.001980774005965402,
+      "loss": 0.020492319872920134,
+      "classification_accuracy_secondary": 0.9875322620930813
+    },
+    "validation_operating_point": {
+      "threshold": 0.4838614761829376,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.017298239064152822,
+      "acer": 0.013637703649925847,
+      "accuracy_secondary": 0.9875738906002831,
+      "balanced_accuracy_secondary": 0.9863622963500741,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 278,
+        "real_correct_accepted": 15793
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          278,
+          15793
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9990308484005457,
+      "eer": 0.013417571075595033,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 11,
+    "elapsed_seconds": 5211.420039399993
+  },
+  {
+    "epoch": 13,
+    "lr": 0.011367501213002111,
+    "train": {
+      "weighted_ce_sum": 14283.019511461258,
+      "weight_sum": 396635.0178909302,
+      "ft_sum": 790.3360296338797,
+      "correct": 391619,
+      "samples": 396635,
+      "seconds": 381.24300818913616,
+      "ce": 0.03601048537622797,
+      "fourier_mse": 0.0019926028455226584,
+      "loss": 0.01900154411087531,
+      "classification_accuracy_secondary": 0.9873536122631639
+    },
+    "val": {
+      "weighted_ce_sum": 2897.853416269645,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 93.98891153931618,
+      "correct": 46724,
+      "samples": 48044,
+      "seconds": 45.78122410015203,
+      "ce": 0.060033066725515005,
+      "fourier_mse": 0.001956309040448676,
+      "loss": 0.03099468788298184,
+      "classification_accuracy_secondary": 0.972525185246857
+    },
+    "validation_operating_point": {
+      "threshold": 0.9296026825904846,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.019662746562130545,
+      "acer": 0.014819957398914708,
+      "accuracy_secondary": 0.9867829489634502,
+      "balanced_accuracy_secondary": 0.9851800426010853,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 316,
+        "real_correct_accepted": 15755
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          316,
+          15755
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.99894645994933,
+      "eer": 0.014262033590842273,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 11,
+    "elapsed_seconds": 5639.5453156
+  },
+  {
+    "epoch": 14,
+    "lr": 0.0111122136112336,
+    "train": {
+      "weighted_ce_sum": 13800.253955811262,
+      "weight_sum": 396635.0175476074,
+      "ft_sum": 775.0980683416128,
+      "correct": 391911,
+      "samples": 396635,
+      "seconds": 382.1487765989732,
+      "ce": 0.03479333227090783,
+      "fourier_mse": 0.001954184750063945,
+      "loss": 0.018373758510485887,
+      "classification_accuracy_secondary": 0.9880898054886734
+    },
+    "val": {
+      "weighted_ce_sum": 1651.9587108492851,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 92.40151023864746,
+      "correct": 47520,
+      "samples": 48044,
+      "seconds": 45.72711750003509,
+      "ce": 0.03422262387718473,
+      "fourier_mse": 0.0019232684672102127,
+      "loss": 0.01807294617219747,
+      "classification_accuracy_secondary": 0.9890933311131462
+    },
+    "validation_operating_point": {
+      "threshold": 0.4255743622779846,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.014124821106340614,
+      "acer": 0.012050994671019742,
+      "accuracy_secondary": 0.9886354175339273,
+      "balanced_accuracy_secondary": 0.9879490053289802,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 227,
+        "real_correct_accepted": 15844
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          227,
+          15844
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9992777287003852,
+      "eer": 0.011822537489888596,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 14,
+    "elapsed_seconds": 6068.570799799869
+  },
+  {
+    "epoch": 15,
+    "lr": 0.010834547528970895,
+    "train": {
+      "weighted_ce_sum": 13203.782197788358,
+      "weight_sum": 396635.0171585083,
+      "ft_sum": 761.6238109767437,
+      "correct": 392041,
+      "samples": 396635,
+      "seconds": 381.6603029021062,
+      "ce": 0.033289502002067796,
+      "fourier_mse": 0.001920213322013296,
+      "loss": 0.017604857662040545,
+      "classification_accuracy_secondary": 0.9884175627466059
+    },
+    "val": {
+      "weighted_ce_sum": 1688.182100750506,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 90.90960302948952,
+      "correct": 47588,
+      "samples": 48044,
+      "seconds": 45.928238099906594,
+      "ce": 0.034973041814391384,
+      "fourier_mse": 0.0018922155322098392,
+      "loss": 0.018432628673300613,
+      "classification_accuracy_secondary": 0.9905087003580052
+    },
+    "validation_operating_point": {
+      "threshold": 0.17864598333835602,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.008649119532076411,
+      "acer": 0.009313143883887641,
+      "accuracy_secondary": 0.9904670718508034,
+      "balanced_accuracy_secondary": 0.9906868561161124,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 139,
+        "real_correct_accepted": 15932
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          139,
+          15932
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9994864238196217,
+      "eer": 0.009333582228859383,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 15,
+    "elapsed_seconds": 6497.302239699988
+  },
+  {
+    "epoch": 16,
+    "lr": 0.010535797573665424,
+    "train": {
+      "weighted_ce_sum": 12885.535596996546,
+      "weight_sum": 396635.0177078247,
+      "ft_sum": 751.3939392268658,
+      "correct": 392116,
+      "samples": 396635,
+      "seconds": 383.70820829598233,
+      "ce": 0.03248713558238694,
+      "fourier_mse": 0.0018944216703691448,
+      "loss": 0.01719077862637804,
+      "classification_accuracy_secondary": 0.988606653472336
+    },
+    "val": {
+      "weighted_ce_sum": 1264.105038486421,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 89.53231465816498,
+      "correct": 47581,
+      "samples": 48044,
+      "seconds": 45.87725579994731,
+      "ce": 0.026187695242778853,
+      "fourier_mse": 0.0018635483027675667,
+      "loss": 0.01402562177277321,
+      "classification_accuracy_secondary": 0.9903630005827991
+    },
+    "validation_operating_point": {
+      "threshold": 0.5215581655502319,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009664404341162856,
+      "bpcer": 0.008524671769024952,
+      "acer": 0.009094538055093904,
+      "accuracy_secondary": 0.9907168428940138,
+      "balanced_accuracy_secondary": 0.9909054619449061,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 309,
+        "spoof_correct_rejected": 31664,
+        "real_false_rejected": 137,
+        "real_correct_accepted": 15934
+      },
+      "confusion_matrix": [
+        [
+          31664,
+          309
+        ],
+        [
+          137,
+          15934
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9995400097660727,
+      "eer": 0.009101429330998029,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 16,
+    "elapsed_seconds": 6928.048063199967
+  },
+  {
+    "epoch": 17,
+    "lr": 0.010217356655517453,
+    "train": {
+      "weighted_ce_sum": 12564.852681726217,
+      "weight_sum": 396635.0169143677,
+      "ft_sum": 741.4394745528698,
+      "correct": 392326,
+      "samples": 396635,
+      "seconds": 387.43512530229054,
+      "ce": 0.03167862681281852,
+      "fourier_mse": 0.001869324377709657,
+      "loss": 0.016773975595264088,
+      "classification_accuracy_secondary": 0.9891361075043806
+    },
+    "val": {
+      "weighted_ce_sum": 1275.193163242191,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 88.65167341381311,
+      "correct": 47581,
+      "samples": 48044,
+      "seconds": 45.617400200106204,
+      "ce": 0.026417401179451405,
+      "fourier_mse": 0.001845218412576245,
+      "loss": 0.014131309796013826,
+      "classification_accuracy_secondary": 0.9903630005827991
+    },
+    "validation_operating_point": {
+      "threshold": 0.5517905354499817,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009289087667719638,
+      "bpcer": 0.008213552361396304,
+      "acer": 0.008751320014557971,
+      "accuracy_secondary": 0.9910706852052286,
+      "balanced_accuracy_secondary": 0.9912486799854421,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 297,
+        "spoof_correct_rejected": 31676,
+        "real_false_rejected": 132,
+        "real_correct_accepted": 15939
+      },
+      "confusion_matrix": [
+        [
+          31676,
+          297
+        ],
+        [
+          132,
+          15939
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9994969835663192,
+      "eer": 0.008773567295127904,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 17,
+    "elapsed_seconds": 7362.315478599863
+  },
+  {
+    "epoch": 18,
+    "lr": 0.00988070949308574,
+    "train": {
+      "weighted_ce_sum": 12097.664650976658,
+      "weight_sum": 396635.01737976074,
+      "ft_sum": 737.6355157643557,
+      "correct": 392422,
+      "samples": 396635,
+      "seconds": 391.6973012997769,
+      "ce": 0.030500747843435295,
+      "fourier_mse": 0.0018597338000034178,
+      "loss": 0.016180240821719358,
+      "classification_accuracy_secondary": 0.9893781436333152
+    },
+    "val": {
+      "weighted_ce_sum": 2876.2153308726847,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 88.00757747888565,
+      "correct": 46584,
+      "samples": 48044,
+      "seconds": 45.48864330002107,
+      "ce": 0.05958480367081561,
+      "fourier_mse": 0.001831812036443378,
+      "loss": 0.030708307853629494,
+      "classification_accuracy_secondary": 0.9696111897427359
+    },
+    "validation_operating_point": {
+      "threshold": 0.9177967309951782,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.01188476137141435,
+      "acer": 0.010930964803556611,
+      "accuracy_secondary": 0.9893847306635584,
+      "balanced_accuracy_secondary": 0.9890690351964434,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 191,
+        "real_correct_accepted": 15880
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          191,
+          15880
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9993460761062352,
+      "eer": 0.010951403148528382,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 17,
+    "elapsed_seconds": 7800.692314499989
+  },
+  {
+    "epoch": 19,
+    "lr": 0.009527425690844245,
+    "train": {
+      "weighted_ce_sum": 11414.398207247257,
+      "weight_sum": 396635.01725006104,
+      "ft_sum": 730.6852354258299,
+      "correct": 392661,
+      "samples": 396635,
+      "seconds": 388.96719850436784,
+      "ce": 0.028778089958837343,
+      "fourier_mse": 0.001842210685960215,
+      "loss": 0.01531015032239878,
+      "classification_accuracy_secondary": 0.9899807127459755
+    },
+    "val": {
+      "weighted_ce_sum": 4223.049071334302,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 87.64791840314865,
+      "correct": 45944,
+      "samples": 48044,
+      "seconds": 46.1070598999504,
+      "ce": 0.08748633911610736,
+      "fourier_mse": 0.001824326001231135,
+      "loss": 0.04465533255866925,
+      "classification_accuracy_secondary": 0.9562900674381817
+    },
+    "validation_operating_point": {
+      "threshold": 0.9634690284729004,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.016800448011946984,
+      "acer": 0.013388808123822928,
+      "accuracy_secondary": 0.98774040462909,
+      "balanced_accuracy_secondary": 0.9866111918761771,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 270,
+        "real_correct_accepted": 15801
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          270,
+          15801
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9989933112840139,
+      "eer": 0.014000373343289185,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 17,
+    "elapsed_seconds": 8236.907991999993
+  },
+  {
+    "epoch": 20,
+    "lr": 0.009159152420961504,
+    "train": {
+      "weighted_ce_sum": 11152.318328514695,
+      "weight_sum": 396635.01750946045,
+      "ft_sum": 726.3330292850733,
+      "correct": 392725,
+      "samples": 396635,
+      "seconds": 383.6267477029469,
+      "ce": 0.02811733164293466,
+      "fourier_mse": 0.00183123786172444,
+      "loss": 0.01497428475232955,
+      "classification_accuracy_secondary": 0.9901420701652653
+    },
+    "val": {
+      "weighted_ce_sum": 2151.7316559925675,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 87.50631399452686,
+      "correct": 47473,
+      "samples": 48044,
+      "seconds": 45.609249299857765,
+      "ce": 0.04457611601551932,
+      "fourier_mse": 0.0018213786111590804,
+      "loss": 0.0231987473133392,
+      "classification_accuracy_secondary": 0.9881150611939056
+    },
+    "validation_operating_point": {
+      "threshold": 0.2585802674293518,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009977168235698872,
+      "bpcer": 0.014995955447700828,
+      "acer": 0.012486561841699849,
+      "accuracy_secondary": 0.9883440179835151,
+      "balanced_accuracy_secondary": 0.9875134381583002,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 319,
+        "spoof_correct_rejected": 31654,
+        "real_false_rejected": 241,
+        "real_correct_accepted": 15830
+      },
+      "confusion_matrix": [
+        [
+          31654,
+          319
+        ],
+        [
+          241,
+          15830
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9991484875985729,
+      "eer": 0.012631447949723151,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 17,
+    "elapsed_seconds": 8667.311587599805
+  },
+  {
+    "epoch": 21,
+    "lr": 0.00877760674342362,
+    "train": {
+      "weighted_ce_sum": 10644.126546829939,
+      "weight_sum": 396635.0174255371,
+      "ft_sum": 721.168136537075,
+      "correct": 392966,
+      "samples": 396635,
+      "seconds": 381.5114404063206,
+      "ce": 0.026836073667722064,
+      "fourier_mse": 0.0018182160841506046,
+      "loss": 0.014327144875936334,
+      "classification_accuracy_secondary": 0.9907496816972784
+    },
+    "val": {
+      "weighted_ce_sum": 1992.6747610159218,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 87.25775910913944,
+      "correct": 47538,
+      "samples": 48044,
+      "seconds": 45.883521899813786,
+      "ce": 0.04128103106205814,
+      "fourier_mse": 0.0018162051267408925,
+      "loss": 0.021548618094399515,
+      "classification_accuracy_secondary": 0.9894679876779618
+    },
+    "validation_operating_point": {
+      "threshold": 0.06547161191701889,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009758233509523661,
+      "bpcer": 0.006533507560201606,
+      "acer": 0.008145870534862633,
+      "accuracy_secondary": 0.9913204562484389,
+      "balanced_accuracy_secondary": 0.9918541294651374,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 312,
+        "spoof_correct_rejected": 31661,
+        "real_false_rejected": 105,
+        "real_correct_accepted": 15966
+      },
+      "confusion_matrix": [
+        [
+          31661,
+          312
+        ],
+        [
+          105,
+          15966
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9994962985256193,
+      "eer": 0.008100584868482783,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 21,
+    "elapsed_seconds": 9095.809897999978
+  },
+  {
+    "epoch": 22,
+    "lr": 0.008384567600307978,
+    "train": {
+      "weighted_ce_sum": 10253.38853739202,
+      "weight_sum": 396635.01710510254,
+      "ft_sum": 718.7641246914864,
+      "correct": 393097,
+      "samples": 396635,
+      "seconds": 380.71260191500187,
+      "ce": 0.025850941281553616,
+      "fourier_mse": 0.0018121550662233196,
+      "loss": 0.013831548173888469,
+      "classification_accuracy_secondary": 0.9910799601648871
+    },
+    "val": {
+      "weighted_ce_sum": 1243.4688313938677,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 86.48662063479424,
+      "correct": 47623,
+      "samples": 48044,
+      "seconds": 45.67231779987924,
+      "ce": 0.025760187491560865,
+      "fourier_mse": 0.0018001544549744867,
+      "loss": 0.013780170973267676,
+      "classification_accuracy_secondary": 0.9912371992340354
+    },
+    "validation_operating_point": {
+      "threshold": 0.4237569570541382,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009820786288430864,
+      "bpcer": 0.008151328479870575,
+      "acer": 0.00898605738415072,
+      "accuracy_secondary": 0.9907376571476146,
+      "balanced_accuracy_secondary": 0.9910139426158493,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 314,
+        "spoof_correct_rejected": 31659,
+        "real_false_rejected": 131,
+        "real_correct_accepted": 15940
+      },
+      "confusion_matrix": [
+        [
+          31659,
+          314
+        ],
+        [
+          131,
+          15940
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9995279125700771,
+      "eer": 0.0089602389397051,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 21,
+    "elapsed_seconds": 9523.333521799883
+  },
+  {
+    "epoch": 23,
+    "lr": 0.007981867521534089,
+    "train": {
+      "weighted_ce_sum": 9896.784146979451,
+      "weight_sum": 396635.0174331665,
+      "ft_sum": 718.2916842401028,
+      "correct": 393206,
+      "samples": 396635,
+      "seconds": 382.97638359759003,
+      "ce": 0.024951866859932687,
+      "fourier_mse": 0.0018109639447857673,
+      "loss": 0.013381415402359226,
+      "classification_accuracy_secondary": 0.991354772019615
+    },
+    "val": {
+      "weighted_ce_sum": 1586.1573423296213,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 86.39136461168528,
+      "correct": 47380,
+      "samples": 48044,
+      "seconds": 45.726030400022864,
+      "ce": 0.03285945694652048,
+      "fourier_mse": 0.0017981717719524868,
+      "loss": 0.017328814359236486,
+      "classification_accuracy_secondary": 0.986179335609025
+    },
+    "validation_operating_point": {
+      "threshold": 0.7473554611206055,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009820786288430864,
+      "bpcer": 0.011822537489888619,
+      "acer": 0.010821661889159742,
+      "accuracy_secondary": 0.9895096161851636,
+      "balanced_accuracy_secondary": 0.9891783381108402,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 314,
+        "spoof_correct_rejected": 31659,
+        "real_false_rejected": 190,
+        "real_correct_accepted": 15881
+      },
+      "confusion_matrix": [
+        [
+          31659,
+          314
+        ],
+        [
+          190,
+          15881
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9994444465884402,
+      "eer": 0.010889179267002724,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 21,
+    "elapsed_seconds": 9953.192915799795
+  },
+  {
+    "epoch": 24,
+    "lr": 0.0075713840807631735,
+    "train": {
+      "weighted_ce_sum": 9423.926482349634,
+      "weight_sum": 396635.01790618896,
+      "ft_sum": 716.5438624918461,
+      "correct": 393428,
+      "samples": 396635,
+      "seconds": 383.0248972987756,
+      "ce": 0.023759693564370445,
+      "fourier_mse": 0.0018065573196814353,
+      "loss": 0.01278312544202594,
+      "classification_accuracy_secondary": 0.9919144805677764
+    },
+    "val": {
+      "weighted_ce_sum": 1076.6668517515063,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.70011687278748,
+      "correct": 47687,
+      "samples": 48044,
+      "seconds": 45.65548569988459,
+      "ce": 0.02230465232970708,
+      "fourier_mse": 0.001783783966214043,
+      "loss": 0.012044218147960561,
+      "classification_accuracy_secondary": 0.9925693114644909
+    },
+    "validation_operating_point": {
+      "threshold": 0.3845018148422241,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009914615456791669,
+      "bpcer": 0.005973492626470039,
+      "acer": 0.007944054041630854,
+      "accuracy_secondary": 0.9914037132628424,
+      "balanced_accuracy_secondary": 0.9920559459583691,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 317,
+        "spoof_correct_rejected": 31656,
+        "real_false_rejected": 96,
+        "real_correct_accepted": 15975
+      },
+      "confusion_matrix": [
+        [
+          31656,
+          317
+        ],
+        [
+          96,
+          15975
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9996823152946412,
+      "eer": 0.007342418020036101,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 24,
+    "elapsed_seconds": 10382.979080299847
+  },
+  {
+    "epoch": 25,
+    "lr": 0.007155031141283028,
+    "train": {
+      "weighted_ce_sum": 9215.856123954058,
+      "weight_sum": 396635.01734161377,
+      "ft_sum": 714.3903381824493,
+      "correct": 393390,
+      "samples": 396635,
+      "seconds": 382.3463415009901,
+      "ce": 0.02323510462016677,
+      "fourier_mse": 0.0018011278333542157,
+      "loss": 0.012518116226760493,
+      "classification_accuracy_secondary": 0.9918186746000731
+    },
+    "val": {
+      "weighted_ce_sum": 1304.970779798925,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.50427330285311,
+      "correct": 47701,
+      "samples": 48044,
+      "seconds": 45.769970200024545,
+      "ce": 0.027034285950655053,
+      "fourier_mse": 0.00177970762848333,
+      "loss": 0.014406996789569191,
+      "classification_accuracy_secondary": 0.992860711014903
+    },
+    "validation_operating_point": {
+      "threshold": 0.10467347502708435,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009883339067338067,
+      "bpcer": 0.005413477692738473,
+      "acer": 0.007648408380038271,
+      "accuracy_secondary": 0.991611855798851,
+      "balanced_accuracy_secondary": 0.9923515916199618,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 316,
+        "spoof_correct_rejected": 31657,
+        "real_false_rejected": 87,
+        "real_correct_accepted": 15984
+      },
+      "confusion_matrix": [
+        [
+          31657,
+          316
+        ],
+        [
+          87,
+          15984
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9996106448575554,
+      "eer": 0.006844626967830281,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 25,
+    "elapsed_seconds": 10812.259935799986
+  },
+  {
+    "epoch": 26,
+    "lr": 0.006734749932693903,
+    "train": {
+      "weighted_ce_sum": 8622.697315767407,
+      "weight_sum": 396635.0174407959,
+      "ft_sum": 713.5230008214712,
+      "correct": 393681,
+      "samples": 396635,
+      "seconds": 386.00686820875853,
+      "ce": 0.021739626953271928,
+      "fourier_mse": 0.0017989410940070121,
+      "loss": 0.01176928402363947,
+      "classification_accuracy_secondary": 0.9925523466159063
+    },
+    "val": {
+      "weighted_ce_sum": 2044.6168566942215,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.70345348119736,
+      "correct": 47509,
+      "samples": 48044,
+      "seconds": 45.8476250001695,
+      "ce": 0.042357083866596645,
+      "fourier_mse": 0.001783853415227653,
+      "loss": 0.02207046864091215,
+      "classification_accuracy_secondary": 0.9888643743235368
+    },
+    "validation_operating_point": {
+      "threshold": 0.06870078295469284,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009852062677884466,
+      "bpcer": 0.006035716507995769,
+      "acer": 0.007943889592940116,
+      "accuracy_secondary": 0.9914245275164433,
+      "balanced_accuracy_secondary": 0.9920561104070599,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 315,
+        "spoof_correct_rejected": 31658,
+        "real_false_rejected": 97,
+        "real_correct_accepted": 15974
+      },
+      "confusion_matrix": [
+        [
+          31658,
+          315
+        ],
+        [
+          97,
+          15974
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9995252366298433,
+      "eer": 0.008006755700121979,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 25,
+    "elapsed_seconds": 11245.33147279988
+  },
+  {
+    "epoch": 27,
+    "lr": 0.0063125,
+    "train": {
+      "weighted_ce_sum": 8114.78994473815,
+      "weight_sum": 396635.01751708984,
+      "ft_sum": 711.8362587839365,
+      "correct": 393870,
+      "samples": 396635,
+      "seconds": 388.81293559796177,
+      "ce": 0.02045908602708914,
+      "fourier_mse": 0.0017946884636603842,
+      "loss": 0.011126887245374762,
+      "classification_accuracy_secondary": 0.9930288552447464
+    },
+    "val": {
+      "weighted_ce_sum": 1171.2594945281744,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.35756503790617,
+      "correct": 47658,
+      "samples": 48044,
+      "seconds": 45.634454999817535,
+      "ce": 0.02426427057805333,
+      "fourier_mse": 0.0017766540054513814,
+      "loss": 0.013020462291752355,
+      "classification_accuracy_secondary": 0.9919656981100657
+    },
+    "validation_operating_point": {
+      "threshold": 0.35088780522346497,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.00994589184624527,
+      "bpcer": 0.006782403086304524,
+      "acer": 0.008364147466274896,
+      "accuracy_secondary": 0.9911123137124302,
+      "balanced_accuracy_secondary": 0.9916358525337251,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 318,
+        "spoof_correct_rejected": 31655,
+        "real_false_rejected": 109,
+        "real_correct_accepted": 15962
+      },
+      "confusion_matrix": [
+        [
+          31655,
+          318
+        ],
+        [
+          109,
+          15962
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9995813311486296,
+      "eer": 0.008213552361396315,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 25,
+    "elapsed_seconds": 11680.924059499986
+  },
+  {
+    "epoch": 28,
+    "lr": 0.0058902500673061,
+    "train": {
+      "weighted_ce_sum": 8003.93572960794,
+      "weight_sum": 396635.0175933838,
+      "ft_sum": 712.0040706843138,
+      "correct": 393902,
+      "samples": 396635,
+      "seconds": 387.9267921017017,
+      "ce": 0.02017959931569454,
+      "fourier_mse": 0.001795111552647431,
+      "loss": 0.010987355434170985,
+      "classification_accuracy_secondary": 0.9931095339543913
+    },
+    "val": {
+      "weighted_ce_sum": 8700.976279657334,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.52869933843613,
+      "correct": 46100,
+      "samples": 48044,
+      "seconds": 46.236131000099704,
+      "ce": 0.18025283357713762,
+      "fourier_mse": 0.0017802160381824189,
+      "loss": 0.09101652480766002,
+      "classification_accuracy_secondary": 0.9595370909999168
+    },
+    "validation_operating_point": {
+      "threshold": 0.01564995013177395,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.00994589184624527,
+      "bpcer": 0.022898388401468482,
+      "acer": 0.016422140123856878,
+      "accuracy_secondary": 0.9857214220298061,
+      "balanced_accuracy_secondary": 0.9835778598761431,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 318,
+        "spoof_correct_rejected": 31655,
+        "real_false_rejected": 368,
+        "real_correct_accepted": 15703
+      },
+      "confusion_matrix": [
+        [
+          31655,
+          318
+        ],
+        [
+          368,
+          15703
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9981046402899647,
+      "eer": 0.01536929873685522,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 25,
+    "elapsed_seconds": 12116.230937299784
+  },
+  {
+    "epoch": 29,
+    "lr": 0.0054699688587169755,
+    "train": {
+      "weighted_ce_sum": 7271.541947126389,
+      "weight_sum": 396635.01766967773,
+      "ft_sum": 711.2345994859934,
+      "correct": 394141,
+      "samples": 396635,
+      "seconds": 382.34583880146965,
+      "ce": 0.018333081102743714,
+      "fourier_mse": 0.0017931715544165124,
+      "loss": 0.010063126328580113,
+      "classification_accuracy_secondary": 0.9937121030670516
+    },
+    "val": {
+      "weighted_ce_sum": 1106.7858846914023,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.36352172493935,
+      "correct": 47735,
+      "samples": 48044,
+      "seconds": 46.05350959999487,
+      "ce": 0.02292861001646832,
+      "fourier_mse": 0.001776777989445911,
+      "loss": 0.012352694002957115,
+      "classification_accuracy_secondary": 0.9935683956373325
+    },
+    "validation_operating_point": {
+      "threshold": 0.12930229306221008,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.00994589184624527,
+      "bpcer": 0.005413477692738473,
+      "acer": 0.007679684769491872,
+      "accuracy_secondary": 0.9915702272916493,
+      "balanced_accuracy_secondary": 0.9923203152305081,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 318,
+        "spoof_correct_rejected": 31655,
+        "real_false_rejected": 87,
+        "real_correct_accepted": 15984
+      },
+      "confusion_matrix": [
+        [
+          31655,
+          318
+        ],
+        [
+          87,
+          15984
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9996762968617877,
+      "eer": 0.00700591123760673,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 29,
+    "elapsed_seconds": 12545.787203599932
+  },
+  {
+    "epoch": 30,
+    "lr": 0.00505361591923683,
+    "train": {
+      "weighted_ce_sum": 6973.270857363939,
+      "weight_sum": 396635.0179824829,
+      "ft_sum": 710.8885511755943,
+      "correct": 394237,
+      "samples": 396635,
+      "seconds": 382.1191832970362,
+      "ce": 0.017581077164679163,
+      "fourier_mse": 0.0017922990940678315,
+      "loss": 0.009686688129373497,
+      "classification_accuracy_secondary": 0.9939541391959862
+    },
+    "val": {
+      "weighted_ce_sum": 1243.948838520795,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.18150059133768,
+      "correct": 47670,
+      "samples": 48044,
+      "seconds": 45.84665610012598,
+      "ce": 0.02577013150726496,
+      "fourier_mse": 0.0017729893554104088,
+      "loss": 0.013771560431337685,
+      "classification_accuracy_secondary": 0.9922154691532762
+    },
+    "validation_operating_point": {
+      "threshold": 0.2769608795642853,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009852062677884466,
+      "bpcer": 0.006906850849355983,
+      "acer": 0.008379456763620225,
+      "accuracy_secondary": 0.9911331279660311,
+      "balanced_accuracy_secondary": 0.9916205432363798,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 315,
+        "spoof_correct_rejected": 31658,
+        "real_false_rejected": 111,
+        "real_correct_accepted": 15960
+      },
+      "confusion_matrix": [
+        [
+          31658,
+          315
+        ],
+        [
+          111,
+          15960
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.999516901319282,
+      "eer": 0.008319519594657992,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 29,
+    "elapsed_seconds": 12974.932450699853
+  },
+  {
+    "epoch": 31,
+    "lr": 0.004643132478465912,
+    "train": {
+      "weighted_ce_sum": 7098.12793366611,
+      "weight_sum": 396635.01753234863,
+      "ft_sum": 710.8082394897938,
+      "correct": 394228,
+      "samples": 396635,
+      "seconds": 382.88885660050437,
+      "ce": 0.017895868039657398,
+      "fourier_mse": 0.0017920966114684629,
+      "loss": 0.00984398232556293,
+      "classification_accuracy_secondary": 0.9939314483088986
+    },
+    "val": {
+      "weighted_ce_sum": 1048.2361929938197,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.18998974561691,
+      "correct": 47739,
+      "samples": 48044,
+      "seconds": 45.816527699818835,
+      "ce": 0.02171567166399499,
+      "fourier_mse": 0.0017731660508204336,
+      "loss": 0.011744418857407712,
+      "classification_accuracy_secondary": 0.9936516526517359
+    },
+    "validation_operating_point": {
+      "threshold": 0.16576722264289856,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009914615456791669,
+      "bpcer": 0.004729014995955448,
+      "acer": 0.007321815226373558,
+      "accuracy_secondary": 0.9918199983348597,
+      "balanced_accuracy_secondary": 0.9926781847736265,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 317,
+        "spoof_correct_rejected": 31656,
+        "real_false_rejected": 76,
+        "real_correct_accepted": 15995
+      },
+      "confusion_matrix": [
+        [
+          31656,
+          317
+        ],
+        [
+          76,
+          15995
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9997091233504388,
+      "eer": 0.006849529290338724,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 31,
+    "elapsed_seconds": 13404.753736699931
+  },
+  {
+    "epoch": 32,
+    "lr": 0.004240432399692024,
+    "train": {
+      "weighted_ce_sum": 5839.871469095349,
+      "weight_sum": 396635.0175857544,
+      "ft_sum": 709.8045036941767,
+      "correct": 394688,
+      "samples": 396635,
+      "seconds": 382.96480240044184,
+      "ce": 0.014723539804028374,
+      "fourier_mse": 0.0017895659830680013,
+      "loss": 0.008256552893548187,
+      "classification_accuracy_secondary": 0.9950912047600439
+    },
+    "val": {
+      "weighted_ce_sum": 875.1865739822388,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.21966916322708,
+      "correct": 47780,
+      "samples": 48044,
+      "seconds": 45.81312489998527,
+      "ce": 0.01813070795719702,
+      "fourier_mse": 0.0017737838057452977,
+      "loss": 0.009952245881471158,
+      "classification_accuracy_secondary": 0.9945050370493714
+    },
+    "validation_operating_point": {
+      "threshold": 0.18533259630203247,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009789509898977262,
+      "bpcer": 0.0032356418393379377,
+      "acer": 0.0065125758691576,
+      "accuracy_secondary": 0.9924027974356839,
+      "balanced_accuracy_secondary": 0.9934874241308425,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 313,
+        "spoof_correct_rejected": 31660,
+        "real_false_rejected": 52,
+        "real_correct_accepted": 16019
+      },
+      "confusion_matrix": [
+        [
+          31660,
+          313
+        ],
+        [
+          52,
+          16019
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9997285107807006,
+      "eer": 0.005600149337315674,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 32,
+    "elapsed_seconds": 13834.757184799993
+  },
+  {
+    "epoch": 33,
+    "lr": 0.0038473932565763814,
+    "train": {
+      "weighted_ce_sum": 5588.0387246236205,
+      "weight_sum": 396635.017288208,
+      "ft_sum": 709.0632843524218,
+      "correct": 394758,
+      "samples": 396635,
+      "seconds": 381.89956750697456,
+      "ce": 0.014088616690550972,
+      "fourier_mse": 0.0017876972136912318,
+      "loss": 0.007938156952121102,
+      "classification_accuracy_secondary": 0.9952676894373921
+    },
+    "val": {
+      "weighted_ce_sum": 747.0192078500986,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.15642120689154,
+      "correct": 47749,
+      "samples": 48044,
+      "seconds": 45.790227100020275,
+      "ce": 0.015475542585530638,
+      "fourier_mse": 0.001772467346742393,
+      "loss": 0.008624004966136516,
+      "classification_accuracy_secondary": 0.9938597951877446
+    },
+    "validation_operating_point": {
+      "threshold": 0.39142313599586487,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009601851562255653,
+      "bpcer": 0.0028622985501835603,
+      "acer": 0.006232075056219607,
+      "accuracy_secondary": 0.9926525684788944,
+      "balanced_accuracy_secondary": 0.9937679249437804,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 307,
+        "spoof_correct_rejected": 31666,
+        "real_false_rejected": 46,
+        "real_correct_accepted": 16025
+      },
+      "confusion_matrix": [
+        [
+          31666,
+          307
+        ],
+        [
+          46,
+          16025
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998608608385299,
+      "eer": 0.005160604259844243,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 33,
+    "elapsed_seconds": 14263.593947299989
+  },
+  {
+    "epoch": 34,
+    "lr": 0.003465847579038496,
+    "train": {
+      "weighted_ce_sum": 5101.92185613513,
+      "weight_sum": 396635.0176773071,
+      "ft_sum": 711.2229201644659,
+      "correct": 394971,
+      "samples": 396635,
+      "seconds": 383.6382546934765,
+      "ce": 0.012863014178657147,
+      "fourier_mse": 0.0017931421083980635,
+      "loss": 0.007328078143527606,
+      "classification_accuracy_secondary": 0.9958047070984658
+    },
+    "val": {
+      "weighted_ce_sum": 706.3310685120523,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.83694833517075,
+      "correct": 47794,
+      "samples": 48044,
+      "seconds": 45.5947231000755,
+      "ce": 0.014632631149740229,
+      "fourier_mse": 0.0017658177573717996,
+      "loss": 0.008199224453556014,
+      "classification_accuracy_secondary": 0.9947964365997836
+    },
+    "validation_operating_point": {
+      "threshold": 0.21737203001976013,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009508022393894849,
+      "bpcer": 0.002488955261029183,
+      "acer": 0.005998488827462015,
+      "accuracy_secondary": 0.9928398967613021,
+      "balanced_accuracy_secondary": 0.994001511172538,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 304,
+        "spoof_correct_rejected": 31669,
+        "real_false_rejected": 40,
+        "real_correct_accepted": 16031
+      },
+      "confusion_matrix": [
+        [
+          31669,
+          304
+        ],
+        [
+          40,
+          16031
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998445093840973,
+      "eer": 0.0050401344035840845,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 34,
+    "elapsed_seconds": 14694.021429699846
+  },
+  {
+    "epoch": 35,
+    "lr": 0.0030975743091557566,
+    "train": {
+      "weighted_ce_sum": 4668.8224469944835,
+      "weight_sum": 396635.01736450195,
+      "ft_sum": 706.9535711109638,
+      "correct": 395133,
+      "samples": 396635,
+      "seconds": 383.8910449023824,
+      "ce": 0.01177107981543622,
+      "fourier_mse": 0.0017823781842524332,
+      "loss": 0.006776728999844327,
+      "classification_accuracy_secondary": 0.9962131430660431
+    },
+    "val": {
+      "weighted_ce_sum": 669.3183284401894,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.86500583589077,
+      "correct": 47851,
+      "samples": 48044,
+      "seconds": 45.690021799877286,
+      "ce": 0.013865860725137933,
+      "fourier_mse": 0.0017664017533071928,
+      "loss": 0.007816131239222562,
+      "classification_accuracy_secondary": 0.9959828490550329
+    },
+    "validation_operating_point": {
+      "threshold": 0.06639693677425385,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.00972695712007006,
+      "bpcer": 0.001742268682720428,
+      "acer": 0.005734612901395244,
+      "accuracy_secondary": 0.9929439680293065,
+      "balanced_accuracy_secondary": 0.9942653870986048,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 311,
+        "spoof_correct_rejected": 31662,
+        "real_false_rejected": 28,
+        "real_correct_accepted": 16043
+      },
+      "confusion_matrix": [
+        [
+          31662,
+          311
+        ],
+        [
+          28,
+          16043
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998743359004787,
+      "eer": 0.004542343351378264,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 35,
+    "elapsed_seconds": 15124.826183900004
+  },
+  {
+    "epoch": 36,
+    "lr": 0.0027442905069142605,
+    "train": {
+      "weighted_ce_sum": 4075.9470147415996,
+      "weight_sum": 396635.0180130005,
+      "ft_sum": 707.3822274655104,
+      "correct": 395373,
+      "samples": 396635,
+      "seconds": 391.07485169614665,
+      "ce": 0.01027631658737707,
+      "fourier_mse": 0.0017834589168013674,
+      "loss": 0.006029887752089218,
+      "classification_accuracy_secondary": 0.9968182333883797
+    },
+    "val": {
+      "weighted_ce_sum": 678.2226716727018,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.69481085240841,
+      "correct": 47814,
+      "samples": 48044,
+      "seconds": 45.76157980016433,
+      "ce": 0.014050326588187842,
+      "fourier_mse": 0.0017628592717593957,
+      "loss": 0.00790659292997362,
+      "classification_accuracy_secondary": 0.9952127216718009
+    },
+    "validation_operating_point": {
+      "threshold": 0.2084036022424698,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009789509898977262,
+      "bpcer": 0.0018667164457718873,
+      "acer": 0.005828113172374575,
+      "accuracy_secondary": 0.992860711014903,
+      "balanced_accuracy_secondary": 0.9941718868276255,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 313,
+        "spoof_correct_rejected": 31660,
+        "real_false_rejected": 30,
+        "real_correct_accepted": 16041
+      },
+      "confusion_matrix": [
+        [
+          31660,
+          313
+        ],
+        [
+          30,
+          16041
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998750754330523,
+      "eer": 0.0041284834078753945,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 35,
+    "elapsed_seconds": 15562.824259399902
+  },
+  {
+    "epoch": 37,
+    "lr": 0.0024076433444825502,
+    "train": {
+      "weighted_ce_sum": 3744.0747411698103,
+      "weight_sum": 396635.0174636841,
+      "ft_sum": 707.7299504578114,
+      "correct": 395430,
+      "samples": 396635,
+      "seconds": 388.9829783020541,
+      "ce": 0.009439597050990633,
+      "fourier_mse": 0.0017843355993742644,
+      "loss": 0.005611966325182448,
+      "classification_accuracy_secondary": 0.9969619423399347
+    },
+    "val": {
+      "weighted_ce_sum": 539.86181178689,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.53799061477184,
+      "correct": 47895,
+      "samples": 48044,
+      "seconds": 46.21430819993839,
+      "ce": 0.01118398880619712,
+      "fourier_mse": 0.0017595951755634803,
+      "loss": 0.0064717919908803,
+      "classification_accuracy_secondary": 0.996898676213471
+    },
+    "validation_operating_point": {
+      "threshold": 0.09869205206632614,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009163982109905232,
+      "bpcer": 0.0016800448011946986,
+      "acer": 0.005422013455549966,
+      "accuracy_secondary": 0.9933394388477229,
+      "balanced_accuracy_secondary": 0.9945779865444501,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 293,
+        "spoof_correct_rejected": 31680,
+        "real_false_rejected": 27,
+        "real_correct_accepted": 16044
+      },
+      "confusion_matrix": [
+        [
+          31680,
+          293
+        ],
+        [
+          27,
+          16044
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998580282341587,
+      "eer": 0.0033600896023894267,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 37,
+    "elapsed_seconds": 15999.146501999814
+  },
+  {
+    "epoch": 38,
+    "lr": 0.0020892024263345793,
+    "train": {
+      "weighted_ce_sum": 3199.1881288662553,
+      "weight_sum": 396635.0173339844,
+      "ft_sum": 707.8315164595842,
+      "correct": 395621,
+      "samples": 396635,
+      "seconds": 385.88475999212824,
+      "ce": 0.008065823714632832,
+      "fourier_mse": 0.0017845916685607277,
+      "loss": 0.00492520769159678,
+      "classification_accuracy_secondary": 0.9974434933881277
+    },
+    "val": {
+      "weighted_ce_sum": 1821.9117691777647,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 85.58736293017864,
+      "correct": 47267,
+      "samples": 48044,
+      "seconds": 45.75562849990092,
+      "ce": 0.0377434380196657,
+      "fourier_mse": 0.001781437077058085,
+      "loss": 0.01976243754836189,
+      "classification_accuracy_secondary": 0.9838273249521272
+    },
+    "validation_operating_point": {
+      "threshold": 0.9021050333976746,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009883339067338067,
+      "bpcer": 0.00734241802003609,
+      "acer": 0.008612878543687079,
+      "accuracy_secondary": 0.9909666139372242,
+      "balanced_accuracy_secondary": 0.9913871214563129,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 316,
+        "spoof_correct_rejected": 31657,
+        "real_false_rejected": 118,
+        "real_correct_accepted": 15953
+      },
+      "confusion_matrix": [
+        [
+          31657,
+          316
+        ],
+        [
+          118,
+          15953
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9996309946532319,
+      "eer": 0.008569730710286804,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 37,
+    "elapsed_seconds": 16431.978791099973
+  },
+  {
+    "epoch": 39,
+    "lr": 0.001790452471029107,
+    "train": {
+      "weighted_ce_sum": 2890.0935216918588,
+      "weight_sum": 396635.0177001953,
+      "ft_sum": 707.5770485848188,
+      "correct": 395740,
+      "samples": 396635,
+      "seconds": 383.3763538983185,
+      "ce": 0.007286531427430331,
+      "fourier_mse": 0.0017839501016925355,
+      "loss": 0.0045352407645614335,
+      "classification_accuracy_secondary": 0.9977435173396195
+    },
+    "val": {
+      "weighted_ce_sum": 652.78584703058,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.80135498940945,
+      "correct": 47779,
+      "samples": 48044,
+      "seconds": 45.96629200014286,
+      "ce": 0.01352336736297228,
+      "fourier_mse": 0.0017650769084466206,
+      "loss": 0.007644222135709451,
+      "classification_accuracy_secondary": 0.9944842227957705
+    },
+    "validation_operating_point": {
+      "threshold": 0.26865121722221375,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009852062677884466,
+      "bpcer": 0.0015555970381432394,
+      "acer": 0.005703829858013852,
+      "accuracy_secondary": 0.9929231537757056,
+      "balanced_accuracy_secondary": 0.9942961701419861,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 315,
+        "spoof_correct_rejected": 31658,
+        "real_false_rejected": 25,
+        "real_correct_accepted": 16046
+      },
+      "confusion_matrix": [
+        [
+          31658,
+          315
+        ],
+        [
+          25,
+          16046
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999147961168149,
+      "eer": 0.003857880654595247,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 39,
+    "elapsed_seconds": 16862.43750579981
+  },
+  {
+    "epoch": 40,
+    "lr": 0.0015127863887664018,
+    "train": {
+      "weighted_ce_sum": 2485.8221733123064,
+      "weight_sum": 396635.01764678955,
+      "ft_sum": 706.9562991410494,
+      "correct": 395882,
+      "samples": 396635,
+      "seconds": 383.71326840110123,
+      "ce": 0.006267278638332369,
+      "fourier_mse": 0.0017823850621882823,
+      "loss": 0.004024831850260325,
+      "classification_accuracy_secondary": 0.9981015291136688
+    },
+    "val": {
+      "weighted_ce_sum": 525.004403360188,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.57987158745527,
+      "correct": 47868,
+      "samples": 48044,
+      "seconds": 45.72594429994933,
+      "ce": 0.01087619691222458,
+      "fourier_mse": 0.001760466896749964,
+      "loss": 0.006318331904487272,
+      "classification_accuracy_secondary": 0.9963366913662476
+    },
+    "validation_operating_point": {
+      "threshold": 0.10755761712789536,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009789509898977262,
+      "bpcer": 0.0011200298674631324,
+      "acer": 0.0054547698832201974,
+      "accuracy_secondary": 0.9931104820581134,
+      "balanced_accuracy_secondary": 0.9945452301167798,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 313,
+        "spoof_correct_rejected": 31660,
+        "real_false_rejected": 18,
+        "real_correct_accepted": 16053
+      },
+      "confusion_matrix": [
+        [
+          31660,
+          313
+        ],
+        [
+          18,
+          16053
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998295319033407,
+      "eer": 0.003502955618803365,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 40,
+    "elapsed_seconds": 17293.014768099878
+  },
+  {
+    "epoch": 41,
+    "lr": 0.0012574987869978904,
+    "train": {
+      "weighted_ce_sum": 2073.436181537807,
+      "weight_sum": 396635.0171966553,
+      "ft_sum": 705.1741148233414,
+      "correct": 396028,
+      "samples": 396635,
+      "seconds": 393.12776700221,
+      "ce": 0.005227567137648309,
+      "fourier_mse": 0.0017778918018413437,
+      "loss": 0.0035027294697448264,
+      "classification_accuracy_secondary": 0.9984696257264235
+    },
+    "val": {
+      "weighted_ce_sum": 539.6191565897316,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.53594651073217,
+      "correct": 47869,
+      "samples": 48044,
+      "seconds": 46.00002790009603,
+      "ce": 0.011178961866062563,
+      "fourier_mse": 0.001759552629063612,
+      "loss": 0.006469257247563087,
+      "classification_accuracy_secondary": 0.9963575056198485
+    },
+    "validation_operating_point": {
+      "threshold": 0.10328660905361176,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.008538454320833203,
+      "bpcer": 0.0014311492750917801,
+      "acer": 0.004984801797962492,
+      "accuracy_secondary": 0.9938389809341437,
+      "balanced_accuracy_secondary": 0.9950151982020375,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 273,
+        "spoof_correct_rejected": 31700,
+        "real_false_rejected": 23,
+        "real_correct_accepted": 16048
+      },
+      "confusion_matrix": [
+        [
+          31700,
+          273
+        ],
+        [
+          23,
+          16048
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999154967266215,
+      "eer": 0.003972101460607388,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 40,
+    "elapsed_seconds": 17733.395115399966
+  },
+  {
+    "epoch": 42,
+    "lr": 0.001025779934368602,
+    "train": {
+      "weighted_ce_sum": 1616.8224452883005,
+      "weight_sum": 396635.0176849365,
+      "ft_sum": 705.330845117569,
+      "correct": 396179,
+      "samples": 396635,
+      "seconds": 358.45566719258204,
+      "ce": 0.004076348212332097,
+      "fourier_mse": 0.0017782869517757357,
+      "loss": 0.0029273175820539164,
+      "classification_accuracy_secondary": 0.9988503283875604
+    },
+    "val": {
+      "weighted_ce_sum": 662.3594995737076,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.50435846298933,
+      "correct": 47805,
+      "samples": 48044,
+      "seconds": 45.22185940016061,
+      "ce": 0.01372169889993053,
+      "fourier_mse": 0.0017588951474271362,
+      "loss": 0.007740297023678833,
+      "classification_accuracy_secondary": 0.9950253933893931
+    },
+    "validation_operating_point": {
+      "threshold": 0.19939503073692322,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009508022393894849,
+      "bpcer": 0.0016178209196689689,
+      "acer": 0.0055629216567819086,
+      "accuracy_secondary": 0.9931312963117143,
+      "balanced_accuracy_secondary": 0.994437078343218,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 304,
+        "spoof_correct_rejected": 31669,
+        "real_false_rejected": 26,
+        "real_correct_accepted": 16045
+      },
+      "confusion_matrix": [
+        [
+          31669,
+          304
+        ],
+        [
+          26,
+          16045
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998929497407455,
+      "eer": 0.004169000062223871,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 40,
+    "elapsed_seconds": 18138.194934199797
+  },
+  {
+    "epoch": 43,
+    "lr": 0.0008187102111353033,
+    "train": {
+      "weighted_ce_sum": 1392.6935586854815,
+      "weight_sum": 396635.0174407959,
+      "ft_sum": 704.9386280179024,
+      "correct": 396248,
+      "samples": 396635,
+      "seconds": 347.7676828962285,
+      "ce": 0.0035112723220242733,
+      "fourier_mse": 0.0017772980902288058,
+      "loss": 0.0026442852061265396,
+      "classification_accuracy_secondary": 0.9990242918552321
+    },
+    "val": {
+      "weighted_ce_sum": 393.93248829990625,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.5041973888874,
+      "correct": 47927,
+      "samples": 48044,
+      "seconds": 45.26927959988825,
+      "ce": 0.0081608597669855,
+      "fourier_mse": 0.00175889179478993,
+      "loss": 0.0049598757808877155,
+      "classification_accuracy_secondary": 0.9975647323286987
+    },
+    "validation_operating_point": {
+      "threshold": 0.026868533343076706,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.008788665436462015,
+      "bpcer": 0.0006844626967830253,
+      "acer": 0.00473656406662252,
+      "accuracy_secondary": 0.9939222379485472,
+      "balanced_accuracy_secondary": 0.9952634359333775,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 281,
+        "spoof_correct_rejected": 31692,
+        "real_false_rejected": 11,
+        "real_correct_accepted": 16060
+      },
+      "confusion_matrix": [
+        [
+          31692,
+          281
+        ],
+        [
+          11,
+          16060
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.999925497931612,
+      "eer": 0.0026134030240806405,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 43,
+    "elapsed_seconds": 18532.390988799976
+  },
+  {
+    "epoch": 44,
+    "lr": 0.0006372550719350107,
+    "train": {
+      "weighted_ce_sum": 1153.6015742644668,
+      "weight_sum": 396635.01734924316,
+      "ft_sum": 703.8158619850874,
+      "correct": 396345,
+      "samples": 396635,
+      "seconds": 354.0148423961364,
+      "ce": 0.0029084713245293293,
+      "fourier_mse": 0.0017744673616425363,
+      "loss": 0.0023414693430859326,
+      "classification_accuracy_secondary": 0.9992688491938432
+    },
+    "val": {
+      "weighted_ce_sum": 394.1081834882498,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.34798208624125,
+      "correct": 47901,
+      "samples": 48044,
+      "seconds": 45.448847899911925,
+      "ce": 0.00816449953734309,
+      "fourier_mse": 0.001755640289864317,
+      "loss": 0.004960069913603704,
+      "classification_accuracy_secondary": 0.9970235617350762
+    },
+    "validation_operating_point": {
+      "threshold": 0.032483626157045364,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009633127951709255,
+      "bpcer": 0.0005600149337315662,
+      "acer": 0.00509657144272041,
+      "accuracy_secondary": 0.9934018816085255,
+      "balanced_accuracy_secondary": 0.9949034285572795,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 308,
+        "spoof_correct_rejected": 31665,
+        "real_false_rejected": 9,
+        "real_correct_accepted": 16062
+      },
+      "confusion_matrix": [
+        [
+          31665,
+          308
+        ],
+        [
+          9,
+          16062
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999618498498875,
+      "eer": 0.0029712569980921404,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": true,
+    "best_epoch": 44,
+    "elapsed_seconds": 18933.0251823999
+  },
+  {
+    "epoch": 45,
+    "lr": 0.0004822605443897988,
+    "train": {
+      "weighted_ce_sum": 1018.6357922181487,
+      "weight_sum": 396635.0172729492,
+      "ft_sum": 704.7180583178997,
+      "correct": 396395,
+      "samples": 396635,
+      "seconds": 360.46015310962684,
+      "ce": 0.0025681943042289734,
+      "fourier_mse": 0.0017767419877668378,
+      "loss": 0.0021724681459979055,
+      "classification_accuracy_secondary": 0.9993949096776633
+    },
+    "val": {
+      "weighted_ce_sum": 397.9796841926873,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.36450859904289,
+      "correct": 47914,
+      "samples": 48044,
+      "seconds": 45.53882879996672,
+      "ce": 0.008244703062756934,
+      "fourier_mse": 0.0017559842768929085,
+      "loss": 0.005000343669824921,
+      "classification_accuracy_secondary": 0.9972941470318875
+    },
+    "validation_operating_point": {
+      "threshold": 0.04208552464842796,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009883339067338067,
+      "bpcer": 0.0006844626967830253,
+      "acer": 0.005283900882060546,
+      "accuracy_secondary": 0.9931937390725168,
+      "balanced_accuracy_secondary": 0.9947160991179395,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 316,
+        "spoof_correct_rejected": 31657,
+        "real_false_rejected": 11,
+        "real_correct_accepted": 16060
+      },
+      "confusion_matrix": [
+        [
+          31657,
+          316
+        ],
+        [
+          11,
+          16060
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999543698671318,
+      "eer": 0.0026584931035561255,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 44,
+    "elapsed_seconds": 19340.222041199915
+  },
+  {
+    "epoch": 46,
+    "lr": 0.00035444928453549283,
+    "train": {
+      "weighted_ce_sum": 908.4095812663436,
+      "weight_sum": 396635.0176849365,
+      "ft_sum": 704.4389564096928,
+      "correct": 396431,
+      "samples": 396635,
+      "seconds": 359.9903148931917,
+      "ce": 0.0022902909243074717,
+      "fourier_mse": 0.001776038313335164,
+      "loss": 0.0020331646188213176,
+      "classification_accuracy_secondary": 0.9994856732260139
+    },
+    "val": {
+      "weighted_ce_sum": 446.6032158136368,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.31936751306057,
+      "correct": 47893,
+      "samples": 48044,
+      "seconds": 45.72770970012061,
+      "ce": 0.009252007194098489,
+      "fourier_mse": 0.0017550446988814539,
+      "loss": 0.005503525946489971,
+      "classification_accuracy_secondary": 0.9968570477062693
+    },
+    "validation_operating_point": {
+      "threshold": 0.05429871752858162,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.008788665436462015,
+      "bpcer": 0.0006844626967830253,
+      "acer": 0.00473656406662252,
+      "accuracy_secondary": 0.9939222379485472,
+      "balanced_accuracy_secondary": 0.9952634359333775,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 281,
+        "spoof_correct_rejected": 31692,
+        "real_false_rejected": 11,
+        "real_correct_accepted": 16060
+      },
+      "confusion_matrix": [
+        [
+          31692,
+          281
+        ],
+        [
+          11,
+          16060
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999107277145901,
+      "eer": 0.0029712569980921404,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 44,
+    "elapsed_seconds": 19747.06807789998
+  },
+  {
+    "epoch": 47,
+    "lr": 0.000254417207465627,
+    "train": {
+      "weighted_ce_sum": 891.1767661347985,
+      "weight_sum": 396635.01679992676,
+      "ft_sum": 704.6653958410025,
+      "correct": 396439,
+      "samples": 396635,
+      "seconds": 355.0505295000039,
+      "ce": 0.0022468433909967455,
+      "fourier_mse": 0.0017766092146205012,
+      "loss": 0.0020117263028086234,
+      "classification_accuracy_secondary": 0.999505842903425
+    },
+    "val": {
+      "weighted_ce_sum": 366.07236766815186,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.28823927044868,
+      "correct": 47923,
+      "samples": 48044,
+      "seconds": 45.301878000143915,
+      "ce": 0.0075836985926221595,
+      "fourier_mse": 0.0017543967877455809,
+      "loss": 0.00466904769018387,
+      "classification_accuracy_secondary": 0.9974814753142952
+    },
+    "validation_operating_point": {
+      "threshold": 0.03821763023734093,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009508022393894849,
+      "bpcer": 0.0006222388152572957,
+      "acer": 0.0050651306045760725,
+      "accuracy_secondary": 0.9934643243693281,
+      "balanced_accuracy_secondary": 0.994934869395424,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 304,
+        "spoof_correct_rejected": 31669,
+        "real_false_rejected": 10,
+        "real_correct_accepted": 16061
+      },
+      "confusion_matrix": [
+        [
+          31669,
+          304
+        ],
+        [
+          10,
+          16061
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999485567518747,
+      "eer": 0.0025333875457417194,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 44,
+    "elapsed_seconds": 20148.574129399844
+  },
+  {
+    "epoch": 48,
+    "lr": 0.00018263070890020346,
+    "train": {
+      "weighted_ce_sum": 766.4462557435036,
+      "weight_sum": 396635.01807403564,
+      "ft_sum": 703.5408667176962,
+      "correct": 396480,
+      "samples": 396635,
+      "seconds": 353.4957590966951,
+      "ce": 0.0019323716283680206,
+      "fourier_mse": 0.0017737740409134247,
+      "loss": 0.0018530728346407227,
+      "classification_accuracy_secondary": 0.9996092125001576
+    },
+    "val": {
+      "weighted_ce_sum": 385.0084140263498,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.28274034708738,
+      "correct": 47934,
+      "samples": 48044,
+      "seconds": 45.23918480006978,
+      "ce": 0.00797598514795887,
+      "fourier_mse": 0.001754282331760207,
+      "loss": 0.004865133739859539,
+      "classification_accuracy_secondary": 0.9977104321039048
+    },
+    "validation_operating_point": {
+      "threshold": 0.02068391814827919,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009883339067338067,
+      "bpcer": 0.0007466865783087549,
+      "acer": 0.005315012822823411,
+      "accuracy_secondary": 0.993172924818916,
+      "balanced_accuracy_secondary": 0.9946849871771766,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 316,
+        "spoof_correct_rejected": 31657,
+        "real_false_rejected": 12,
+        "real_correct_accepted": 16059
+      },
+      "confusion_matrix": [
+        [
+          31657,
+          316
+        ],
+        [
+          12,
+          16059
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999505126209183,
+      "eer": 0.0024395583773809152,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 44,
+    "elapsed_seconds": 20548.42187049985
+  },
+  {
+    "epoch": 49,
+    "lr": 0.00013942449063353833,
+    "train": {
+      "weighted_ce_sum": 727.8007172346115,
+      "weight_sum": 396635.01805877686,
+      "ft_sum": 702.6160776466131,
+      "correct": 396504,
+      "samples": 396635,
+      "seconds": 353.13042169157416,
+      "ce": 0.0018349381272400906,
+      "fourier_mse": 0.0017714424537587786,
+      "loss": 0.0018031902904994345,
+      "classification_accuracy_secondary": 0.9996697215323912
+    },
+    "val": {
+      "weighted_ce_sum": 395.2217430099845,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.27257584035397,
+      "correct": 47924,
+      "samples": 48044,
+      "seconds": 45.27702250005677,
+      "ce": 0.0081875684726784,
+      "fourier_mse": 0.0017540707651393299,
+      "loss": 0.004970819618908866,
+      "classification_accuracy_secondary": 0.9975022895678961
+    },
+    "validation_operating_point": {
+      "threshold": 0.02357562817633152,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.009476746004441247,
+      "bpcer": 0.0005600149337315662,
+      "acer": 0.005018380469086406,
+      "accuracy_secondary": 0.9935059528765299,
+      "balanced_accuracy_secondary": 0.9949816195309136,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 303,
+        "spoof_correct_rejected": 31670,
+        "real_false_rejected": 9,
+        "real_correct_accepted": 16062
+      },
+      "confusion_matrix": [
+        [
+          31670,
+          303
+        ],
+        [
+          9,
+          16062
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9999495307941199,
+      "eer": 0.0024708347668345168,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 44,
+    "elapsed_seconds": 20947.95763650001
+  },
+  {
+    "epoch": 50,
+    "lr": 0.000125,
+    "train": {
+      "weighted_ce_sum": 717.8630989789963,
+      "weight_sum": 396635.01790618896,
+      "ft_sum": 703.4848035126925,
+      "correct": 396494,
+      "samples": 396635,
+      "seconds": 355.97993709589355,
+      "ce": 0.0018098833097706549,
+      "fourier_mse": 0.001773632693818479,
+      "loss": 0.001791758001794567,
+      "classification_accuracy_secondary": 0.9996445094356272
+    },
+    "val": {
+      "weighted_ce_sum": 410.4621787406504,
+      "weight_sum": 48270.95423126221,
+      "ft_sum": 84.30268768966198,
+      "correct": 47912,
+      "samples": 48044,
+      "seconds": 45.75171240000054,
+      "ce": 0.008503295310346664,
+      "fourier_mse": 0.001754697520807218,
+      "loss": 0.005128996415576941,
+      "classification_accuracy_secondary": 0.9972525185246857
+    },
+    "validation_operating_point": {
+      "threshold": 0.04166917875409126,
+      "comparator": ">=",
+      "score": "p_real",
+      "positive_label": 1,
+      "unit_of_analysis": "image",
+      "apcer": 0.008913770994276421,
+      "bpcer": 0.0009333582228859437,
+      "acer": 0.004923564608581182,
+      "accuracy_secondary": 0.9937557239197402,
+      "balanced_accuracy_secondary": 0.9950764353914188,
+      "counts": {
+        "total": 48044,
+        "spoof": 31973,
+        "real": 16071,
+        "spoof_false_accepted": 285,
+        "spoof_correct_rejected": 31688,
+        "real_false_rejected": 15,
+        "real_correct_accepted": 16056
+      },
+      "confusion_matrix": [
+        [
+          31688,
+          285
+        ],
+        [
+          15,
+          16056
+        ]
+      ],
+      "confusion_matrix_order": "rows=true [SPOOF, REAL]; columns=prediction [SPOOF, REAL]",
+      "auc": 0.9998994050816588,
+      "eer": 0.0027210458824633286,
+      "eer_interpolated": true,
+      "eer_method": "linear intersection of empirical ROC segments; descriptive only",
+      "target_apcer": 0.01,
+      "empirical_constraint_satisfied": true,
+      "selection_rule": "max REAL accepted; min SPOOF accepted; highest empirical threshold",
+      "threshold_interpolated": false,
+      "reject_all": false,
+      "target_is_empirical_not_unseen_data_guarantee": true
+    },
+    "is_best": false,
+    "best_epoch": 44,
+    "elapsed_seconds": 21350.796368899988
+  }
+]
