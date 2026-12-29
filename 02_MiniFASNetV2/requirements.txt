@@ -1,4 +1,4 @@
-# Python 3.12. PyTorch CUDA 13.0 dùng cho huấn luyện.
+# Huấn luyện MiniFASNetV2 với Python 3.12 và PyTorch hỗ trợ CUDA 13.0.
 --extra-index-url https://download.pytorch.org/whl/cu130
 torch==2.13.0+cu130
 numpy==2.5.2
