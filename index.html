@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1921">
+<title>Video demo · PBL6 Chấm công bằng khuôn mặt</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--teal:#62e5c7;--muted:#acc1cb}
+body{margin:0;background:#0a1921;color:#f1f8fa;font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+main{width:min(1320px,94%);margin:0 auto;padding:clamp(14px,4vh,44px) 0}
+header,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{flex-wrap:wrap;margin-bottom:22px}
+h1{font-size:clamp(20px,2.4vw,31px);margin:0;letter-spacing:-.025em;line-height:1.32}
+h1 span{color:var(--teal);margin-right:.6em}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,26%);gap:clamp(18px,3vw,38px);align-items:start}
+#player{border-radius:14px;overflow:hidden;background:#03080c;display:flex;flex-direction:column}
+#player:fullscreen{border-radius:0;width:100%;height:100%}
+#stage{position:relative;display:grid;place-items:center;height:min(70vh,56vw);overflow:hidden;cursor:pointer;background:#03080c;flex:1 1 auto}
+video{position:absolute;width:100%;height:100%;display:block;object-fit:contain}
+button,select{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:5px}
+button:hover,select:hover{color:var(--teal)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+#large{position:absolute;border:2px solid white;background:#042b2ee8;color:white;width:68px;height:68px;border-radius:50%;box-shadow:0 1px 15px #0006;display:grid;place-items:center}
+#large:hover{background:#006659}
+#large svg{width:28px;height:28px;margin-left:4px}
+.controls{padding:10px 14px;font-size:14px;gap:10px;flex:none;background:#10232e}
+#seek{min-width:40px;flex:1;accent-color:var(--teal);cursor:pointer;height:23px;margin:0}
+#play,#mute,#full{padding:5px;display:grid;place-items:center;min-width:30px;min-height:34px}
+svg{width:21px;height:21px;fill:currentColor}
+option{background:#10232e}
+#clock,time{font-variant-numeric:tabular-nums;white-space:nowrap}
+h2{margin:4px 0 16px;font-size:18px}
+nav button{width:100%;display:flex;gap:13px;align-items:baseline;text-align:left;border-radius:9px;padding:14px 10px;margin:2px 0;font-size:15px}
+nav time{color:var(--muted);font-size:14px}
+nav button[aria-current=true]{background:#153b40;color:var(--teal)}
+nav button[aria-current=true] time{color:var(--teal)}
+footer{margin-top:20px;padding-top:16px;border-top:1px solid #28404a;font-size:14px;flex-wrap:wrap;color:var(--muted)}
+#problem{padding:0 16px;color:#ffc599}
+[hidden]{display:none!important}
+@media(max-width:840px){
+ .grid{grid-template-columns:1fr} header{margin-bottom:14px;gap:7px}
+ #stage{height:clamp(230px,65vh,108vw)}
+ .controls{gap:4px;padding:7px;font-size:12px}
+ nav button{padding:9px 10px}h2{margin-bottom:5px}
+}
+@media(max-width:430px){#speed{display:none}.controls{gap:2px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1><span>PBL6</span>Chấm công bằng khuôn mặt</h1>
+<a href="https://github.com/minhthong2k3/PBL6-Face-Attendance">Mã nguồn trên GitHub ↗</a></header>
+<div class="grid">
+<section id="player" aria-label="Video demo">
+<div id="stage">
+<video id="film" src="demo.mp4" controls playsinline preload="metadata" poster="kiosk.jpg" aria-label="Trình diễn hệ thống chấm công trên Raspberry Pi 4"></video>
+<button id="large" aria-label="Phát video" hidden><svg viewBox="0 0 24 24"><path d="M5 2v20L21 12Z"/></svg></button>
+</div>
+<div class="controls" hidden>
+<button id="play" aria-label="Phát"><svg viewBox="0 0 24 24"><path/></svg></button>
+<output id="clock" aria-live="off">0:00 / 7:53</output>
+<input type="range" id="seek" min="0" max="472.86" value="0" step=".1" aria-label="Tua video">
+<button id="mute" aria-label="Tắt tiếng"><svg viewBox="0 0 24 24"><path/></svg></button>
+<select id="speed" aria-label="Tốc độ phát"><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="2">2×</option></select>
+<button id="full" aria-label="Toàn màn hình"><svg viewBox="0 0 24 24"><path d="M2 2h8v2H4v6H2zm12 0h8v8h-2V4h-6zM2 14h2v6h6v2H2zm18 0h2v8h-8v-2h6z"/></svg></button>
+</div>
+<p id="problem" hidden>Trình duyệt chưa phát được video. <a href="demo.mp4">Mở trực tiếp tệp MP4</a></p>
+</section>
+<nav aria-label="Các phần của video">
+<h2>Nội dung demo</h2>
+<button data-time="0"><time>00:00</time>Kiểm tra ảnh trên điện thoại</button>
+<button data-time="74"><time>01:14</time>Lịch làm việc và bảng công</button>
+<button data-time="180"><time>03:00</time>Chấm công tại kiosk</button>
+<button data-time="343"><time>05:43</time>Đăng ký khuôn mặt</button>
+<button data-time="386"><time>06:26</time>Thử lại sau khi đăng ký</button>
+</nav>
+</div>
+<footer><span>Raspberry Pi 4 · Logitech C930e</span><a href="demo.mp4" download="PBL6-demo.mp4">Tải video MP4 (82 MB) ↓</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const video=el('film'),stage=el('stage'),player=el('player'),play=el('play'),large=el('large'),seek=el('seek'),mute=el('mute'),full=el('full');
+const sections=[...document.querySelectorAll('nav button')];
+const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+function label(btn,text,path){
+ btn.title=text;btn.setAttribute('aria-label',text);
+ if(path)btn.querySelector('path').setAttribute('d',path);
+}
+function orient(){
+ const t=video.currentTime;
+ const landscape=(t>=37.6&&t<176.95)||t>=331.25;
+ const w=stage.clientWidth,h=stage.clientHeight;
+ video.style.width=(landscape?h:w)+'px';
+ video.style.height=(landscape?w:h)+'px';
+ video.style.transform=landscape?'rotate(-90deg)':'none';
+}
+function tick(){
+ const d=video.duration||472.86,t=video.currentTime;
+ seek.max=d;seek.value=t;
+ el('clock').textContent=stamp(video.ended?Math.ceil(d):t)+' / '+stamp(Math.ceil(d));
+ seek.setAttribute('aria-valuetext',el('clock').textContent);
+ sections.forEach((b,i)=>b.setAttribute('aria-current',String(t>=+b.dataset.time&&(!sections[i+1]||t<+sections[i+1].dataset.time))));
+ orient();
+}
+function state(){
+ large.hidden=!video.paused;
+ if(video.paused) label(play,'Phát','M5 2v20L21 12Z');
+ else label(play,'Tạm dừng','M5 3h5v18H5zm9 0h5v18h-5z');
+ const speaker='M2 9h4l6-5v16l-6-5H2z ';
+ label(mute,video.muted?'Bật tiếng':'Tắt tiếng',speaker+(video.muted?'M15 10l1-1 2 2 2-2 1 1-2 2 2 2-1 1-2-2-2 2-1-1 2-2z':'M14 8q5 4 0 8v-2q2-2 0-4zm3-4q9 8 0 16l-1-2q7-6 0-12z'));
+}
+function start(){
+ el('problem').hidden=true;
+ video.play().catch(err=>{if(err.name!=='AbortError')el('problem').hidden=false});
+}
+function toggle(){if(video.paused)start();else video.pause()}
+stage.onclick=play.onclick=toggle;
+mute.onclick=()=>video.muted=!video.muted;
+el('speed').onchange=e=>video.playbackRate=Number(e.target.value);
+seek.oninput=()=>{video.currentTime=Number(seek.value);tick()};
+full.hidden=!document.fullscreenEnabled;
+full.onclick=()=>document.fullscreenElement?document.exitFullscreen():player.requestFullscreen();
+document.addEventListener('fullscreenchange',()=>label(full,document.fullscreenElement?'Thoát toàn màn hình':'Toàn màn hình'));
+sections.forEach(b=>b.onclick=()=>{video.currentTime=Number(b.dataset.time);tick();start()});
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('button,select,input')||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();video.currentTime=Math.max(0,Math.min(video.duration||472.86,video.currentTime+(e.key==='ArrowLeft'?-5:5)))}
+});
+for(const ev of ['loadedmetadata','timeupdate','seeked','ended'])video.addEventListener(ev,tick);
+for(const ev of ['pause','play','volumechange','ended'])video.addEventListener(ev,state);
+video.addEventListener('error',()=>el('problem').hidden=false);
+new ResizeObserver(orient).observe(stage);
+video.controls=false;document.querySelector('.controls').hidden=false;
+state();tick();
+</script>
+</body>
+</html>
