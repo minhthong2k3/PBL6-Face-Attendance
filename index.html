@@ -56,29 +56,29 @@ footer{margin-top:20px;padding-top:16px;border-top:1px solid #28404a;font-size:1
 <div class="grid">
 <section id="player" aria-label="Video demo">
 <div id="stage">
-<video id="film" src="demo.mp4" controls playsinline preload="metadata" poster="kiosk.jpg" aria-label="Trình diễn hệ thống chấm công trên Raspberry Pi 4"></video>
+<video id="film" src="demo.mp4?v=2f15905b46" controls playsinline preload="metadata" poster="kiosk.jpg" aria-label="Trình diễn hệ thống chấm công trên Raspberry Pi 4"></video>
 <button id="large" aria-label="Phát video" hidden><svg viewBox="0 0 24 24"><path d="M5 2v20L21 12Z"/></svg></button>
 </div>
 <div class="controls" hidden>
 <button id="play" aria-label="Phát"><svg viewBox="0 0 24 24"><path/></svg></button>
-<output id="clock" aria-live="off">0:00 / 7:53</output>
-<input type="range" id="seek" min="0" max="472.86" value="0" step=".1" aria-label="Tua video">
+<output id="clock" aria-live="off">0:00 / 7:48</output>
+<input type="range" id="seek" min="0" max="467.86" value="0" step=".1" aria-label="Tua video">
 <button id="mute" aria-label="Tắt tiếng"><svg viewBox="0 0 24 24"><path/></svg></button>
 <select id="speed" aria-label="Tốc độ phát"><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="2">2×</option></select>
 <button id="full" aria-label="Toàn màn hình"><svg viewBox="0 0 24 24"><path d="M2 2h8v2H4v6H2zm12 0h8v8h-2V4h-6zM2 14h2v6h6v2H2zm18 0h2v8h-8v-2h6z"/></svg></button>
 </div>
-<p id="problem" hidden>Trình duyệt chưa phát được video. <a href="demo.mp4">Mở trực tiếp tệp MP4</a></p>
+<p id="problem" hidden>Trình duyệt chưa phát được video. <a href="demo.mp4?v=2f15905b46">Mở trực tiếp tệp MP4</a></p>
 </section>
 <nav aria-label="Các phần của video">
 <h2>Nội dung demo</h2>
 <button data-time="0"><time>00:00</time>Kiểm tra ảnh trên điện thoại</button>
-<button data-time="74"><time>01:14</time>Lịch làm việc và bảng công</button>
-<button data-time="180"><time>03:00</time>Chấm công tại kiosk</button>
-<button data-time="343"><time>05:43</time>Đăng ký khuôn mặt</button>
-<button data-time="386"><time>06:26</time>Thử lại sau khi đăng ký</button>
+<button data-time="69"><time>01:09</time>Lịch làm việc và bảng công</button>
+<button data-time="175"><time>02:55</time>Chấm công tại kiosk</button>
+<button data-time="338"><time>05:38</time>Đăng ký khuôn mặt</button>
+<button data-time="381"><time>06:21</time>Thử lại sau khi đăng ký</button>
 </nav>
 </div>
-<footer><span>Raspberry Pi 4 · Logitech C930e</span><a href="demo.mp4" download="PBL6-demo.mp4">Tải video MP4 (82 MB) ↓</a></footer>
+<footer><span>Raspberry Pi 4 · Logitech C930e</span><a href="demo.mp4?v=2f15905b46" download="PBL6-demo.mp4">Tải video MP4 (82 MB) ↓</a></footer>
 </main>
 <script>
 const el=id=>document.getElementById(id);
@@ -91,14 +91,14 @@ function label(btn,text,path){
 }
 function orient(){
  const t=video.currentTime;
- const landscape=(t>=37.6&&t<176.95)||t>=331.25;
+ const landscape=(t>=37.6&&t<171.95)||t>=326.25;
  const w=stage.clientWidth,h=stage.clientHeight;
  video.style.width=(landscape?h:w)+'px';
  video.style.height=(landscape?w:h)+'px';
  video.style.transform=landscape?'rotate(-90deg)':'none';
 }
 function tick(){
- const d=video.duration||472.86,t=video.currentTime;
+ const d=video.duration||467.86,t=video.currentTime;
  seek.max=d;seek.value=t;
  el('clock').textContent=stamp(video.ended?Math.ceil(d):t)+' / '+stamp(Math.ceil(d));
  seek.setAttribute('aria-valuetext',el('clock').textContent);
@@ -128,7 +128,7 @@ sections.forEach(b=>b.onclick=()=>{video.currentTime=Number(b.dataset.time);tick
 document.addEventListener('keydown',e=>{
  if(e.target.matches('button,select,input')||e.ctrlKey||e.altKey||e.metaKey)return;
  if(e.code==='Space'){e.preventDefault();toggle()}
- if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();video.currentTime=Math.max(0,Math.min(video.duration||472.86,video.currentTime+(e.key==='ArrowLeft'?-5:5)))}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();video.currentTime=Math.max(0,Math.min(video.duration||467.86,video.currentTime+(e.key==='ArrowLeft'?-5:5)))}
 });
 for(const ev of ['loadedmetadata','timeupdate','seeked','ended'])video.addEventListener(ev,tick);
 for(const ev of ['pause','play','volumechange','ended'])video.addEventListener(ev,state);
