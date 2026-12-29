@@ -5,7 +5,7 @@
     <img src="https://raw.githubusercontent.com/minhthong2k3/PBL6-Face-Attendance/gh-pages/kiosk.jpg" width="480" alt="Xem video demo hệ thống chấm công trên Raspberry Pi 4">
   </a>
   <br>
-  <a href="https://minhthong2k3.github.io/PBL6-Face-Attendance/"><strong>▶ Xem video demo trên Raspberry Pi 4</strong></a> · 7 phút 53 giây
+  <a href="https://minhthong2k3.github.io/PBL6-Face-Attendance/"><strong>▶ Xem video demo trên Raspberry Pi 4</strong></a> · 7 phút 48 giây
 </p>
 
 ## Giới thiệu
