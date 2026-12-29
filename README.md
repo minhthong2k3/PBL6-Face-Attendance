@@ -1,5 +1,13 @@
 # PBL6 · Hệ thống chấm công bằng khuôn mặt
 
+<p align="center">
+  <a href="https://minhthong2k3.github.io/PBL6-Face-Attendance/">
+    <img src="https://raw.githubusercontent.com/minhthong2k3/PBL6-Face-Attendance/gh-pages/kiosk.jpg" width="480" alt="Xem video demo hệ thống chấm công trên Raspberry Pi 4">
+  </a>
+  <br>
+  <a href="https://minhthong2k3.github.io/PBL6-Face-Attendance/"><strong>▶ Xem video demo trên Raspberry Pi 4</strong></a> · 7 phút 53 giây
+</p>
+
 ## Giới thiệu
 
 Hệ thống cho phép nhiều nhân viên chấm công cùng lúc trước một camera. Khi người dùng nhấn **Bắt đầu** trên kiosk, hệ thống xử lý từng khuôn mặt bằng ba mô hình AI.
